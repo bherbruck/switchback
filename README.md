@@ -18,7 +18,7 @@ On 12 unseen simulated motor sets we tested a stationary start and a walking sta
 
 [Try a simulated set of 12 motors](https://bherbruck.github.io/switchback/#motors) · [Training code, assumptions and paired tests](training-servo/)
 
-Press **M** to switch between standard and varied servos. Open the voltage readout to change sets. Each motor has its own play, friction and speed. The model also varies bus timing and supply voltage. The torque display shows load, and heating still needs bench measurements.
+Servo variation is on by default. Use the gear in the header to inspect live readings or change motor sets. Press **M** to switch between standard and varied servos. Each motor has its own play, friction and speed. The model also varies bus timing and supply voltage. The torque display shows load, and heating still needs bench measurements.
 
 Both four-leg controllers stayed upright in all 72 varied-motor tests. The new planner and retrained policy together improved walking turn rate by 10% and strafe speed by 17%. RMS body roll and pitch rate fell 3%, while average peak tilt rose from 3.48° to 3.60°. Slalom demo steering uses simulated localization.
 
@@ -26,13 +26,13 @@ The terrain and recovery results below use standard servos from earlier releases
 
 ## Try the two-leg courses
 
-[Random hills](https://bherbruck.github.io/switchback/#hills) · [Step rails](https://bherbruck.github.io/switchback/#rails) · [Training and test logs](training-terrain/)
+[Random hills](https://bherbruck.github.io/switchback/?servos=standard#hills) · [Step rails](https://bherbruck.github.io/switchback/?servos=standard#rails) · [Training and test logs](training-terrain/)
 
 Both links start a two-leg run. Tap **Take over** or steer with the drive keys. Press **N** for a new layout and **Biped run** to replay it. Select the terrain again for the original course. The 1.589 kg model completed 30 of 32 hill trials and 31 of 32 random rail trials. Contact outside the rear feet occurred in 19 successful rail runs. Physical tests are still pending.
 
 ## Try self-righting
 
-[Start upside down on hills](https://bherbruck.github.io/switchback/#hill-roll) · [Start on rails](https://bherbruck.github.io/switchback/#rail-roll) · [Training and drop tests](training-recovery/)
+[Start upside down on hills](https://bherbruck.github.io/switchback/?servos=standard#hill-roll) · [Start on rails](https://bherbruck.github.io/switchback/?servos=standard#rail-roll) · [Training and drop tests](training-recovery/)
 
 Press **X** after the drop. On uneven ground, Switchback previews swings in a second MuJoCo state and can shuffle away from an obstacle before rolling. **X** also cancels. In a set of 60 drops it recovered and stayed upright through a short drive 51 times, up from 2 on the earlier controller. Slalom gates still trap it. These are simulation results with full terrain information and compliant contacts.
 
@@ -56,7 +56,7 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | T / Enter | Change terrain or run the four-leg demo |
 | P / R | Pause or reset |
 
-[Start upside down](https://bherbruck.github.io/switchback/#belly), wait two seconds, then press **X**. The stock robot uses its legs to rock onto its side and stand. Tap **X** again to cancel. The optional [roll hoops](https://bherbruck.github.io/switchback/#hoops) are a simulation experiment. They are absent from the CAD and parts list. The experimental hoop rig uses its original launch and gait.
+[Start upside down](https://bherbruck.github.io/switchback/?servos=standard#belly), wait two seconds, then press **X**. The stock robot uses its legs to rock onto its side and stand. Tap **X** again to cancel. The optional [roll hoops](https://bherbruck.github.io/switchback/?servos=standard#hoops) are a simulation experiment. They are absent from the CAD and parts list. The experimental hoop rig uses its original launch and gait.
 
 Touch controls and standard gamepads work too. Use the bottom face button to change stance or self-right and the right face button to kick. Drag to orbit and scroll or pinch to zoom.
 

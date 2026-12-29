@@ -83,7 +83,6 @@ function showServos(m){
   servoProfile.hidden=!active
   id('servoSwitch').setAttribute('aria-checked',String(active))
   if(!active){
-   servoProfile.open=false
    for(const k of ['sampleId','supplyRest','meanPlay','period','latency','supply','torque','rms'])put(k,'')
   }
  }
@@ -96,12 +95,9 @@ function showServos(m){
  put('latency',fmt(m.latency,' ms',0))
  put('supply',fmt(m.load,' V'))
  put('torque',fmt(m.peak,' N·m'))
- put('rms',fmt(m.rms,' N·m RMS'))
+ put('rms',fmt(m.rms,' N·m'))
  id('rms').classList.toggle('high',m.rms>.98)
 }
-document.addEventListener('pointerdown',e=>{
- if(servoProfile.open&&!servoProfile.contains(e.target))servoProfile.open=false
-})
 function display(d){
  showServos(d.motors)
  if(state.scene!==d.scene||state.seed!==d.seed){
@@ -148,9 +144,6 @@ function display(d){
  if(d.rate!==state.rate)id('rate').value=d.rate
  if(d.edge&&!state.edge)flash('Edge reached · Reset to continue',600000)
  if(!d.edge&&state.edge)flash('')
- id('led').style.background=d.paused||d.edge?'#f5ba63':'var(--blue)'
- put('mode',d.edge?'At edge':d.paused?'Paused':d.upright||d.fallen?d.stage:d.demo?'Demo':precise||keys.has('SHIFT')?'Precision':'Manual')
- put('time',String(Math.floor(d.t/60)).padStart(2,'0')+':'+(d.t%60).toFixed(1).padStart(4,'0'))
  id('progress').style.width=d.upright?100*d.lift+'%':d.demo?100*(d.t/d.end)+'%':'0'
  put('speed',Math.round(d.speed))
  for(let k of ['heading','yaw','height','tilt'])put(k,d[k].toFixed(k==='tilt'?2:1).replace(/^-0\.0+$/,'0.0')+(k==='height'?' mm':k==='yaw'?'°/s':'°'))
@@ -223,7 +216,6 @@ async function connect(){
       send('bellyTest')
     }
     if(location.hash==='#roll')send('rollTest')
-    if(location.hash==='#motors'||location.hash==='#stand')send('motors')
     if(location.hash==='#stand')send('trail')
     if(location.hash==='#hoops')send('rig')
     if(location.hash==='#hills'||location.hash==='#rails'){
@@ -241,7 +233,8 @@ async function connect(){
    lastPacket=data
   }
   const wasm=unpack('engine')
-  worker.postMessage({wasm},[wasm.buffer])
+  const standard=new URLSearchParams(location.search).get('servos')==='standard'
+  worker.postMessage({wasm,standard},[wasm.buffer])
   renderer=await initRenderer(canvas,unpack('robot'))
   resize()
  }catch(e){error(e)}
@@ -309,7 +302,7 @@ function action(a){
  if(a==='bellyTest')flash('Inverted · Stock chassis',1250)
  if(a==='rollTest')flash('Roll hoops · Tap Self-right',1250)
  if(a==='recover'||a==='reset')flash('')
- if(a==='motors')flash(state.motors?'Standard servos':'Servo simulation · Hops and recovery can fail',2200)
+ if(a==='motors'&&!id('servoSettings').matches(':popover-open'))flash(state.motors?'Servo variation off':'Servo variation on')
  if(a==='rig')flash(state.rig?'Stock chassis':'Experimental roll hoops',1400)
  if(a==='stop')flash(state.fallen?'Manual control':'Stopping',800)
 }
@@ -347,8 +340,8 @@ window.onkeydown=e=>{
  if(e.repeat){if(k===' '||e.key.startsWith('Arrow'))e.preventDefault();return}
  if([...keyNames,'SHIFT','C','F'].includes(k)){e.preventDefault();keys.add(k);inputs();return}
  if(k==='H')id('help').click()
- if(k==='ESCAPE'){servoProfile.open=false;action('stop')}
- if((k==='ENTER'||k===' ')&&(e.target.id==='servoSwitch'||servoProfile.contains(e.target))&&e.target.matches(':focus-visible'))return
+ if(k==='ESCAPE'){if(id('servoSettings').matches(':popover-open'))return;action('stop')}
+ if((k==='ENTER'||k===' ')&&(e.target.id==='settings'||id('servoSettings').contains(e.target))&&e.target.matches(':focus-visible'))return
  if(/^[1-6]$/.test(k))$('[data-scene="'+(k-1)+'"]').click()
  let op={M:'motors',X:'recover',I:'bellyTest',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
  if(op){e.preventDefault();action(op)}

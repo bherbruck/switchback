@@ -4,7 +4,7 @@ Run `node fork-test.mjs` in app/ to check the private motor snapshot and live pi
 
 # Four-leg training with servo variation
 
-See [training-servo](training-servo/) to repeat the search, compare both controllers on matched routes and inspect the hardware assumptions. From the app directory, run `node motors-test.mjs` to check torque accounting, profile switches, resets and cancellation. The standard model remains the default. Use **M** or the **#motors** link for the sensitivity model.
+See [training-servo](training-servo/) to repeat the search, compare both controllers on matched routes and inspect the hardware assumptions. From the app directory, run `node motors-test.mjs` to check torque accounting, profile switches, resets and cancellation. The browser starts with motor set 427. Use **M** or the gear menu to switch models. The **?servos=standard** query selects the standard model for reference demos. Headless tests still use standard motors unless a motor seed is supplied.
 
 # Uneven-ground recovery
 

@@ -27,7 +27,7 @@ self.onmessage=async({data})=>{
   try{
     if(data.wasm){
       const mj=await load({wasmBinary:gunzipSync(data.wasm),locateFile:file=>file});
-      sim=new Simulation(mj);
+      sim=new Simulation(mj,2,427,{motorSeed:data.standard?0:427});
       self.postMessage({version:mj.mj_versionString()});
     }else frame(data.now,data.events);
   }catch(e){self.postMessage({error:String(e?.stack||e)})}

@@ -24,34 +24,36 @@
 <span class="space"></span><span id="connection"><i></i><span id="health">Starting</span></span>
 <span class="sep right"></span>
 <button id="help" title="Keyboard controls (H)" aria-label="Keyboard controls"><i data-i="keyboard"></i><span>Controls</span></button>
+<button id="settings" popovertarget="servoSettings" aria-label="Servo settings" title="Servo settings"><i data-i="cog"></i></button>
+<section id="servoSettings" popover aria-labelledby="settingsTitle">
+ <div class="servoHead"><h2 id="settingsTitle">Servo settings</h2><button popovertarget="servoSettings" popovertargetaction="hide" aria-label="Close settings"><i data-i="x"></i></button></div>
+ <button id="servoSwitch" class="toggle" data-act="motors" role="switch" aria-checked="true" aria-controls="servoProfile">Servo variation <kbd>M</kbd><i aria-hidden="true"></i></button>
+ <p>Simulates gear backlash, bus delay and voltage drop. Changing settings restarts the course.</p>
+ <div id="servoProfile">
+  <div class="servoHead"><strong>Motor set <span id="sampleId"></span></strong><button data-act="resample" title="Restart this course with a new set of servos"><i data-i="shuffle"></i>New set</button></div>
+  <dl>
+   <div><dt>Mean backlash</dt><dd id="meanPlay"></dd></div>
+   <div><dt>Bus period</dt><dd id="period"></dd></div>
+   <div><dt>Rest voltage</dt><dd id="supplyRest"></dd></div>
+   <div><dt>Latency</dt><dd id="latency"></dd></div>
+   <div><dt>Loaded voltage</dt><dd id="supply"></dd></div>
+   <div><dt>Torque · 1 s RMS</dt><dd id="rms"></dd></div>
+   <div><dt>Peak torque</dt><dd id="torque"></dd></div>
+   <div><dt>Rated torque</dt><dd>0.98 N·m</dd></div>
+  </dl>
+  <p>Torque readings show the highest load across 12 servos. Heating is unmeasured.</p>
+ </div>
+</section>
 <button id="full" title="Full screen" aria-label="Full screen"><i data-i="maximize"></i></button>
 </header>
 <main>
 <section id="viewport" aria-label="MuJoCo 3D simulation">
 <canvas id="scene" width="1520" height="1000"></canvas>
 <div class="hud top">
- <div class="mode"><i id="led"></i><b id="mode">Manual</b><span class="sep"></span><span id="time">00:00.0</span></div>
- <button id="servoSwitch" data-act="motors" role="switch" aria-checked="false" aria-label="Servo variation" aria-controls="servoProfile" title="Toggle simulated servo variation and restart the course (M)"><i aria-hidden="true"></i><span>Servo<span class="servoLong"> variation</span><span class="servoShort">s</span></span></button>
  <span class="space"></span>
  <label class="select"><i data-i="orbit"></i><select id="camera" aria-label="Camera"><option value="0">Orbit</option><option value="1">Follow</option><option value="2">Top</option></select><i data-i="chevron-down"></i></label>
  <button data-act="home" title="Restore camera (Home)" aria-label="Restore camera"><i data-i="crosshair"></i></button>
 </div>
-<details id="servoProfile" hidden>
- <summary title="Simulated supply under load and highest 1 s RMS torque across 12 servos. Open for profile settings."><span>Sim</span><b id="supply"></b><b id="rms"></b><i data-i="chevron-down"></i></summary>
- <div class="servoCard">
-  <div class="servoHead"><strong>Simulation <span id="sampleId"></span></strong><button data-act="resample" title="Sample a new servo set and restart this course"><i data-i="shuffle"></i>New set</button></div>
-  <dl>
-   <div><dt>Rest voltage</dt><dd id="supplyRest"></dd></div>
-   <div><dt title="Mean backlash">Mean play</dt><dd id="meanPlay"></dd></div>
-   <div><dt title="Update period">Period</dt><dd id="period"></dd></div>
-   <div><dt>Latency</dt><dd id="latency"></dd></div>
-   <div><dt>Peak torque</dt><dd id="torque"></dd></div>
-   <div><dt>Rated torque</dt><dd>0.98 N·m</dd></div>
-  </dl>
-  <p>Supply under load and highest 1 s RMS torque. Heating is unmeasured.</p>
-  <p>A new set restarts the course. Hops and recovery can fail.</p>
- </div>
-</details>
 <div id="notice" role="status"></div>
 <div class="hud bottom">
  <div id="drive"></div>
@@ -112,7 +114,7 @@
 <figure><img loading="lazy" src="drilled.png" alt="Front-left motor bracket with a rounded cable opening"><figcaption>Earlier J1 hip bracket · 5052-H32 aluminum</figcaption></figure></section>
 <section class="split" id="training"><div><small>03 &nbsp; / &nbsp; TRAINING</small><h2>How it finds its feet.</h2>
 <p>We trained the four-leg balance controller in MuJoCo with different amounts of gear play, command delay and voltage drop. Both the old and new controllers stayed upright in 72 varied-motor runs. The new one turns 10% faster while walking and strafes 17% faster. Average peak tilt increased from 3.48° to 3.60°.</p>
-<p>Press <kbd>M</kbd> to simulate a set of servos. Open the voltage readout to try another set. The slalom demo uses simulated position and heading to steer through the gates. Manual driving leaves steering to you.</p>
+<p>Servo variation is on by default. Open the gear menu to inspect backlash, voltage and torque or try a new motor set. The slalom demo uses simulated position and heading to steer through the gates. Manual driving leaves steering to you.</p>
 <p>Try <b>Biped run</b> on Flat or press <kbd>U</kbd> to hop up yourself. On Flat with servo variation on, Switchback rehearses takeoffs in a second simulation while it plants its feet. It checks how close the legs get to the ground and how well the robot balances after the hop. On 12 new motor sets, 19 of 24 runs finished without losing balance or touching the floor outside the feet. Upright motion can exceed the rated servo load. Use the drive keys to take over. On hills and rails, the two-leg controller adjusts each step using body motion and the relative height of the rear feet.</p>
 <p>Press <kbd>I</kbd> to drop the robot onto its lid. Let it settle, then press <kbd>X</kbd> to try a trained roll. Press X again to cancel or <kbd>K</kbd> to compare experimental roll hoops. Earlier tests with standard servos ended upright after 51 of 60 drops. With varied motors, all six stock recovery attempts failed. Traction, heating and landing loads still need physical tests.</p>
 <a href="https://github.com/bherbruck/switchback/tree/main/training-servo">Four-leg training ↗</a> · <a href="https://github.com/bherbruck/switchback/tree/main/training-stand">Two-leg training ↗</a></div>
@@ -122,7 +124,7 @@
 <dialog id="shortcuts">
 <h2>Driving controls<span class="space"></span><button id="close" aria-label="Close"><i data-i="x"></i></button></h2>
 <p>On Flat, Random hills or Step rails, choose Biped run to hop, walk and land. On Flat the robot pauses to balance before landing. Press N for a new layout or click the course again to restore the original. On any course, press U or the bottom gamepad button to hop up or land. Keep steering through the change. Release movement keys to balance in place. P pauses. R resets to the stock robot.</p><p>J kicks sideways. After a fall, press X or tap Self-right. To cancel, tap Stop or press Esc, Space or X. Press I to drop the stock chassis upside down on this terrain. Use K to start an inverted drop with experimental hoops, then press X. The Hoops button restarts your current course with the other chassis.</p>
-<p>M toggles simulated servo variation and restarts the course. Open the voltage readout to see the current profile or try a new set. Hops and recovery can fail with different servo timing, supply voltage and backlash. Upright torque can exceed the rated load. Simulation only.</p>
+<p>M toggles simulated servo variation and restarts the course. Open Servo settings in the header to see the current profile or try a new set. Hops and recovery can fail with different servo timing, supply voltage and backlash. Upright torque can exceed the rated load. Simulation only.</p>
 <button id="invert" class="go">Invert stock chassis <kbd>I</kbd></button>
 <div id="bindings"></div>
 <p>Drag the scene to orbit. Scroll or pinch to zoom. A gamepad’s left stick moves the robot and the right stick turns it.</p>
