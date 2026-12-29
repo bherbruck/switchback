@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "switchback",
+  "name": "Switchback",
+  "kind": "model",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "min_app_version": "0.75.0",
+  "summary": "A 12-servo quadruped with a folded aluminum chassis. Drive it on four legs or two in the browser simulator.",
+  "description": "WORKSHOP.md",
+  "category": "mechanical",
+  "tags": [
+    "robotics",
+    "quadruped",
+    "sheet-metal",
+    "mechanism",
+    "mujoco",
+    "simulation"
+  ],
+  "files": [
+    {
+      "path": "hardware/Switchback.sc",
+      "role": "design"
+    },
+    {
+      "path": "hardware/Yokes/Blanks.sc",
+      "role": "design"
+    },
+    {
+      "path": "hardware/Preview.3mf",
+      "role": "preview"
+    },
+    {
+      "path": "hardware/Switchback.step",
+      "role": "preview"
+    },
+    {
+      "path": "docs/cover.png",
+      "role": "image"
+    },
+    {
+      "path": "docs/drive.gif",
+      "role": "image"
+    },
+    {
+      "path": "docs/upright.png",
+      "role": "image"
+    },
+    {
+      "path": "docs/patterns.png",
+      "role": "image"
+    }
+  ]
+}
+
