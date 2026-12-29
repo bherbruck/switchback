@@ -36,7 +36,7 @@ for(let i=0;i<workerData.n;i++){
   if(g.count===1200&&!at.length)at=[...d.qpos,...d.qvel]
   if(g.desc===2)drop=g.before
   if(g.count>1200&&!g.desc){peak=Math.max(peak,Math.abs(g.pitch-1.098));if(g.z<.16||peak>.43){fail='fall '+t;break}}
-  for(let j=0;j<d.ncon;j++){let ar=d.contact,it=ar.get(j),[a,b]=it.geom;it.delete();ar.delete();if(a||![6,11,16,21].includes(b)){if(!bad)first=[t,b];bad++}}
+  for(let j=0;j<d.ncon;j++){let ar=d.contact,it=ar.get(j),[a,b]=it.geom;it.delete();ar.delete();if(!((a===0&&s.toes.includes(b))||(b===0&&s.toes.includes(a)))){if(!bad)first=[t,b];bad++}}
   if(g.done&&!land)land=t
  }
  if(!fail&&(!land||s.state().tilt>12))fail='landing'

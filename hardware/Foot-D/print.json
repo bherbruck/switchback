@@ -1,0 +1,291 @@
+{
+ "commands": [
+  {
+   "command": "material.create",
+   "params": {
+    "name": "TPU",
+    "density_g_cm3": 1.17
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ballRadius",
+    "expression": "13 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slotWidth",
+    "expression": "2.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "soleBase",
+    "expression": "4.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pinBore",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "headBore",
+    "expression": "8.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "toolBore",
+    "expression": "9.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "seatOffset",
+    "expression": "9.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pitch",
+    "expression": "10.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pinHeight",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Round contact surface",
+    "center": [
+     0,
+     0,
+     "ballRadius"
+    ],
+    "radius": "ballRadius",
+    "operation": "new",
+    "body_name": "Sole"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Shin slot",
+    "corner": [
+     -16,
+     "-slotWidth/2",
+     "soleBase + slotWidth/2"
+    ],
+    "length": 32,
+    "width": "slotWidth",
+    "height": 28,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Rounded slot root",
+    "base": [
+     -16,
+     0,
+     "soleBase + slotWidth/2"
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "radius": "slotWidth/2",
+    "height": 32,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear M3 clearance",
+    "base": [
+     "-pitch/2",
+     -16,
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "pinBore",
+    "height": 32,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear button and washer seat",
+    "base": [
+     "-pitch/2",
+     "seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "headBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear nut and washer seat",
+    "base": [
+     "-pitch/2",
+     "-seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "toolBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front M3 clearance",
+    "base": [
+     "pitch/2",
+     -16,
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "pinBore",
+    "height": 32,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front button and washer seat",
+    "base": [
+     "pitch/2",
+     "-seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "headBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front nut and washer seat",
+    "base": [
+     "pitch/2",
+     "seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "toolBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "material.assign",
+   "params": {
+    "bodies": [
+     "Sole"
+    ],
+    "material": "TPU"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Sole"
+    ],
+    "color": "#303841",
+    "pbr": {
+     "metallic": 0,
+     "roughness": 0.73,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "file.save",
+   "params": {
+    "path": "Switchback-J4-Foot-D.sc",
+    "cache": true,
+    "overwrite": true
+   }
+  }
+ ]
+}

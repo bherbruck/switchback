@@ -20,7 +20,7 @@ for(let t=0;t<17000;t++){
  }
  s.tick(1)
  if(s.hind?.count>1200&&!s.hind.desc)peak=Math.max(peak,Math.abs(s.hind.pitch-1.098))
- for(let j=0;j<s.d.ncon;j++){let ar=s.d.contact,it=ar.get(j),[a,b]=it.geom;it.delete();ar.delete();if(a||![6,11,16,21].includes(b))contacts++}
+ for(let j=0;j<s.d.ncon;j++){let ar=s.d.contact,it=ar.get(j),[a,b]=it.geom;it.delete();ar.delete();if(!((a===0&&s.toes.includes(b))||(b===0&&s.toes.includes(a))))contacts++}
 }
 console.log({peak,contacts})
 if(peak>.2||contacts||s.revision!==1||s.hind||s.steps!==17000)throw Error('motion check failed')

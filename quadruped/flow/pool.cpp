@@ -21,7 +21,7 @@ mjModel* model[48];
 double *initq,*bank;
 int N;
 const double PI=3.141592653589793;
-const int J[12]={7,8,9,11,12,13,15,16,17,19,20,21};
+const int J[12]={7,8,9,10,11,12,13,14,15,16,17,18};
 inline double sq(double v){return v*v;}
 inline double clip(double v,double b){return max(-b,min(b,v));}
 void reset(Env& e){
@@ -31,7 +31,7 @@ void reset(Env& e){
  if(!e.d)e.d=mj_makeData(m);
  auto d=e.d;
  mj_resetData(m,d);
- copy(initq,initq+23,d->qpos);
+ copy(initq,initq+19,d->qpos);
  d->qpos[2]+=(id%5==1?0.:.007);
  e.t=0;e.row=e.rng()%30;if(e.u()<.40)e.row=e.rng()%6;e.horizon=175+e.rng()%438;
  e.a[0]=e.a[1]=0;e.leg=0;e.rate=0;for(int k=0;k<6;k++)e.past[k]=e.filtered[k]=0;
@@ -51,7 +51,7 @@ void obs(Env& e,float* x){
  // Measured knee and pitch velocities, reduced in left/right and front/back pairs.
  x[6]=x[7]=0;
  for(int l=0;l<4;l++){
-  double v=d->qvel[8+l*4]*.11;
+  double v=d->qvel[8+l*3]*.11;
   x[6]+=(l%2?-1:1)*v;x[7]+=(l>=2?-1:1)*v;
  }
  const double* ref=bank+(e.row*1248+2*e.t)*27;
@@ -70,7 +70,7 @@ API int start(int n,double* q,double* refs,float* out,int seed){
   char filename[100],err[2000];sprintf_s(filename,"worlds/%d.xml",j);
   auto m=model[j]=mj_loadXML(filename,nullptr,err,2000);
   if(!m){printf("%s\n",err);return -2;}
-  if(m->nu!=12||m->nq!=23||m->nsensordata!=6)return -3;
+  if(m->nu!=12||m->nq!=19||m->nv!=18||m->nsensordata!=6)return -3;
  }
  // Allocate separate state for every model topology in use via reset on change.
  #pragma omp parallel for

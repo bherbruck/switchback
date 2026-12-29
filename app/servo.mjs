@@ -1,5 +1,5 @@
 import {clip} from './world.mjs'
-export const joint=[7,8,9,11,12,13,15,16,17,19,20,21]
+export const joint=[7,8,9,10,11,12,13,14,15,16,17,18]
 
 export function servoStep(sim,u){
   const {d,mj,M}=sim

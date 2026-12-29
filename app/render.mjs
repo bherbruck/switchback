@@ -22,7 +22,7 @@ function view(eye,look){
 function bodyToes(transforms){
  const result=new Float32Array(12);
  for(let j=0;j<4;j++){
-  const x=j<2?.142:-.142, y=j%2===0?.12175:-.12175;
+  const x=j<2?.142:-.142, y=j%2===0?.120679:-.120679;
   for(let k=0;k<3;k++){
    const i=64*(j+1)+4*k;
    result[3*j+k]=transforms[i]*x+transforms[i+1]*y+transforms[i+2]*.013+transforms[i+3];

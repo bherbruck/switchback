@@ -21,7 +21,7 @@ class Balance:
   if step%10==0:
    w,x,y,z=d.qpos[3:7]
    gyro=d.sensordata[3:5]
-   a,b,c,f=d.qvel[8:21:4]
+   a,b,c,f=d.qvel[8:18:3]
    # Gravity projection stands in for a fused attitude estimate.
    obs=np.array([60*(w*x+y*z),60*(w*y-x*z),1.6*gyro[0],1.6*gyro[1],
                  *self.state,.11*(a-b+c-f),.11*(a+b-c-f)],np.float32)

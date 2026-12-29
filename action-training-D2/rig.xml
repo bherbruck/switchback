@@ -1,0 +1,122 @@
+<mujoco model="native">
+  <compiler angle="radian" autolimits="true" />
+  <asset />
+  <worldbody>
+    <body name="Frame" pos="0 0 0" xyaxes="1 0 0 0 1 0">
+      <freejoint />
+      <site name="imu_site" pos="0 0 .1934" size=".002" rgba="0 0 0 0" />
+      <inertial pos="0.0010158634738845875 0.003575188321155904 0.19324978716422925" mass="0.815420635828224" fullinertia="0.0015396569201004996 0.00397844401706101 0.005261566635933747 2.9615288392149664e-06 -1.1933119076177625e-07 -1.9672607886110573e-05" />
+      <body name="FLR_2" pos="0.11800000000000001 0.054 0.195" xyaxes="0 0 1 0 -1 0">
+        <inertial pos="0.011469065290619446 -0.003417285674410962 0.02008022082024689" mass="0.07850124808161346" fullinertia="1.833935785368893e-05 2.3725584871330736e-05 2.352462250586813e-05 1.3853666551847474e-07 -1.4944344851352069e-06 1.6478984140127227e-06" />
+        <joint name="FLR" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5585053606381855 0.5585053606381855" armature=".00015" damping=".035" frictionloss=".015" />
+        <body name="FLH_2" pos="0 -0.026000000000000002 0.024" xyaxes="1 0 0 0 0 1">
+          <inertial pos="-0.061297938344725446 0.001345415628965684 0.014762664746830733" mass="0.0825596388160116" fullinertia="1.675635043326129e-05 7.41262283359742e-05 6.818083080743775e-05 -2.245080993855027e-06 1.2944226555401843e-05 1.1206036876999087e-06" />
+          <joint name="FLH" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5235987755982988 1.5707963267948966" armature=".00015" damping=".035" frictionloss=".015" />
+          <body name="FLK_2" pos="-0.08600000000000003 0 0.039536" xyaxes="1 -5.551115123125783e-17 0 5.551115123125783e-17 1 0">
+            <inertial pos="-0.03582476949199733 0.005428372026686 0.0023177338921943247" mass="0.0220514481603098" fullinertia="1.3869340703842056e-06 2.6473448850460088e-05 2.7539242335239666e-05 1.1894810209895365e-06 2.081232609314356e-07 -2.239535614369323e-07" />
+            <joint name="FLK" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-2.059488517353309 0" armature=".00015" damping=".035" frictionloss=".015" />
+            <body name="FLA_2" pos="-0.095 5.684341886080802e-17 0.0011430000000000008" xyaxes="1.0000000000000002 5.551115123125783e-17 0 -5.551115123125783e-17 1.0000000000000002 0">
+              <inertial pos="-0.0009483982592763847 1.1372883601822448e-07 -1.4187036766625775e-18" mass="0.012018958176017315" fullinertia="9.541708508567216e-07 8.859078379117523e-07 6.797527595945905e-07 1.0449803487348414e-11 9.72615260650459e-12 -3.217014867796375e-08" />
+              <geom name="FLtoe" type="sphere" pos="-0.001 0.0 0.0" size="0.013000000000000001" rgba="0 0 0 0" group="3" friction="0.9 .003 .0001" solref=".0035 1" condim="4" />
+            </body>
+            <geom name="FLlower" type="box" pos="-0.042 0 0.001143" size="0.053 0.012 0.001143" rgba="0 0 0 0" group="3" />
+            <geom name="FLKReturn" type="box" pos="-0.0415 0.0138796 0.00525" size="0.0425 .0018796 .00525" rgba="0 0 0 0" group="3" />
+          </body>
+          <geom name="FLupper" type="box" pos="-0.043 0 0.001143" size="0.056 0.014 0.001143" rgba="0 0 0 0" group="3" />
+          <geom name="FLcase" type="box" pos="-0.0735 0 0.020911" size="0.02261 0.01236 0.018625" rgba="0 0 0 0" group="3" />
+          <geom name="FLHReturn" type="box" pos="-0.043 0.0158796 0.00525" size="0.044 .0018796 .00525" rgba="0 0 0 0" group="3" />
+        </body>
+        <geom name="FLhip" type="box" pos="0.012 -0.0073750000000000005 0.024" size="0.02261 0.018625 0.01236" rgba="0 0 0 0" group="3" />
+      </body>
+      <body name="FRR_2" pos="0.11800000000000001 -0.054 0.195" xyaxes="0 0 1 0 -1 0">
+        <inertial pos="0.011469065290619447 0.0034172856744109606 0.020080220820246898" mass="0.07850124808161346" fullinertia="1.8339357853688937e-05 2.3725584871330736e-05 2.3524622505868136e-05 -1.3853666551847347e-07 -1.4944344851352103e-06 -1.647898414012716e-06" />
+        <joint name="FRR" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5585053606381855 0.5585053606381855" armature=".00015" damping=".035" frictionloss=".015" />
+        <body name="FRH_2" pos="0 0.026000000000000002 0.024" xyaxes="1 0 0 0 0 1">
+          <inertial pos="-0.061297938344725446 -0.0013454156289657401 -0.014762664746830734" mass="0.08255963881601157" fullinertia="1.6756350433261284e-05 7.41262283359742e-05 6.81808308074377e-05 2.245080993855028e-06 -1.2944226555401843e-05 1.1206036876999093e-06" />
+          <joint name="FRH" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5235987755982988 1.5707963267948966" armature=".00015" damping=".035" frictionloss=".015" />
+          <body name="FRK_2" pos="-0.08600000000000003 0 -0.039536" xyaxes="1 -5.551115123125783e-17 0 5.551115123125783e-17 1 0">
+            <inertial pos="-0.03582476949199737 -0.0054283720266858695 -0.0023177338921943217" mass="0.022051448160309805" fullinertia="1.3869340703842156e-06 2.6473448850460166e-05 2.7539242335239757e-05 -1.1894810209895297e-06 -2.081232609314356e-07 -2.2395356143693198e-07" />
+            <joint name="FRK" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-2.059488517353309 0" armature=".00015" damping=".035" frictionloss=".015" />
+            <body name="FRA_2" pos="-0.095 5.684341886080802e-17 -0.0011430000000000008" xyaxes="1.0000000000000002 5.551115123125783e-17 0 -5.551115123125783e-17 1.0000000000000002 0">
+              <inertial pos="-0.0009483982592763849 1.1372883601822448e-07 2.325666405526532e-18" mass="0.012018958176017315" fullinertia="9.541708508567205e-07 8.859078379117517e-07 6.797527595945907e-07 1.0449803487245122e-11 9.726152606480379e-12 -3.217014867796388e-08" />
+              <geom name="FRtoe" type="sphere" pos="-0.001 0.0 0.0" size="0.013000000000000001" rgba="0 0 0 0" group="3" friction="0.9 .003 .0001" solref=".0035 1" condim="4" />
+            </body>
+            <geom name="FRlower" type="box" pos="-0.042 0 -0.001143" size="0.053 0.012 0.001143" rgba="0 0 0 0" group="3" />
+            <geom name="FRKReturn" type="box" pos="-0.0415 -0.0138796 -0.00525" size="0.0425 .0018796 .00525" rgba="0 0 0 0" group="3" />
+          </body>
+          <geom name="FRupper" type="box" pos="-0.043 0 -0.001143" size="0.056 0.014 0.001143" rgba="0 0 0 0" group="3" />
+          <geom name="FRcase" type="box" pos="-0.0735 0 -0.020911" size="0.02261 0.01236 0.018625" rgba="0 0 0 0" group="3" />
+          <geom name="FRHReturn" type="box" pos="-0.043 -0.0158796 -0.00525" size="0.044 .0018796 .00525" rgba="0 0 0 0" group="3" />
+        </body>
+        <geom name="FRhip" type="box" pos="0.012 0.0073750000000000005 0.024" size="0.02261 0.018625 0.01236" rgba="0 0 0 0" group="3" />
+      </body>
+      <body name="RLR_2" pos="-0.11800000000000001 0.054 0.195" xyaxes="0 0 1 0 -1 0">
+        <inertial pos="0.011469065290619447 -0.0034172856744109606 -0.020080220820246898" mass="0.07850124808161346" fullinertia="1.833935785368895e-05 2.372558487133075e-05 2.352462250586815e-05 1.3853666551847347e-07 1.4944344851352103e-06 -1.647898414012716e-06" />
+        <joint name="RLR" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5585053606381855 0.5585053606381855" armature=".00015" damping=".035" frictionloss=".015" />
+        <body name="RLH_2" pos="0 -0.026000000000000002 -0.024" xyaxes="1 0 0 0 0 1">
+          <inertial pos="-0.06129793834472544 0.0013454156289657401 0.014762664746830734" mass="0.08255963881601157" fullinertia="1.675635043326129e-05 7.412622833597414e-05 6.818083080743764e-05 -2.2450809938550297e-06 1.294422655540187e-05 1.120603687699909e-06" />
+          <joint name="RLH" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5235987755982988 1.5707963267948966" armature=".00015" damping=".035" frictionloss=".015" />
+          <body name="RLK_2" pos="-0.086 2.842170943040401e-17 0.039536" xyaxes="1 -5.551115123125783e-17 0 5.551115123125783e-17 1 0">
+            <inertial pos="-0.03582476949199739 0.005428372026685899 0.0023177338921943217" mass="0.022051448160309805" fullinertia="1.3869340703842111e-06 2.6473448850460155e-05 2.7539242335239744e-05 1.1894810209895289e-06 2.0812326093143518e-07 -2.2395356143693182e-07" />
+            <joint name="RLK" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-2.059488517353309 0" armature=".00015" damping=".035" frictionloss=".015" />
+            <body name="RLA_2" pos="-0.09500000000000003 0 0.0011430000000000008" xyaxes="1.0000000000000002 5.551115123125783e-17 0 -5.551115123125783e-17 1.0000000000000002 0">
+              <inertial pos="-0.0009483982592763988 1.1372883604506164e-07 -1.4799695307896112e-18" mass="0.012018958176017315" fullinertia="9.54170850856722e-07 8.859078379117532e-07 6.797527595945923e-07 1.0449803487258368e-11 9.726152606424707e-12 -3.2170148677963805e-08" />
+              <geom name="RLtoe" type="sphere" pos="-0.001 0.0 0.0" size="0.013000000000000001" rgba="0 0 0 0" group="3" friction="0.9 .003 .0001" solref=".0035 1" condim="4" />
+            </body>
+            <geom name="RLlower" type="box" pos="-0.042 0 0.001143" size="0.053 0.012 0.001143" rgba="0 0 0 0" group="3" />
+            <geom name="RLKReturn" type="box" pos="-0.0415 0.0138796 0.00525" size="0.0425 .0018796 .00525" rgba="0 0 0 0" group="3" />
+          </body>
+          <geom name="RLupper" type="box" pos="-0.043 0 0.001143" size="0.056 0.014 0.001143" rgba="0 0 0 0" group="3" />
+          <geom name="RLcase" type="box" pos="-0.0735 0 0.020911" size="0.02261 0.01236 0.018625" rgba="0 0 0 0" group="3" />
+          <geom name="RLHReturn" type="box" pos="-0.043 0.0158796 0.00525" size="0.044 .0018796 .00525" rgba="0 0 0 0" group="3" />
+        </body>
+        <geom name="RLhip" type="box" pos="0.012 -0.0073750000000000005 -0.024" size="0.02261 0.018625 0.01236" rgba="0 0 0 0" group="3" />
+      </body>
+      <body name="RRR_2" pos="-0.11800000000000001 -0.054 0.195" xyaxes="0 0 1 0 -1 0">
+        <inertial pos="0.011469065290619446 0.003417285674410962 -0.02008022082024689" mass="0.07850124808161346" fullinertia="1.8339357853688944e-05 2.372558487133075e-05 2.352462250586815e-05 -1.3853666551847474e-07 1.4944344851352069e-06 1.6478984140127227e-06" />
+        <joint name="RRR" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5585053606381855 0.5585053606381855" armature=".00015" damping=".035" frictionloss=".015" />
+        <body name="RRH_2" pos="0 0.026000000000000002 -0.024" xyaxes="1 0 0 0 0 1">
+          <inertial pos="-0.061297938344725446 -0.0013454156289656836 -0.014762664746830738" mass="0.08255963881601158" fullinertia="1.6756350433261287e-05 7.41262283359742e-05 6.818083080743781e-05 2.2450809938550305e-06 -1.2944226555401857e-05 1.1206036876999082e-06" />
+          <joint name="RRH" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-0.5235987755982988 1.5707963267948966" armature=".00015" damping=".035" frictionloss=".015" />
+          <body name="RRK_2" pos="-0.086 2.842170943040401e-17 -0.039536" xyaxes="1 -5.551115123125783e-17 0 5.551115123125783e-17 1 0">
+            <inertial pos="-0.03582476949199733 -0.005428372026685967 -0.002317733892194324" mass="0.022051448160309805" fullinertia="1.386934070384214e-06 2.6473448850460098e-05 2.7539242335239666e-05 -1.1894810209895373e-06 -2.0812326093143645e-07 -2.2395356143693235e-07" />
+            <joint name="RRK" type="hinge" pos="0 0 0" axis="0 0 1" ref="0" range="-2.059488517353309 0" armature=".00015" damping=".035" frictionloss=".015" />
+            <body name="RRA_2" pos="-0.09500000000000003 0 -0.0011430000000000008" xyaxes="1.0000000000000002 5.551115123125783e-17 0 -5.551115123125783e-17 1.0000000000000002 0">
+              <inertial pos="-0.000948398259276398 1.1372883604506168e-07 2.3348752909609083e-18" mass="0.012018958176017312" fullinertia="9.54170850856721e-07 8.859078379117523e-07 6.797527595945913e-07 1.0449803487299939e-11 9.726152606227016e-12 -3.2170148677963924e-08" />
+              <geom name="RRtoe" type="sphere" pos="-0.001 0.0 0.0" size="0.013000000000000001" rgba="0 0 0 0" group="3" friction="0.9 .003 .0001" solref=".0035 1" condim="4" />
+            </body>
+            <geom name="RRlower" type="box" pos="-0.042 0 -0.001143" size="0.053 0.012 0.001143" rgba="0 0 0 0" group="3" />
+            <geom name="RRKReturn" type="box" pos="-0.0415 -0.0138796 -0.00525" size="0.0425 .0018796 .00525" rgba="0 0 0 0" group="3" />
+          </body>
+          <geom name="RRupper" type="box" pos="-0.043 0 -0.001143" size="0.056 0.014 0.001143" rgba="0 0 0 0" group="3" />
+          <geom name="RRcase" type="box" pos="-0.0735 0 -0.020911" size="0.02261 0.01236 0.018625" rgba="0 0 0 0" group="3" />
+          <geom name="RRHReturn" type="box" pos="-0.043 -0.0158796 -0.00525" size="0.044 .0018796 .00525" rgba="0 0 0 0" group="3" />
+        </body>
+        <geom name="RRhip" type="box" pos="0.012 0.0073750000000000005 -0.024" size="0.02261 0.018625 0.01236" rgba="0 0 0 0" group="3" />
+      </body>
+      <body name="RollHoops"><geom type="capsule" fromto="0.078 -0.058 0.215 0.078 -0.042 0.315" size=".004" density="1150"/><geom type="capsule" fromto="0.078 -0.042 0.315 0.078 -0.017 0.3375" size=".004" density="1150"/><geom type="capsule" fromto="0.078 -0.017 0.3375 0.078 0 0.345" size=".004" density="1150"/><geom type="capsule" fromto="0.078 0 0.345 0.078 0.017 0.3375" size=".004" density="1150"/><geom type="capsule" fromto="0.078 0.017 0.3375 0.078 0.042 0.315" size=".004" density="1150"/><geom type="capsule" fromto="0.078 0.042 0.315 0.078 0.058 0.215" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 -0.058 0.215 -0.078 -0.042 0.315" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 -0.042 0.315 -0.078 -0.017 0.3375" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 -0.017 0.3375 -0.078 0 0.345" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 0 0.345 -0.078 0.017 0.3375" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 0.017 0.3375 -0.078 0.042 0.315" size=".004" density="1150"/><geom type="capsule" fromto="-0.078 0.042 0.315 -0.078 0.058 0.215" size=".004" density="1150"/></body><geom name="hull" type="box" pos="0.0 0.0 0.195" size="0.11850000000000001 0.06659999999999999 0.0205" rgba="0 0 0 0" group="3" />
+    </body>
+    <geom name="ground" type="plane" pos="0.0 0.0 0.0" size="2.5 1.25 0.01" rgba=".25 .31 .35 1" friction="0.9 .003 .0001" quat="1 0.0 0.0 0" />
+    <light pos="0 -1 2" dir="0 .35 -1" type="directional" />
+  </worldbody>
+  <actuator>
+    <motor name="FLR" joint="FLR" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="FLH" joint="FLH" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="FLK" joint="FLK" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="FRR" joint="FRR" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="FRH" joint="FRH" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="FRK" joint="FRK" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RLR" joint="RLR" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RLH" joint="RLH" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RLK" joint="RLK" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RRR" joint="RRR" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RRH" joint="RRH" ctrllimited="true" ctrlrange="-1.6 1.6" />
+    <motor name="RRK" joint="RRK" ctrllimited="true" ctrlrange="-1.6 1.6" />
+  </actuator>
+  <option timestep="0.001" integrator="implicitfast" cone="elliptic" />
+  <sensor>
+    <accelerometer name="accel" site="imu_site" />
+    <gyro name="gyro" site="imu_site" />
+  </sensor>
+  <size memory="1M" />
+</mujoco>

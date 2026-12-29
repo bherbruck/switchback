@@ -39,6 +39,12 @@ export function world(mj,scene,seed,rig=false){
     xml=xml.replace('<geom name="hull"','<body name="RollHoops">'+tubes+'</body><geom name="hull"');
   }
   const M=mj.MjModel.from_xml_string(xml),d=new mj.MjData(M);
+  // A fixed foot still has a CAD mesh and a collision body but no passive joint.
+  // 7 floating base coordinates + 12 motor angles, no ankle state.
+  if(M.nq!==19||M.nv!==18||M.nu!==12||M.nbody!==(rig?19:18)){
+    d.delete();M.delete();
+    throw Error("Unexpected Switchback fixed-foot model layout.");
+  }
   const side=M.nhfield?M.hfield_nrow[0]:0, grade=scene===1?-Math.tan(Math.PI/15):0;
   const z=side?Float32Array.from(M.hfield_data,(v)=>v*M.hfield_size[2]+M.geom_pos[2]):new Float32Array();
   const terrain={scene,seed,rig,side,grade,z,blocks:def.blocks};

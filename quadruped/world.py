@@ -37,9 +37,9 @@ def xml(grade=(0,0),key=None,scale=1.,mu=.9,mass=0,dt=.001,seed=None,course=None
   floor.set('pos',f'0 0 {mn}')
  if pads:
   for code in ['FL','FR','RL','RR']:
-   b=r.find(f".//body[@name='{code}A_2']")
-   g=b.find(f"geom[@name='{code}toe']")
-   E.SubElement(b,'site',name=code+'pad',pos=g.get('pos'),size='.0132',type='sphere',rgba='0 0 0 0')
+   g=r.find(f".//geom[@name='{code}toe']")
+   b=r.find(f".//geom[@name='{code}toe']/..")
+   E.SubElement(b,'site',name=code+'pad',pos=g.get('pos','0 0 0'),size=str(float(g.get('size'))+.0002),type='sphere',rgba='0 0 0 0')
    E.SubElement(r.find('sensor'),'touch',name=code+'force',site=code+'pad')
  for i,(x,y,l,w,h) in enumerate(obstacles(course)):
   E.SubElement(r.find('worldbody'),'geom',name='obstacle'+str(i),type='box',size=f'{l/2} {w/2} {h/2}',pos=f'{x} {y} {h/2}',friction=f'{mu} .003 .0001')
@@ -47,7 +47,7 @@ def xml(grade=(0,0),key=None,scale=1.,mu=.9,mass=0,dt=.001,seed=None,course=None
   b=E.SubElement(r.find('worldbody/body'),'body',name='payload',pos='0 0 .23')
   E.SubElement(b,'inertial',mass=str(mass),pos='0 0 0',diaginertia=' '.join([str(mass*.00065)]*3))
  r.find('option').set('timestep',str(dt))
- E.SubElement(r,'size',memory="1M")
+ if r.find("size") is None:E.SubElement(r,'size',memory="1M")
  return E.tostring(r,encoding='unicode')
 def generate():
  rng=np.random.default_rng(9223)

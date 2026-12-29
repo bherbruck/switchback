@@ -8,7 +8,8 @@ struct Gait {
  auto pos=d->geom_xpos; auto com=d->subtree_com+3;auto v=d->subtree_linvel+3;auto H=d->subtree_angmom+3;
  auto R=d->xmat+9;auto q=d->qpos;
  double yaw=atan2(-R[1],R[4]),c=cos(yaw),s=sin(yaw);
- double dx=com[0]-(pos[48]+pos[63])*.5,dy=com[1]-(pos[49]+pos[64])*.5;
+ auto left=pos+3*toe[2],right=pos+3*toe[3];
+ double dx=com[0]-(left[0]+right[0])*.5,dy=com[1]-(left[1]+right[1])*.5;
  double X=dx*c+dy*s,Y=-dx*s+dy*c;
  double z=com[2];
  double V=v[0]*c+v[1]*s+(H[1]*c-H[0]*s)/(.42)-X*v[2]/.263;
@@ -72,7 +73,7 @@ API void dynamic(int n,int T,double *a,double*b,double*x,double *params,double *
     cost+=5.*(sq(pitch/.095)+sq(g.state[5]/.1)*.28+sq((ang-goal)/.19)+sq((dx-goalx)/.041)+sq((dy-goaly)/.035));
    }
    clip+=advance1(d,u);
-   for(int j=0;j<d->ncon;j++){int h=d->contact[j].geom[1];if(d->contact[j].geom[0]!=0||(h!=16&&h!=21))score+=.1;}
+   for(int j=0;j<d->ncon;j++){if(contactFoot(d->contact[j])<2)score+=.1;}
   }
   o[0]=score+(cost+.19*clip)/T;o[1]=dx;o[2]=dy;o[3]=ang;o[4]=goalx;o[5]=goaly;o[6]=goal;o[7]=clip;o[8]=peak;o[9]=score;
  }

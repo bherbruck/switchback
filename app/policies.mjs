@@ -47,8 +47,9 @@ export class Balance {
       o[1]=60*(w*y-x*z)
       o[2]=1.6*g[3];o[3]=1.6*g[4]
       o[4]=st[0];o[5]=st[1]
-      o[6]=.11*(v[8]-v[12]+v[16]-v[20])
-      o[7]=.11*(v[8]+v[12]-v[16]-v[20])
+      // Four knee velocities in the rigid-foot model. Every leg has three axes.
+      o[6]=.11*(v[8]-v[11]+v[14]-v[17])
+      o[7]=.11*(v[8]+v[11]-v[14]-v[17])
       if(this.free) {
         for(let j=0;j<4;j++) {
           o[8+j*2]=(ref[j*3+1]-.72)*3

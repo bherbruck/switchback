@@ -6,12 +6,17 @@ handle=os.add_dll_directory(Path('mjpath.txt').read_text().strip())
 p=C.CDLL(str(Path('pool.dll').resolve()))
 P=C.c_void_p
 p.evals.argtypes=[C.c_int]*3+[P]*3
-assert p.start()==23
+p.evals.restype=None
+NQ,NV=19,18
+STATE=NQ+NV
+if p.start()!=NQ:raise RuntimeError('Rebuild pool.dll for the fixed-foot robot.xml')
 initial=np.array(json.load(open('initial.json')))
-idx=np.array([7,8,9,11,12,13,15,16,17,19,20,21])
+idx=np.arange(7,NQ)
+assert initial.shape==(STATE+12,)
 def simulate(x,u,stride=10):
- n,t,_=u.shape
- x=np.ascontiguousarray(np.broadcast_to(x,(n,45)),dtype='d');u=np.ascontiguousarray(u,dtype='d')
+ n,t,k=u.shape
+ if k!=12 or stride<=0:raise ValueError("Expected 12 actuators and positive stride")
+ x=np.ascontiguousarray(np.broadcast_to(x,(n,STATE)),dtype='d');u=np.ascontiguousarray(u,dtype='d')
  y=np.empty((n,(t+stride-1)//stride,80))
  p.evals(n,t,stride,*[v.ctypes.data for v in (x,u,y)])
  return y
@@ -22,7 +27,7 @@ def fmt(y):
  print('time ang rate zIMU xCOM zCOM offset headFoot hip knee footZ sat others')
  for i,r in enumerate(y):
   if i%5==4 or i==len(y)-1:
-   print((i+1)*10,*(round(v,3) for v in (theta(r),-r[27],r[47],r[48],r[50],r[48]-.5*(r[57]+r[60]),r[53],r[16],r[17],r[59],r[77],r[79])))
+   print((i+1)*10,*(round(v,3) for v in (theta(r),-r[NQ+4],r[47],r[48],r[50],r[48]-.5*(r[57]+r[60]),r[53],r[14],r[15],r[59],r[77],r[79])))
 def expand(v):
  return np.stack([v[...,0],v[...,1],v[...,2],-v[...,0],v[...,1],v[...,2],v[...,3],v[...,4],v[...,5],-v[...,3],v[...,4],v[...,5]],axis=-1)
 def train(eval,x,steps,sigma,name,population=40,seed=22):

@@ -4,7 +4,8 @@ import {world,clip} from './world.mjs';
 import {Planner} from './planner.mjs';
 import {Balance,Support} from './policies.mjs';
 import nets from './nets.json' with {type:'json'};
-const neutral=[0,0,0,0],joint=[7,8,9,11,12,13,15,16,17,19,20,21],rad=180/Math.PI;
+import {joint} from './servo.mjs';
+const neutral=[0,0,0,0],rad=180/Math.PI;
 const smooth=u=>(u=clip(u,0,1),u*u*u*(10+u*(6*u-15)));
 const nonzero=c=>c[0]!==0||c[1]!==0||c[2]!==0;
 const norm=c=>Math.max(Math.abs(c[0]),Math.abs(c[1]),Math.abs(c[2]));
@@ -71,7 +72,7 @@ export class Simulation {
   }
   action(op,value,...args){
     if((this.upright||this.recovery)&&['policy','trim'].includes(op))return;
-    
+
     switch(op){
       case 'rig':this.reset(this.scene,0,!this.terrain.rig);break;
       case 'rollTest':

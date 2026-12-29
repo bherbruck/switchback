@@ -5,7 +5,7 @@ const zero=n=>new Float64Array(n);
 const rows=(n,m)=>Array.from({length:n},()=>zero(m));
 const clip=(x,a=0,b=1)=>min(b,max(a,x));
 const smooth=x=>(x=clip(x),x*x*x*(10+x*(6*x-15)));
-const hx=[142,142,-142,-142], hy=[121.75,-121.75,121.75,-121.75];
+const hx=[142,142,-142,-142], hy=[120.679,-120.679,120.679,-120.679];
 const PAIRS=[[0,3],[1,2]];
 function advance([x,y,a],[u,v,t]) {
  const c=cos(a+t/2),s=sin(a+t/2);
@@ -86,7 +86,7 @@ function inverseIK(q,xyz,yaw,feet,weights){
    hip=atan2(dy,h)-atan2(w,z);
    dx=x+13*(pitch+knee+.52);dy=y-13*hip;
   }
-  q[7+4*j]=hip;q[8+4*j]=pitch;q[9+4*j]=knee;
+  q[7+3*j]=hip;q[8+3*j]=pitch;q[9+3*j]=knee;
  }
 }
 const settings=[
@@ -113,7 +113,7 @@ export class Planner {
    return {id,body:M.geom_bodyid[id],local:M.geom_pos.slice(id*3,id*3+3)};
   });
   this.n=round(this.period*100);const size=5*this.n+1;
-  this.q=rows(size,23);this.v=rows(size,22);this.acc=rows(size,22);
+  this.q=rows(size,M.nq);this.v=rows(size,M.nv);this.acc=rows(size,M.nv);
   this.err=rows(size,2);this.mult=zero(size);
   this.generate([0,0,0]);
  }
@@ -153,14 +153,14 @@ export class Planner {
   for(let i=0;i<N;i++)inverseIK(q[i],body[i],yaw[i],feet[i],weight[i]);
   for(let i=0;i<N;i++){
    const p=max(0,i-1),s=min(N-1,i+1),dt=(s-p)*.01;
-   for(let j=0;j<22;j++){
+   for(let j=0;j<M.nv;j++){
     const k=j<3?j:j+1;
     v[i][j]=j===5?(yaw[s]-yaw[p])/dt:(j===3||j===4?0:(q[s][k]-q[p][k])/dt);
    }
   }
   const xpos=data.xpos,xmat=data.xmat,qp=data.qpos,qv=data.qvel,qa=data.qacc;
   const req=this.req.GetView(),J=this.jac.GetView(),points=Array.from({length:4},()=>[0,0,0]);
-  const arm=M.dof_armature,damping=M.dof_damping,nv=22;
+  const arm=M.dof_armature,damping=M.dof_damping,nv=M.nv;
   for(let i=0;i<N;i++){
    const p=max(0,i-1),s=min(N-1,i+1),dt=(s-p)*.01;
    const a=acc[i],u=v[i],z=q[i],w=weight[i];
@@ -197,7 +197,7 @@ export class Planner {
     mj.mj_jac(M,data,this.jac,null,pt,this.toes[j].body);
     // The only motor columns coupled to this foot belong to its own leg.
     for(let k=0;k<3;k++){
-     const ix=6+4*j+k;
+     const ix=6+3*j+k;
      const tau=req[ix]+arm[ix]*a[ix]+damping[ix]*u[ix]-(J[ix]*tx+J[ix+nv]*ty+J[ix+2*nv]*tz);
      ref[i][3*j+k]=z[ix+1]+(tau+.015*tanh(u[ix]/.045)+.5*u[ix])/30;
     }
@@ -288,4 +288,3 @@ export class Planner {
   return cmd;
  }
 }
-

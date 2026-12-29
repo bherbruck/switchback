@@ -1,0 +1,406 @@
+{
+ "insertion": [
+  {
+   "elapsed_ms": 28063.3626,
+   "measurements": 57,
+   "pairs": [
+    {
+     "a": "Sole",
+     "at": -4.0,
+     "b": "FL shin",
+     "first_contact": -20.0,
+     "from": [
+      148.18230927747453,
+      121.97899999999997,
+      11.221533778656013
+     ],
+     "min_clearance": 0.1569999999998828,
+     "overlap_intervals": [
+      [
+       -20.0,
+       0.0
+      ]
+     ],
+     "to": [
+      148.18230927747453,
+      121.82200000000009,
+      11.221533778656013
+     ],
+     "unchecked_steps": 0
+    }
+   ],
+   "pairs_culled": 0,
+   "pairs_tested": 1,
+   "sampling": "Measured only at the 57 positions tried, at most 0.5 mm apart: a closer pass between two positions is not ruled out.",
+   "steps": 57
+  }
+ ],
+ "paths": [
+  {
+   "boolean_ms": 38.671,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 65.38,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 1,
+   "pairs_cleared": 0,
+   "pairs_excluded": 0,
+   "pairs_intersected": 1,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "head and M3 washer1",
+     "b": "Sole",
+     "boolean_ms": 38.671,
+     "ms": 38.68,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 1,
+   "truncated": false,
+   "unchecked": []
+  },
+  {
+   "boolean_ms": 41.715,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 80.211,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 2,
+   "pairs_cleared": 0,
+   "pairs_excluded": 0,
+   "pairs_intersected": 2,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "M3 insertion1",
+     "b": "Sole",
+     "boolean_ms": 35.038,
+     "ms": 35.043,
+     "tessellate_ms": 0.0
+    },
+    {
+     "a": "FL shin",
+     "b": "M3 insertion1",
+     "boolean_ms": 6.677,
+     "ms": 6.684,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 2,
+   "truncated": false,
+   "unchecked": []
+  },
+  {
+   "boolean_ms": 39.363,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 66.31,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 2,
+   "pairs_cleared": 1,
+   "pairs_excluded": 0,
+   "pairs_intersected": 1,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "socket1",
+     "b": "Sole",
+     "boolean_ms": 39.363,
+     "ms": 39.37,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 1,
+   "truncated": false,
+   "unchecked": []
+  },
+  {
+   "boolean_ms": 26.841,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 50.933,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 2,
+   "pairs_cleared": 1,
+   "pairs_excluded": 0,
+   "pairs_intersected": 1,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "head and M3 washer-1",
+     "b": "Sole",
+     "boolean_ms": 26.841,
+     "ms": 26.848,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 1,
+   "truncated": false,
+   "unchecked": []
+  },
+  {
+   "boolean_ms": 41.664,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 73.51,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 2,
+   "pairs_cleared": 0,
+   "pairs_excluded": 0,
+   "pairs_intersected": 2,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "M3 insertion-1",
+     "b": "Sole",
+     "boolean_ms": 35.712,
+     "ms": 35.721,
+     "tessellate_ms": 0.0
+    },
+    {
+     "a": "FL shin",
+     "b": "M3 insertion-1",
+     "boolean_ms": 5.952,
+     "ms": 5.956,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 2,
+   "truncated": false,
+   "unchecked": []
+  },
+  {
+   "boolean_ms": 37.012,
+   "budget_exceeded": false,
+   "budget_s": 240.0,
+   "checked": 1,
+   "count": 0,
+   "interferences": [],
+   "ms": 62.995,
+   "pairs_below_threshold": 0,
+   "pairs_candidate": 1,
+   "pairs_cleared": 0,
+   "pairs_excluded": 0,
+   "pairs_intersected": 1,
+   "pairs_not_checked": 0,
+   "skipped_pairs": 0,
+   "slowest": [
+    {
+     "a": "socket-1",
+     "b": "Sole",
+     "boolean_ms": 37.012,
+     "ms": 37.019,
+     "tessellate_ms": 0.0
+    }
+   ],
+   "tessellate_ms": 0.0,
+   "threads": 1,
+   "truncated": false,
+   "unchecked": []
+  }
+ ],
+ "assembly": {
+  "boolean_ms": 15678.777,
+  "budget_exceeded": false,
+  "budget_s": 120.0,
+  "checked": 10,
+  "count": 2,
+  "interferences": [
+   {
+    "a": "Body3",
+    "a_part": {
+     "component": "M3x221",
+     "path": [
+      "M3x221:1"
+     ],
+     "path_ids": [
+      32
+     ]
+    },
+    "area_mm2": 33.738526941399826,
+    "b": "Body4",
+    "b_part": {
+     "component": "Nut1",
+     "path": [
+      "Nut1:1"
+     ],
+     "path_ids": [
+      39
+     ]
+    },
+    "bbox": {
+     "max": [
+      148.50000000000003,
+      132.8290001666232,
+      15.5
+     ],
+     "min": [
+      145.49999999999997,
+      130.42899975596143,
+      12.5
+     ]
+    },
+    "center": [
+     147.03910644683737,
+     131.59335309387112,
+     13.95131829799454
+    ],
+    "intent": "intended: thread engagement (M3)",
+    "volume_mm3": 1.684043412729005
+   },
+   {
+    "a": "Body7",
+    "a_part": {
+     "component": "M3x22-1",
+     "path": [
+      "M3x22-1:1"
+     ],
+     "path_ids": [
+      55
+     ]
+    },
+    "area_mm2": 33.738526941398995,
+    "b": "Body8",
+    "b_part": {
+     "component": "Nut-1",
+     "path": [
+      "Nut-1:1"
+     ],
+     "path_ids": [
+      62
+     ]
+    },
+    "bbox": {
+     "max": [
+      138.50000000000003,
+      110.92900024403855,
+      15.5
+     ],
+     "min": [
+      135.49999999999997,
+      108.52899983337686,
+      12.5
+     ]
+    },
+    "center": [
+     137.03910644683734,
+     109.76464690612895,
+     14.048681702005426
+    ],
+    "intent": "intended: thread engagement (M3)",
+    "volume_mm3": 1.6840434127289827
+   }
+  ],
+  "ms": 9278.473,
+  "pairs_below_threshold": 0,
+  "pairs_candidate": 21,
+  "pairs_cleared": 4,
+  "pairs_excluded": 0,
+  "pairs_intersected": 17,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+   {
+    "a": "Body7",
+    "b": "Body8",
+    "boolean_ms": 4576.617,
+    "ms": 4912.878,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Body3",
+    "b": "Body4",
+    "boolean_ms": 3709.439,
+    "ms": 4083.386,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Sole",
+    "b": "Body3",
+    "boolean_ms": 2533.427,
+    "ms": 2533.434,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Sole",
+    "b": "Body7",
+    "boolean_ms": 1985.002,
+    "ms": 1985.009,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Body1",
+    "b": "Body3",
+    "boolean_ms": 415.511,
+    "ms": 415.519,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "FL shin",
+    "b": "Body7",
+    "boolean_ms": 359.37,
+    "ms": 359.379,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "FL shin",
+    "b": "Body3",
+    "boolean_ms": 347.462,
+    "ms": 347.477,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Body6",
+    "b": "Body7",
+    "boolean_ms": 340.687,
+    "ms": 340.697,
+    "tessellate_ms": 0.0
+   }
+  ],
+  "tessellate_ms": 0.0,
+  "thread_engagements": [
+   {
+    "a": "Body3",
+    "b": "Body4",
+    "designation": "M3",
+    "engagement_length_mm": 2.1899999999999977
+   },
+   {
+    "a": "Body7",
+    "b": "Body8",
+    "designation": "M3",
+    "engagement_length_mm": 2.1899999999999977
+   }
+  ],
+  "threads": 16,
+  "truncated": false,
+  "unchecked": []
+ },
+ "sha256": "b57f78bd171307401ff0063ad917be0bd66df578f269a5c4b5f9d2318132d120"
+}

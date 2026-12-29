@@ -15,7 +15,7 @@ export class Recovery {
     if(this.active)return
     this.active=true
     this.stage='Gathering'
-    this.entry=this.u.slice()
+    this.entry=this.u.slice(); this.settle=this.entry.some((x,j)=>Math.abs(x-down.stance[j])>.02)?1650:1050
     this.t=0
     this.stable=0
     this.rollTime=this.tipTime=0
@@ -40,7 +40,7 @@ export class Recovery {
         this.tipTime=this.t
         this.nose=R[15]<0
       }
-      const ready=this.tipTime?this.tipTime+1340:1050
+      const ready=this.tipTime?this.tipTime+1340:this.settle
       if(this.tipTime&&this.t-this.tipTime<550){
         this.stage='Tipping'
         if(this.nose)this.u.set([-.54,-.50,-1.5],0)
@@ -51,10 +51,12 @@ export class Recovery {
         this.side=R[16]<0?-1:1
         this.rollTime=this.t
       }
+      // The mirrored rig needs a slightly faster push to clear the balance point.
+      const interval=s.terrain.rig&&this.side<0?156:165
       const elapsed=this.t-this.rollTime
-      if(this.rollTime&&elapsed<roll.length*165){
+      if(this.rollTime&&elapsed<roll.length*interval){
         this.stage='Rolling'
-        const row=roll[Math.floor(elapsed/165)]
+        const row=roll[Math.floor(elapsed/interval)]
         for(let j=0;j<12;j++){
           const i=this.side===1?j%6:(j+3)%6
           this.u[j]=row[i]*(j%3===0?this.side:1)

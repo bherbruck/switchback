@@ -1,0 +1,151 @@
+{
+  "variant": "Switchback-J4D2",
+  "revision": "All four shin return flange end setbacks 8 mm. Each 85 mm bend spans Z 25 to 110 mm. Full 2.286 mm web retained. Square return termination in developed blank. Vendor acceptance and fatigue remain open.",
+  "flats": {
+    "shin-cut.dxf": {
+      "loops": 1,
+      "bounds_mm": [
+        -22.4912,
+        6.0,
+        12.0,
+        121.0
+      ],
+      "flat_area_mm2": 2771.7033663199977,
+      "sha256": "c369a3365a3befd2a855aa72cc12cd2895d34594eece10715bf902941dd4d9f1"
+    },
+    "shin-drilled.dxf": {
+      "loops": 8,
+      "bounds_mm": [
+        -22.4912,
+        6.0,
+        12.0,
+        121.0
+      ],
+      "flat_area_mm2": 2684.078497679998,
+      "sha256": "7138c15b7d8bfb433d8500e0bbad738e764b2673e98a54200de6d29b8e8cf6df"
+    }
+  },
+  "checks": [
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 446
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 446
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 487
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 488
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 489
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 492
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 516
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 514
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 446
+    },
+    {
+      "checked": 208,
+      "count": 0,
+      "pairs_not_checked": 0,
+      "skipped_pairs": 0,
+      "pairs_candidate": 446
+    }
+  ],
+  "unchanged_body_COM_shift_mm": {
+    "reference": 0.0,
+    "posed": 0.0
+  },
+  "assembly_g": 1595.4378167233397,
+  "shin_removal": {
+    "FL shin": {
+      "mass_g": 0.5317940179223832,
+      "centroid_mm": [
+        156.29627075374773,
+        124.71812675711828,
+        21.000000000000075
+      ]
+    },
+    "FR shin": {
+      "mass_g": 0.531794017922369,
+      "centroid_mm": [
+        127.70372924625208,
+        -124.71812675711863,
+        20.999999999999353
+      ]
+    },
+    "RL shin": {
+      "mass_g": 0.531794017922369,
+      "centroid_mm": [
+        -127.70372924625208,
+        124.71812675711863,
+        20.999999999998924
+      ]
+    },
+    "RR shin": {
+      "mass_g": 0.5317940179223761,
+      "centroid_mm": [
+        -156.29627075374725,
+        -124.71812675711824,
+        20.9999999999995
+      ]
+    }
+  },
+  "sha256": {
+    "sc": "be5cb3a4cf4972b28a69fb0a2cd7764dede639650cc55b4fe1b4f81d69ca29cf",
+    "step": "c4723cc1de7808be4d6db3d71742ccd9de0b4d1c5b81369632c830873be704c4"
+  },
+  "check": {
+    "closed": 208,
+    "max_saved_COM_delta_mm": 0.0
+  },
+  "step": {
+    "closed": 208,
+    "max_saved_COM_delta_mm": 1.2849684686939927e-13
+  }
+}

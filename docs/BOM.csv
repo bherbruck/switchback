@@ -1,15 +1,12 @@
-﻿Item or allocation,Qty,USD each if observed,Source or review,Scope | US project | checked 2026-12-28 | stock and lead times unconfirmed unless stated
-Waveshare ST3215 12 V 22414 / RB-Wav-571,12,28.34,https://www.robotshop.com/products/waveshare-30kg-serial-bus-servo-high-precision-torque-w-360-deg-encoder,Restocking at US listing. Count each housing and its output disk together. Confirm sample horn and screw kit.
-NMB L-840ZZ,4,,https://nmbtc.com/parts/l-840zz/,4 x 8 x 3 mm shielded ball bearing. Confirm distributor availability.
-Bolt Depot 6377 A2 M3 x 5,32,0.05,https://boltdepot.com/Product-Details?product=6377,"Horn candidate only. Verify mating thread, head and seating before ordering."
+Item,Quantity,Reference USD each,Source,J4D2 prototype assumptions and open checks
+12 V STS3215 TTL (C018 model assumption),12,,https://ftservo.github.io/ftservo-wiki/en/products/models/st-3215-c018/main/,"55 g envelope. Verify markings, damping and speed. One bundled cable per servo assumed."
+Accu SSCF-M3-4-A2 candidate,32,,https://accu-components.com/us/metric-cap-head-screws/3815-SSCF-M3-4-A2,"M3 x 4, check thread engagement in hip and knee horns"
 Bolt Depot 6378 A2 M3 x 6,4,0.05,https://boltdepot.com/Product-Details?product=6378,Side tabs to clinch nuts. Check 2.5 mm hex drive and engagement.
 PEM S-M3-0,4,,https://sendcutsend.com/guidelines/hardware/catalog/,Press into sidewalls on inside before bending. Verify process and lot.
-Case screw 2 x 6 ST3215 kit candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,"Envelope modeled as M2. Verify supplied self-tapping screws, quantity and pilot. Do not substitute a machine screw."
+Knee case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,"Envelope only, check OEM thread form and actual depth"
 Camera Module 3 Standard candidate,1,29.25,https://www.adafruit.com/product/5657,"Mechanical envelope with locating screws. Cable, focus and connector review outstanding."
 Pi Zero 2 W candidate,1,,https://www.adafruit.com/product/5291,"PCB footprint and assumed populated height. Include storage, camera cable, regulated logic power and mount."
-Waveshare Bus Servo Adapter A candidate,1,,https://docs.waveshare.com/ST3215_Servo/Serial-Debugging-Tool-Use,"Data interface only. Separate branch power, protection and harness required."
-MEAN WELL GST280A12-C6P candidate,1,,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST280A12-C6P/7703681,"External supply candidate. Regeneration, fault current, protection, cabling and connector ratings unresolved."
-Integration items,1,,S8-baseline.md,"Tether, branch protection and disconnect, harness and strain relief, adhesives, compliant returns, sensor and computer supports, guards, DC conversion and thermal validation outstanding."
+Waveshare Bus Servo Adapter (A),2,,https://docs.waveshare.com/Bus_Servo_Adapter_A/FAQ,Separate fused motor feeds required. 5 A limit per board. One board shown in CAD. Second board mounting open.
 Roll case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,Provisional 2 x 5 envelope. Confirm OEM thread and pilot. No verified SKU.
 Bolt Depot 6363 M2 x 6,4,,https://boltdepot.com/Product-Details?product=6363,Camera restraint. Check PCB edge and plastics.
 Bolt Depot 6364 M2 x 8,8,0.11,https://boltdepot.com/Product-Details?product=6364,Processor and adapter mounting.
@@ -26,24 +23,18 @@ S8 Bus adapter spacer 1 1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-al
 S8 Lens bezel,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | Lens bezel
 S8 Camera insulator,1,,https://cshyde.com/viewitems/ecific-optically-clear-transparent-films-1/mylar-polyester-pet-film,"Die cut nonmetallic PET 0.50 mm, custom quote required | Camera insulator"
 J1 FL offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-S8 FL femur,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | FL femur
-S8 FL shin,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | FL shin
-S8 FL axle,1,,https://www.metricmetal.com/product/stainless-steel/round-bar-stainless-steel/,"4 mm stainless stock, finish grind | FL axle"
-S8 FL sole,1,,S8-baseline.md,TPU prototype | FL sole
 J1 FR offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-S8 FR femur,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | FR femur
-S8 FR shin,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | FR shin
-S8 FR axle,1,,https://www.metricmetal.com/product/stainless-steel/round-bar-stainless-steel/,"4 mm stainless stock, finish grind | FR axle"
-S8 FR sole,1,,S8-baseline.md,TPU prototype | FR sole
 J1 RL offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-S8 RL femur,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | RL femur
-S8 RL shin,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | RL shin
-S8 RL axle,1,,https://www.metricmetal.com/product/stainless-steel/round-bar-stainless-steel/,"4 mm stainless stock, finish grind | RL axle"
-S8 RL sole,1,,S8-baseline.md,TPU prototype | RL sole
 J1 RR offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-S8 RR femur,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | RR femur
-S8 RR shin,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | RR shin
-S8 RR axle,1,,https://www.metricmetal.com/product/stainless-steel/round-bar-stainless-steel/,"4 mm stainless stock, finish grind | RR axle"
-S8 RR sole,1,,S8-baseline.md,TPU prototype | RR sole
 Accu SSCF-M3-4-A2-R360 candidate,16,,https://accu-components.com/us/metric-cap-head-screws/250413-SSCF-M3-4-A2-R360,"Only if thread type, lock patch and seating confirmed on roll disk"
 Pitch case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,Unverified 2 x 5 envelope. FAQ describes 2 x 6 self-tapper. Check actual OEM stock and safe penetration.
+J4 hourglass Upper,4,,https://app.oshcut.com/catalog/sheet,"5052-H32 0.090 in sheet 120, form then finish holes separately"
+J4D2 shin,4,,https://app.oshcut.com/catalog/sheet,85 mm return. Two M3 holes replace the old bearing. Review termination with fabricator.
+Foot D,4,,https://now.formlabs.com/resources/tpu-90a-sls,One prototype first. Fused TPU 90A powder. Use Foot-D/Foot-D.3mf at 100%.
+M3 x 22 ISO 7380-1 button head,8,,https://accu-components.com/us/socket-button-screws/8285-SSB-M3-22-A4,2 mm hex. Verify grip on printed part.
+M3 ISO 7089 flat washer,16,,https://accu-components.com/us/metric-flat-washers/415470-HPW-M3-V1-A2,"OD 7 mm, 0.5 mm thick. One under each head and nut."
+M3 x 0.5 ISO 4032 hex nut,8,,https://www.aspenfasteners.com/m3-0-5-din-934-iso-4032-metric-hex-finished-nuts-a2-stainless-steel/,5.5 mm wrench. Test retention after compression and creep.
+3S 2200 mAh 50C Zeee Shorty XT60,1,,https://zeeebattery.com/products/zeee-3s-lipo-battery-2200mah-50c-xt60,"One installed. 75 x 34 x 26.5 mm. 137 g. Envelope only. Strap, routing and strain relief unresolved."
+Gens ace iMars S100,1,,,"Off-board charger, excluded from robot mass."
+Extra 5264-3P leads,12,,,"9 x 300 mm and 3 x 900 mm additional to the 12 bundled leads. Check polarity, gauge and ratings."
+Power and control integration,1,,,"Independent distribution, fusing, switch, low voltage protection, compute regulation, IMU, guards, mounts and harness pending."

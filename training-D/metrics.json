@@ -1,0 +1,196 @@
+{
+  "training": {
+    "before": {
+      "flat": {
+        "n": 6,
+        "ms": 24570,
+        "failed": 0,
+        "tilt": 0.5164,
+        "peak": 1.1914,
+        "rot": 0.1586,
+        "lin": 49.3361,
+        "ang": 278.9635,
+        "effort": 0.2364,
+        "clips": 54
+      },
+      "terrain": {
+        "n": 9,
+        "ms": 35090,
+        "failed": 0,
+        "tilt": 2.8265,
+        "peak": 4.4556,
+        "rot": 0.2365,
+        "lin": 63.4594,
+        "ang": 365.8396,
+        "effort": 0.2588,
+        "clips": 89
+      },
+      "combined": {
+        "n": 15,
+        "ms": 59660,
+        "failed": 0,
+        "tilt": 1.9025,
+        "peak": 3.1499,
+        "rot": 0.2054,
+        "lin": 57.8101,
+        "ang": 331.0891,
+        "effort": 0.2498,
+        "clips": 143
+      }
+    },
+    "after": {
+      "flat": {
+        "n": 6,
+        "ms": 24570,
+        "failed": 0,
+        "tilt": 0.3449,
+        "peak": 0.9007,
+        "rot": 0.1147,
+        "lin": 38.4603,
+        "ang": 209.3598,
+        "effort": 0.2375,
+        "clips": 0
+      },
+      "terrain": {
+        "n": 9,
+        "ms": 35090,
+        "failed": 0,
+        "tilt": 2.8136,
+        "peak": 4.3183,
+        "rot": 0.2288,
+        "lin": 61.6385,
+        "ang": 355.3997,
+        "effort": 0.2573,
+        "clips": 55
+      },
+      "combined": {
+        "n": 15,
+        "ms": 59660,
+        "failed": 0,
+        "tilt": 1.8261,
+        "peak": 2.9512,
+        "rot": 0.1832,
+        "lin": 52.3672,
+        "ang": 296.9838,
+        "effort": 0.2494,
+        "clips": 55
+      }
+    }
+  },
+  "test": {
+    "before": {
+      "flat": {
+        "n": 8,
+        "ms": 49740,
+        "failed": 0,
+        "tilt": 0.4802,
+        "peak": 1.133,
+        "rot": 0.1475,
+        "lin": 50.3701,
+        "ang": 281.4415,
+        "effort": 0.2329,
+        "clips": 158
+      },
+      "terrain": {
+        "n": 12,
+        "ms": 69200,
+        "failed": 0,
+        "tilt": 1.6283,
+        "peak": 3.4769,
+        "rot": 0.2501,
+        "lin": 67.6363,
+        "ang": 382.4215,
+        "effort": 0.2586,
+        "clips": 141
+      },
+      "combined": {
+        "n": 20,
+        "ms": 118940,
+        "failed": 0,
+        "tilt": 1.169,
+        "peak": 2.5393,
+        "rot": 0.2091,
+        "lin": 60.7298,
+        "ang": 342.0295,
+        "effort": 0.2483,
+        "clips": 299
+      },
+      "demos": {
+        "n": 6,
+        "ms": 133800,
+        "failed": 0,
+        "tilt": 2.3211,
+        "peak": 4.5758,
+        "rot": 0.2249,
+        "lin": 56.5989,
+        "ang": 326.9994,
+        "effort": 0.2377,
+        "clips": 307
+      },
+      "tracked": {
+        "cruise": 196.3423,
+        "arcSpeed": 90.8119,
+        "arcTurn": 31.9814,
+        "pivot": 49.243,
+        "afterRelease": 8.3936
+      }
+    },
+    "after": {
+      "flat": {
+        "n": 8,
+        "ms": 49740,
+        "failed": 0,
+        "tilt": 0.3224,
+        "peak": 0.9526,
+        "rot": 0.1123,
+        "lin": 41.1885,
+        "ang": 224.558,
+        "effort": 0.2339,
+        "clips": 0
+      },
+      "terrain": {
+        "n": 12,
+        "ms": 69200,
+        "failed": 0,
+        "tilt": 1.6258,
+        "peak": 3.4765,
+        "rot": 0.249,
+        "lin": 67.7669,
+        "ang": 382.469,
+        "effort": 0.259,
+        "clips": 139
+      },
+      "combined": {
+        "n": 20,
+        "ms": 118940,
+        "failed": 0,
+        "tilt": 1.1044,
+        "peak": 2.4669,
+        "rot": 0.1943,
+        "lin": 57.1355,
+        "ang": 319.3046,
+        "effort": 0.249,
+        "clips": 139
+      },
+      "demos": {
+        "n": 6,
+        "ms": 133800,
+        "failed": 0,
+        "tilt": 2.2643,
+        "peak": 4.4024,
+        "rot": 0.1998,
+        "lin": 53.4402,
+        "ang": 302.5995,
+        "effort": 0.2367,
+        "clips": 135
+      },
+      "tracked": {
+        "cruise": 194.9616,
+        "arcSpeed": 90.3666,
+        "arcTurn": 31.8349,
+        "pivot": 48.9621,
+        "afterRelease": 8.2509
+      }
+    }
+  }
+}

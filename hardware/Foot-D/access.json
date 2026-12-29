@@ -1,0 +1,217 @@
+{
+ "commands": [
+  {
+   "command": "inspect.sweep_clearance",
+   "params": {
+    "occurrence": "TestFoot:1",
+    "direction": [
+     0,
+     0,
+     1
+    ],
+    "bodies": [
+     "Sole"
+    ],
+    "against": [
+     "FL shin"
+    ],
+    "step": 0.5,
+    "clearance": 0.5,
+    "from": -28,
+    "to": 0
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "head and M3 washer1",
+    "body_name": "head and M3 washer1",
+    "diameter": 7,
+    "base": [
+     147,
+     85.679,
+     14
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "height": 25.75,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "head and M3 washer1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "M3 insertion1",
+    "body_name": "M3 insertion1",
+    "diameter": 3,
+    "base": [
+     147,
+     85.679,
+     14
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "height": 47.25,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "M3 insertion1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "socket1",
+    "body_name": "socket1",
+    "diameter": 8.8,
+    "base": [
+     147,
+     129.929,
+     14
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "height": 25.75,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "socket1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "head and M3 washer-1",
+    "body_name": "head and M3 washer-1",
+    "diameter": 7,
+    "base": [
+     137,
+     155.679,
+     14
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "height": 25.75,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "head and M3 washer-1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "M3 insertion-1",
+    "body_name": "M3 insertion-1",
+    "diameter": 3,
+    "base": [
+     137,
+     155.679,
+     14
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "height": 47.25,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "M3 insertion-1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "socket-1",
+    "body_name": "socket-1",
+    "diameter": 8.8,
+    "base": [
+     137,
+     111.429,
+     14
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "height": 25.75,
+    "operation": "new"
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "bodies": [
+     "socket-1"
+    ],
+    "against": [
+     "FL shin",
+     "Sole"
+    ]
+   }
+  }
+ ]
+}

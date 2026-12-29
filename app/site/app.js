@@ -318,7 +318,7 @@ new IntersectionObserver(([entry])=>{
  send('hidden',!inView)
 }, {threshold:0}).observe(canvas)
 const film=$('#film video')
-new IntersectionObserver(([entry])=>{
+if(film)new IntersectionObserver(([entry])=>{
  if(!entry.isIntersecting)film.pause()
  else if(!matchMedia('(prefers-reduced-motion: reduce)').matches)film.play().catch(()=>{})
 },{threshold:.3}).observe(film)

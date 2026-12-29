@@ -17,6 +17,10 @@ pool.advance.restype=None
 n=2048;T=24
 bank=np.load('bank.npz')
 q0=bank['q0'].copy();refs=np.ascontiguousarray(bank['ref'])
+# The recorded S8 reference banks include four unpowered ankle angles in q0.
+# Their target streams already contain only the twelve driven joints.
+if q0.shape==(23,):q0=np.delete(q0,[10,14,18,22])
+assert q0.shape==(19,)
 assert refs.shape==(30,1248,27) and refs.dtype==q0.dtype==np.float64
 obs=np.zeros((n,8),np.float32);r=np.empty(n,np.float32);done=np.empty_like(r);info=np.empty((n,4),np.float32)
 code=pool.start(n,q0.ctypes.data,refs.ctypes.data,obs.ctypes.data,seed)

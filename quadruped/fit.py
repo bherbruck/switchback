@@ -5,7 +5,7 @@ from scipy.linalg import solve_banded
 from pathlib import Path as P
 import time,sys,json
 kinds=['FL','FR','RL','RR']
-idx=np.array([i for i in range(7,23) if (i-7)%4!=3]);vi=idx-1
+idx=np.arange(7,19);vi=idx-1
 def model(mu=.9,step=0,load=0,dt=.001,visual=False):
  r=E.parse(P(__file__).with_name('physical.xml')).getroot()
  if not visual:
@@ -34,7 +34,7 @@ def ik(body,feet,roll=1):
   pitch=np.arctan2(-dx,z)-np.arctan2(96*np.sin(knee),86+96*np.cos(knee))
   hip=np.arctan2(dy,h)-np.arctan2(w,z)
   dx=x+roll*13*(pitch+knee+.52);dy=y-roll*13*hip
- q=np.zeros((len(body),23))
+ q=np.zeros((len(body),19))
  q[:,:3]=body*.001;q[:,2]-=.182
  q[:,3]=1;q[:,idx]=np.stack([hip,pitch,knee],-1).reshape(len(q),12)
  return q

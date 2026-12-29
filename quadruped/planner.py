@@ -1,10 +1,10 @@
-"""Online S8 planar gait planner. Internal distances in mm, turns in radians."""
+"""Online fixed-foot planar gait planner. Internal distances in mm, turns in radians."""
 from fit import ik,model,m,np,idx,vi,kinds,blur,smoothcorrection,CubicSpline
 from pathlib import Path
 import time,math,world
 from feedback import Balance
 from collections import deque
-HIP=np.array([[142,121.75],[142,-121.75],[-142,121.75],[-142,-121.75]])
+HIP=np.array([[142,120.679],[142,-120.679],[-142,120.679],[-142,-120.679]])
 # pair A = FL/RR, B = FR/RL
 def rot(ang,v):
  c=np.cos(ang);s=np.sin(ang)

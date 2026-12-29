@@ -1,21 +1,18 @@
-# Switchback hardware
+# Switchback J4D2 hardware
 
-Start with [Switchback.sc](Switchback.sc) in SolidCraft. This is the J1 joint revision of design iteration S8. It reopened with 183 bodies in SolidCraft CLI 0.75.0. The [live motion](https://bherbruck.github.io/switchback/) runs separately in MuJoCo.
+[Open the SolidCraft assembly](Switchback.sc) · [STEP](Switchback.step) · [Bill of materials](BOM.csv) · [Drive it](https://bherbruck.github.io/switchback/)
 
-## From CAD to simulation
+Use [Foot D](Foot-D/) with the [D2 shin](Legs/shin-drilled.step). The full model uses lightweight cosmetic threads. Open [Clamp.sc](Foot-D/Clamp.sc) for a single joint with modeled M3 hardware and the actual fastener profiles. The 3MF in Foot-D contains only the printed material. Preview.3mf shows the entire assembly.
 
-1. A coding agent generated the assembly with SolidCraft commands. [J1.json](Evidence/J1.json) records the parameters, sheet operations, bolts, materials, joint axes and initial pose. Work in an empty directory if replaying commands because the save step replaces J1.sc.
-2. The agent exported a reference-pose assembly, calculated mass properties and checked selected poses, driver paths and insertion directions. See [Evidence](Evidence) for commands and results. The checks sample motion and exclude wiring.
-3. MuJoCo uses joint axes, mass properties and simplified collision proxies. The browser renders the detailed geometry from the SolidCraft assembly. The [current flat model](../live/robot.xml) includes all four revised motor mounts.
+## Build references
 
-## Fabrication references
+* [Legs](Legs/) contains the hourglass femur and D2 shin. Form 0.090 inch 5052-H32 using the [bend schedules](Legs/shin-bends.csv). The reference is front left. Rotate the part 180° about Z for the other side and translate to its assembly position. Finish holes after forming per [Drilling.csv](Legs/Drilling.csv). Use the outline cut DXF with the drilling schedule. The drilled DXF is a separate reference and the form DXF contains annotations. Ask the fabricator to review the square termination of the shorter 85 mm flange before cutting.
+* [Enclosure](Enclosure/) covers the folded motor tray and vented lid. [Yokes](Yokes/) and the [drilling schedule](After-bending.csv) cover the single-bend motor brackets. [Parts](Parts/) holds the other custom parts. Files under Legacy-J1, J1 evidence, the J1 review and S8 baseline refer to earlier versions.
+* [SolidCraft CLI 0.75.0 sequence](Evidence/J4D2.json) reproduces the full assembly in a scratch directory. It writes local outputs. [Checks](Legs/verification.json) include the flat outline loops, 208 closed bodies after STEP import and ten collision-free sampled poses. See [foot checks](Foot-D/checks.json) separately for the threaded clamp.
+* [MuJoCo](../live/robot.xml) uses 12 actuator axes, fixed feet and ground-contact spheres. The simulation estimate is 1595.95 g, including 55 g per motor and one 137 g battery. It retains the pre-setback inertia estimate. The 1595.44 g final CAD uses shorter flanges and cosmetic threads. The difference in total mass is about 0.51 g. Printed density, wiring, mounts and electronics remain estimates.
 
-- [BOM](BOM.csv) and [body register](register.csv) cover purchased part envelopes, materials and sourcing. Stock and prices can change.
-- [Enclosure](Enclosure) contains the motor tray and access lid blanks, bend schedules and the lid drilling schedule.
-- [Yokes](Yokes) contains four bracket blanks, formed and drilled STEP geometry, bend tables and cutting DXFs. Read the [joint review](https://bherbruck.github.io/switchback/joints.html) and [drilling schedule](After-bending.csv) before quoting. Use the cut DXFs for outlines. Form DXFs include bend annotations.
-- [Parts](Parts) contains the other custom STEP parts in assembly coordinates.
-- [Baseline notes](S8-baseline.md) describe earlier electronics, assembly and supply decisions. J1 supersedes the original yokes and the fasteners for those mounts.
+## Before fabrication
 
-## What remains
+The motor model assumes the [12 V C018](https://ftservo.github.io/ftservo-wiki/en/products/models/st-3215-c018/main/). Check the actual servo revision, splines, mounting pattern and safe pilot depths on delivery. The camera and processor are mechanical placeholders. Only one driver is modeled. The battery is a keepout with mass. Its restraint, second adapter placement, harness, IMU, power conversion and protection still need design work. Use the adapters for data and design separate fused power distribution. [Waveshare](https://docs.waveshare.com/Bus_Servo_Adapter_A/FAQ) specifies a 5 A adapter maximum.
 
-Verify actual servo threads, screw lengths, wire paths, bend squareness, toe compliance and strength under repeated impacts. The current screw geometry is an envelope. The camera and controller are represented mechanically. Power is tethered, with no onboard battery included. Nothing in this repository commands physical hardware.
+Print one trial foot and measure the clamp stack. A small side protrusion is intentional. Real traction, thread retention, TPU creep, shock loads and motor temperatures are unverified. The rear shin has effectively zero clearance during one simulated maneuver. The code is a simulator and has no hardware control path.
