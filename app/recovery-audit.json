@@ -1,2372 +1,2348 @@
 [
   {
     "settleMs": 1800,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.96890364256578,
-    "startSpin": 3.6403658907218313e-9,
-    "manualMs": 4666,
-    "clipMs": 3227,
-    "atCapMs": 743,
-    "clipBelowCapMs": 2484,
+    "kg": 1.588943072997033,
+    "startTilt": 179.9690927522677,
+    "startSpin": 3.6657956446092414e-9,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
     "nonGroundContactMs": 0,
     "applied": 0,
     "peakNm": 1.6,
-    "peakSpeed": 9.873673138805646,
-    "peakMotoringSpeed": 4.712325451213747,
-    "jointLimitOvershootDeg": 1.9650437677583152,
+    "peakSpeed": 9.377877450990992,
+    "peakMotoringSpeed": 4.712231031319508,
+    "jointLimitOvershootDeg": 1.755901556858949,
     "ground": {
-      "contactMs": 5937,
-      "episodes": 26,
-      "gt1ms": 1247,
-      "gt2ms": 516,
-      "gt5ms": 17,
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
       "gt5Intervals": [
         [
-          4413,
-          4429
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
         ]
       ],
-      "peakMm": 5.907443768319544,
-      "peakAtMs": 4419,
+      "peakMm": 6.299423251375044,
+      "peakAtMs": 4430,
       "last": 6000
     },
     "geoms": {
       "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.893975355780908,
-        "peakAtMs": 1969,
-        "last": 2387
+        "peakMm": 2.6646668194441303,
+        "peakAtMs": 1964,
+        "last": 2373
       },
       "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 4.82095215569733,
-        "peakAtMs": 1773,
-        "last": 3187
+        "peakMm": 4.591248368265244,
+        "peakAtMs": 1765,
+        "last": 3180
       },
       "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 3.134792454499196,
-        "peakAtMs": 1970,
-        "last": 2387
+        "peakMm": 3.0988562348592192,
+        "peakAtMs": 1966,
+        "last": 2374
       },
       "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
+        "contactMs": 2221,
+        "episodes": 58,
         "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.988933438729158,
-        "peakAtMs": 1769,
-        "last": 3189
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.1222372312485875,
+        "peakAtMs": 1763,
+        "last": 3181
       },
       "FRcase": {
-        "contactMs": 294,
+        "contactMs": 324,
         "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
+        "gt1ms": 112,
+        "gt2ms": 22,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.554001863852611,
-        "peakAtMs": 3205,
-        "last": 3400
+        "peakMm": 2.3812158757719506,
+        "peakAtMs": 3199,
+        "last": 3415
       },
       "RRcase": {
-        "contactMs": 270,
+        "contactMs": 290,
         "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
+        "gt1ms": 107,
+        "gt2ms": 18,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.485421282090547,
-        "peakAtMs": 3206,
-        "last": 3392
+        "peakMm": 2.2419738074179465,
+        "peakAtMs": 3201,
+        "last": 3391
       },
       "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
+        "contactMs": 209,
+        "episodes": 7,
         "gt1ms": 62,
         "gt2ms": 0,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 1.4673703328410368,
+        "peakMm": 1.3993319735169878,
         "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.33399758177638655,
-        "peakAtMs": 3387,
-        "last": 3397
-      },
-      "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.10619966081610102,
-        "peakAtMs": 3391,
-        "last": 3449
+        "last": 3964
       },
       "FRlower": {
-        "contactMs": 80,
+        "contactMs": 86,
         "episodes": 1,
         "gt1ms": 0,
         "gt2ms": 0,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 0.7365979039304759,
-        "peakAtMs": 3444,
-        "last": 3467
+        "peakMm": 0.8249782628012015,
+        "peakAtMs": 3433,
+        "last": 3464
+      },
+      "RRlower": {
+        "contactMs": 58,
+        "episodes": 2,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.2540336418867285,
+        "peakAtMs": 3406,
+        "last": 3448
       },
       "RRtoe": {
-        "contactMs": 1631,
-        "episodes": 6,
-        "gt1ms": 54,
-        "gt2ms": 45,
-        "gt5ms": 17,
+        "contactMs": 1649,
+        "episodes": 9,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
         "gt5Intervals": [
           [
-            4413,
-            4429
+            4423,
+            4442
           ]
         ],
-        "peakMm": 5.907443768319544,
-        "peakAtMs": 4419,
+        "peakMm": 6.299423251375044,
+        "peakAtMs": 4430,
         "last": 6000
       },
       "FRtoe": {
-        "contactMs": 2305,
+        "contactMs": 2301,
         "episodes": 10,
-        "gt1ms": 575,
-        "gt2ms": 267,
+        "gt1ms": 538,
+        "gt2ms": 282,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 3.052249361766913,
-        "peakAtMs": 3963,
+        "peakMm": 3.2511907770285555,
+        "peakAtMs": 3956,
         "last": 6000
       },
       "FLtoe": {
-        "contactMs": 1750,
-        "episodes": 2,
-        "gt1ms": 217,
-        "gt2ms": 48,
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.6074407437086493,
-        "peakAtMs": 4574,
+        "peakMm": 2.566712847555431,
+        "peakAtMs": 4587,
         "last": 6000
       },
       "RLtoe": {
-        "contactMs": 1594,
+        "contactMs": 1583,
         "episodes": 2,
         "gt1ms": 52,
         "gt2ms": 43,
-        "gt5ms": 16,
+        "gt5ms": 14,
         "gt5Intervals": [
           [
-            4413,
-            4428
+            4425,
+            4438
           ]
         ],
-        "peakMm": 5.797407445114203,
-        "peakAtMs": 4419,
+        "peakMm": 5.622144891594516,
+        "peakAtMs": 4431,
         "last": 6000
       }
     },
-    "jointLimitTimeMs": 3926,
+    "jointLimitTimeMs": 3931,
     "jointLimitMotor": 4,
     "untilManual": {
-      "atCapMs": 743,
-      "clipMs": 3227,
-      "clipBelowCapMs": 2484,
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
       "ground": {
-        "contactMs": 4603,
-        "episodes": 26,
-        "gt1ms": 1247,
-        "gt2ms": 516,
-        "gt5ms": 17,
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
         "gt5Intervals": [
           [
-            4413,
-            4429
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
           ]
         ],
-        "peakMm": 5.907443768319544,
-        "peakAtMs": 4419,
-        "last": 4666
+        "peakMm": 6.299423251375044,
+        "peakAtMs": 4430,
+        "last": 4679
       },
       "geoms": {
         "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.893975355780908,
-          "peakAtMs": 1969,
-          "last": 2387
+          "peakMm": 2.6646668194441303,
+          "peakAtMs": 1964,
+          "last": 2373
         },
         "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 4.82095215569733,
-          "peakAtMs": 1773,
-          "last": 3187
+          "peakMm": 4.591248368265244,
+          "peakAtMs": 1765,
+          "last": 3180
         },
         "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 3.134792454499196,
-          "peakAtMs": 1970,
-          "last": 2387
+          "peakMm": 3.0988562348592192,
+          "peakAtMs": 1966,
+          "last": 2374
         },
         "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
+          "contactMs": 2221,
+          "episodes": 58,
           "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.988933438729158,
-          "peakAtMs": 1769,
-          "last": 3189
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.1222372312485875,
+          "peakAtMs": 1763,
+          "last": 3181
         },
         "FRcase": {
-          "contactMs": 294,
+          "contactMs": 324,
           "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
+          "gt1ms": 112,
+          "gt2ms": 22,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.554001863852611,
-          "peakAtMs": 3205,
-          "last": 3400
+          "peakMm": 2.3812158757719506,
+          "peakAtMs": 3199,
+          "last": 3415
         },
         "RRcase": {
-          "contactMs": 270,
+          "contactMs": 290,
           "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
+          "gt1ms": 107,
+          "gt2ms": 18,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.485421282090547,
-          "peakAtMs": 3206,
-          "last": 3392
+          "peakMm": 2.2419738074179465,
+          "peakAtMs": 3201,
+          "last": 3391
         },
         "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
+          "contactMs": 209,
+          "episodes": 7,
           "gt1ms": 62,
           "gt2ms": 0,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 1.4673703328410368,
+          "peakMm": 1.3993319735169878,
           "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.33399758177638655,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10619966081610102,
-          "peakAtMs": 3391,
-          "last": 3449
+          "last": 3964
         },
         "FRlower": {
-          "contactMs": 80,
+          "contactMs": 86,
           "episodes": 1,
           "gt1ms": 0,
           "gt2ms": 0,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 0.7365979039304759,
-          "peakAtMs": 3444,
-          "last": 3467
+          "peakMm": 0.8249782628012015,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.2540336418867285,
+          "peakAtMs": 3406,
+          "last": 3448
         },
         "RRtoe": {
-          "contactMs": 305,
-          "episodes": 5,
-          "gt1ms": 54,
-          "gt2ms": 45,
-          "gt5ms": 17,
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
           "gt5Intervals": [
             [
-              4413,
-              4429
+              4423,
+              4442
             ]
           ],
-          "peakMm": 5.907443768319544,
-          "peakAtMs": 4419,
-          "last": 4666
+          "peakMm": 6.299423251375044,
+          "peakAtMs": 4430,
+          "last": 4679
         },
         "FRtoe": {
-          "contactMs": 987,
+          "contactMs": 995,
           "episodes": 9,
-          "gt1ms": 575,
-          "gt2ms": 267,
+          "gt1ms": 538,
+          "gt2ms": 282,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 3.052249361766913,
-          "peakAtMs": 3963,
-          "last": 4666
+          "peakMm": 3.2511907770285555,
+          "peakAtMs": 3956,
+          "last": 4679
         },
         "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 217,
-          "gt2ms": 48,
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.6074407437086493,
-          "peakAtMs": 4574,
-          "last": 4666
+          "peakMm": 2.566712847555431,
+          "peakAtMs": 4587,
+          "last": 4679
         },
         "RLtoe": {
-          "contactMs": 260,
+          "contactMs": 262,
           "episodes": 2,
           "gt1ms": 52,
           "gt2ms": 43,
-          "gt5ms": 16,
+          "gt5ms": 14,
           "gt5Intervals": [
             [
-              4413,
-              4428
+              4425,
+              4438
             ]
           ],
-          "peakMm": 5.797407445114203,
-          "peakAtMs": 4419,
-          "last": 4666
+          "peakMm": 5.622144891594516,
+          "peakAtMs": 4431,
+          "last": 4679
         }
       }
     },
-    "tiltEnd": 0.21899119562165947,
+    "tiltEnd": 0.21877926852513535,
     "footContact": [
       1,
       1,
       1,
       1
     ],
-    "driveMm": 207.3578127113426
+    "driveMm": 205.37824952099956
   },
   {
     "settleMs": 900,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.96889367292877,
-    "startSpin": 0.0000020178643337587385,
-    "manualMs": 4666,
-    "clipMs": 3226,
-    "atCapMs": 742,
-    "clipBelowCapMs": 2484,
+    "kg": 1.588943072997033,
+    "startTilt": 179.96908296529324,
+    "startSpin": 0.0000019889982131072336,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
     "nonGroundContactMs": 0,
     "applied": 0,
     "peakNm": 1.6,
-    "peakSpeed": 9.873673138762848,
-    "peakMotoringSpeed": 4.71232545119114,
-    "jointLimitOvershootDeg": 1.965076941083015,
+    "peakSpeed": 9.377877451009745,
+    "peakMotoringSpeed": 4.712247559155026,
+    "jointLimitOvershootDeg": 1.7558959729313663,
     "ground": {
-      "contactMs": 5937,
-      "episodes": 26,
-      "gt1ms": 1246,
-      "gt2ms": 514,
-      "gt5ms": 22,
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
       "gt5Intervals": [
         [
-          4411,
-          4432
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
         ]
       ],
-      "peakMm": 6.558921210669268,
-      "peakAtMs": 4419,
+      "peakMm": 6.299205667025428,
+      "peakAtMs": 4430,
       "last": 6000
     },
     "geoms": {
       "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.8939753557742955,
-        "peakAtMs": 1969,
-        "last": 2387
+        "peakMm": 2.664666819336192,
+        "peakAtMs": 1964,
+        "last": 2373
       },
       "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 4.8209521556715,
-        "peakAtMs": 1773,
-        "last": 3187
+        "peakMm": 4.591248368309174,
+        "peakAtMs": 1765,
+        "last": 3180
       },
       "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 3.134792454491206,
-        "peakAtMs": 1970,
-        "last": 2387
+        "peakMm": 3.098856234752128,
+        "peakAtMs": 1966,
+        "last": 2374
       },
       "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
+        "contactMs": 2221,
+        "episodes": 58,
         "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.988933438692792,
-        "peakAtMs": 1769,
-        "last": 3189
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.122237231287269,
+        "peakAtMs": 1763,
+        "last": 3181
       },
       "FRcase": {
-        "contactMs": 294,
+        "contactMs": 324,
         "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
+        "gt1ms": 112,
+        "gt2ms": 22,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.5540032099280947,
-        "peakAtMs": 3205,
-        "last": 3400
+        "peakMm": 2.38121597263731,
+        "peakAtMs": 3199,
+        "last": 3415
       },
       "RRcase": {
-        "contactMs": 270,
+        "contactMs": 290,
         "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
+        "gt1ms": 107,
+        "gt2ms": 18,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.4854225525039464,
-        "peakAtMs": 3206,
-        "last": 3392
+        "peakMm": 2.2419738979858814,
+        "peakAtMs": 3201,
+        "last": 3391
       },
       "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
-        "gt1ms": 62,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 1.4673614964345396,
-        "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.33400039357918065,
-        "peakAtMs": 3387,
-        "last": 3397
-      },
-      "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.10620025527768862,
-        "peakAtMs": 3391,
-        "last": 3449
-      },
-      "FRlower": {
-        "contactMs": 80,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.7365972550129156,
-        "peakAtMs": 3444,
-        "last": 3467
-      },
-      "RRtoe": {
-        "contactMs": 1629,
+        "contactMs": 209,
         "episodes": 7,
-        "gt1ms": 54,
-        "gt2ms": 47,
-        "gt5ms": 22,
-        "gt5Intervals": [
-          [
-            4411,
-            4432
-          ]
-        ],
-        "peakMm": 6.558921210669268,
-        "peakAtMs": 4419,
-        "last": 6000
-      },
-      "FRtoe": {
-        "contactMs": 2308,
-        "episodes": 10,
-        "gt1ms": 574,
-        "gt2ms": 263,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.052151125008319,
-        "peakAtMs": 3963,
-        "last": 6000
-      },
-      "FLtoe": {
-        "contactMs": 1750,
-        "episodes": 2,
-        "gt1ms": 216,
-        "gt2ms": 44,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.4884840784281694,
-        "peakAtMs": 4132,
-        "last": 6000
-      },
-      "RLtoe": {
-        "contactMs": 1593,
-        "episodes": 3,
-        "gt1ms": 51,
-        "gt2ms": 43,
-        "gt5ms": 16,
-        "gt5Intervals": [
-          [
-            4413,
-            4428
-          ]
-        ],
-        "peakMm": 5.840614995601857,
-        "peakAtMs": 4419,
-        "last": 6000
-      }
-    },
-    "jointLimitTimeMs": 3926,
-    "jointLimitMotor": 4,
-    "untilManual": {
-      "atCapMs": 742,
-      "clipMs": 3226,
-      "clipBelowCapMs": 2484,
-      "ground": {
-        "contactMs": 4603,
-        "episodes": 26,
-        "gt1ms": 1246,
-        "gt2ms": 514,
-        "gt5ms": 22,
-        "gt5Intervals": [
-          [
-            4411,
-            4432
-          ]
-        ],
-        "peakMm": 6.558921210669268,
-        "peakAtMs": 4419,
-        "last": 4666
-      },
-      "geoms": {
-        "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.8939753557742955,
-          "peakAtMs": 1969,
-          "last": 2387
-        },
-        "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.8209521556715,
-          "peakAtMs": 1773,
-          "last": 3187
-        },
-        "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.134792454491206,
-          "peakAtMs": 1970,
-          "last": 2387
-        },
-        "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
-          "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.988933438692792,
-          "peakAtMs": 1769,
-          "last": 3189
-        },
-        "FRcase": {
-          "contactMs": 294,
-          "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.5540032099280947,
-          "peakAtMs": 3205,
-          "last": 3400
-        },
-        "RRcase": {
-          "contactMs": 270,
-          "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.4854225525039464,
-          "peakAtMs": 3206,
-          "last": 3392
-        },
-        "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
-          "gt1ms": 62,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 1.4673614964345396,
-          "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.33400039357918065,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10620025527768862,
-          "peakAtMs": 3391,
-          "last": 3449
-        },
-        "FRlower": {
-          "contactMs": 80,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.7365972550129156,
-          "peakAtMs": 3444,
-          "last": 3467
-        },
-        "RRtoe": {
-          "contactMs": 303,
-          "episodes": 6,
-          "gt1ms": 54,
-          "gt2ms": 47,
-          "gt5ms": 22,
-          "gt5Intervals": [
-            [
-              4411,
-              4432
-            ]
-          ],
-          "peakMm": 6.558921210669268,
-          "peakAtMs": 4419,
-          "last": 4666
-        },
-        "FRtoe": {
-          "contactMs": 990,
-          "episodes": 9,
-          "gt1ms": 574,
-          "gt2ms": 263,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.052151125008319,
-          "peakAtMs": 3963,
-          "last": 4666
-        },
-        "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 216,
-          "gt2ms": 44,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.4884840784281694,
-          "peakAtMs": 4132,
-          "last": 4666
-        },
-        "RLtoe": {
-          "contactMs": 259,
-          "episodes": 3,
-          "gt1ms": 51,
-          "gt2ms": 43,
-          "gt5ms": 16,
-          "gt5Intervals": [
-            [
-              4413,
-              4428
-            ]
-          ],
-          "peakMm": 5.840614995601857,
-          "peakAtMs": 4419,
-          "last": 4666
-        }
-      }
-    },
-    "tiltEnd": 0.2189904591419871,
-    "footContact": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "driveMm": 207.3578159231343
-  },
-  {
-    "settleMs": 1350,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.96890358279128,
-    "startSpin": 1.2572703860143623e-8,
-    "manualMs": 4666,
-    "clipMs": 3226,
-    "atCapMs": 742,
-    "clipBelowCapMs": 2484,
-    "nonGroundContactMs": 0,
-    "applied": 0,
-    "peakNm": 1.6,
-    "peakSpeed": 9.873673138786916,
-    "peakMotoringSpeed": 4.7123254512028145,
-    "jointLimitOvershootDeg": 1.9649658261409046,
-    "ground": {
-      "contactMs": 5937,
-      "episodes": 26,
-      "gt1ms": 1246,
-      "gt2ms": 514,
-      "gt5ms": 22,
-      "gt5Intervals": [
-        [
-          4411,
-          4432
-        ]
-      ],
-      "peakMm": 6.5526681864400915,
-      "peakAtMs": 4419,
-      "last": 6000
-    },
-    "geoms": {
-      "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.8939753555621075,
-        "peakAtMs": 1969,
-        "last": 2387
-      },
-      "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.820952155764755,
-        "peakAtMs": 1773,
-        "last": 3187
-      },
-      "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.1347924542829073,
-        "peakAtMs": 1970,
-        "last": 2387
-      },
-      "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
-        "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.988933438778511,
-        "peakAtMs": 1769,
-        "last": 3189
-      },
-      "FRcase": {
-        "contactMs": 294,
-        "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.5540025448034833,
-        "peakAtMs": 3205,
-        "last": 3400
-      },
-      "RRcase": {
-        "contactMs": 270,
-        "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.4854219247627993,
-        "peakAtMs": 3206,
-        "last": 3392
-      },
-      "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
         "gt1ms": 62,
         "gt2ms": 0,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 1.4673658705437742,
+        "peakMm": 1.3993320120521489,
         "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.33399900419887885,
-        "peakAtMs": 3387,
-        "last": 3397
-      },
-      "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.10619996153503342,
-        "peakAtMs": 3391,
-        "last": 3449
+        "last": 3964
       },
       "FRlower": {
-        "contactMs": 80,
+        "contactMs": 86,
         "episodes": 1,
         "gt1ms": 0,
         "gt2ms": 0,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 0.7365975756566164,
-        "peakAtMs": 3444,
-        "last": 3467
-      },
-      "RRtoe": {
-        "contactMs": 1629,
-        "episodes": 7,
-        "gt1ms": 54,
-        "gt2ms": 47,
-        "gt5ms": 22,
-        "gt5Intervals": [
-          [
-            4411,
-            4432
-          ]
-        ],
-        "peakMm": 6.5526681864400915,
-        "peakAtMs": 4419,
-        "last": 6000
-      },
-      "FRtoe": {
-        "contactMs": 2308,
-        "episodes": 10,
-        "gt1ms": 574,
-        "gt2ms": 263,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.0521384684010484,
-        "peakAtMs": 3963,
-        "last": 6000
-      },
-      "FLtoe": {
-        "contactMs": 1750,
-        "episodes": 2,
-        "gt1ms": 216,
-        "gt2ms": 44,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.486637472316502,
-        "peakAtMs": 4132,
-        "last": 6000
-      },
-      "RLtoe": {
-        "contactMs": 1593,
-        "episodes": 3,
-        "gt1ms": 51,
-        "gt2ms": 43,
-        "gt5ms": 16,
-        "gt5Intervals": [
-          [
-            4413,
-            4428
-          ]
-        ],
-        "peakMm": 5.835566237282674,
-        "peakAtMs": 4419,
-        "last": 6000
-      }
-    },
-    "jointLimitTimeMs": 3926,
-    "jointLimitMotor": 4,
-    "untilManual": {
-      "atCapMs": 742,
-      "clipMs": 3226,
-      "clipBelowCapMs": 2484,
-      "ground": {
-        "contactMs": 4603,
-        "episodes": 26,
-        "gt1ms": 1246,
-        "gt2ms": 514,
-        "gt5ms": 22,
-        "gt5Intervals": [
-          [
-            4411,
-            4432
-          ]
-        ],
-        "peakMm": 6.5526681864400915,
-        "peakAtMs": 4419,
-        "last": 4666
-      },
-      "geoms": {
-        "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.8939753555621075,
-          "peakAtMs": 1969,
-          "last": 2387
-        },
-        "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.820952155764755,
-          "peakAtMs": 1773,
-          "last": 3187
-        },
-        "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.1347924542829073,
-          "peakAtMs": 1970,
-          "last": 2387
-        },
-        "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
-          "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.988933438778511,
-          "peakAtMs": 1769,
-          "last": 3189
-        },
-        "FRcase": {
-          "contactMs": 294,
-          "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.5540025448034833,
-          "peakAtMs": 3205,
-          "last": 3400
-        },
-        "RRcase": {
-          "contactMs": 270,
-          "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.4854219247627993,
-          "peakAtMs": 3206,
-          "last": 3392
-        },
-        "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
-          "gt1ms": 62,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 1.4673658705437742,
-          "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.33399900419887885,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10619996153503342,
-          "peakAtMs": 3391,
-          "last": 3449
-        },
-        "FRlower": {
-          "contactMs": 80,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.7365975756566164,
-          "peakAtMs": 3444,
-          "last": 3467
-        },
-        "RRtoe": {
-          "contactMs": 303,
-          "episodes": 6,
-          "gt1ms": 54,
-          "gt2ms": 47,
-          "gt5ms": 22,
-          "gt5Intervals": [
-            [
-              4411,
-              4432
-            ]
-          ],
-          "peakMm": 6.5526681864400915,
-          "peakAtMs": 4419,
-          "last": 4666
-        },
-        "FRtoe": {
-          "contactMs": 990,
-          "episodes": 9,
-          "gt1ms": 574,
-          "gt2ms": 263,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.0521384684010484,
-          "peakAtMs": 3963,
-          "last": 4666
-        },
-        "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 216,
-          "gt2ms": 44,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.486637472316502,
-          "peakAtMs": 4132,
-          "last": 4666
-        },
-        "RLtoe": {
-          "contactMs": 259,
-          "episodes": 3,
-          "gt1ms": 51,
-          "gt2ms": 43,
-          "gt5ms": 16,
-          "gt5Intervals": [
-            [
-              4413,
-              4428
-            ]
-          ],
-          "peakMm": 5.835566237282674,
-          "peakAtMs": 4419,
-          "last": 4666
-        }
-      }
-    },
-    "tiltEnd": 0.21899044173149884,
-    "footContact": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "driveMm": 207.35781636670697
-  },
-  {
-    "settleMs": 2200,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.96890364284707,
-    "startSpin": 4.102461938339111e-9,
-    "manualMs": 4665,
-    "clipMs": 3228,
-    "atCapMs": 745,
-    "clipBelowCapMs": 2483,
-    "nonGroundContactMs": 0,
-    "applied": 0,
-    "peakNm": 1.6,
-    "peakSpeed": 9.873673138756617,
-    "peakMotoringSpeed": 4.71237935348853,
-    "jointLimitOvershootDeg": 1.9648179804468764,
-    "ground": {
-      "contactMs": 5937,
-      "episodes": 26,
-      "gt1ms": 1243,
-      "gt2ms": 509,
-      "gt5ms": 19,
-      "gt5Intervals": [
-        [
-          4412,
-          4430
-        ]
-      ],
-      "peakMm": 6.218869728515732,
-      "peakAtMs": 4419,
-      "last": 6000
-    },
-    "geoms": {
-      "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.8939753557522296,
-        "peakAtMs": 1969,
-        "last": 2387
-      },
-      "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.820952155682706,
-        "peakAtMs": 1773,
-        "last": 3187
-      },
-      "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.134792454470233,
-        "peakAtMs": 1970,
-        "last": 2387
-      },
-      "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
-        "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.98893343870355,
-        "peakAtMs": 1769,
-        "last": 3189
-      },
-      "FRcase": {
-        "contactMs": 294,
-        "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.554003412699967,
-        "peakAtMs": 3205,
-        "last": 3400
-      },
-      "RRcase": {
-        "contactMs": 270,
-        "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.4854227438779706,
-        "peakAtMs": 3206,
-        "last": 3392
-      },
-      "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
-        "gt1ms": 62,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 1.4673601596919514,
-        "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.3340008171466638,
-        "peakAtMs": 3387,
-        "last": 3397
+        "peakMm": 0.8249782453146892,
+        "peakAtMs": 3433,
+        "last": 3464
       },
       "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
+        "contactMs": 58,
+        "episodes": 2,
         "gt1ms": 0,
         "gt2ms": 0,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 0.10620034482641816,
-        "peakAtMs": 3391,
-        "last": 3449
-      },
-      "FRlower": {
-        "contactMs": 80,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.7365971572602312,
-        "peakAtMs": 3444,
-        "last": 3467
+        "peakMm": 0.25403366420495044,
+        "peakAtMs": 3406,
+        "last": 3448
       },
       "RRtoe": {
-        "contactMs": 1630,
-        "episodes": 5,
-        "gt1ms": 53,
-        "gt2ms": 45,
-        "gt5ms": 19,
-        "gt5Intervals": [
-          [
-            4412,
-            4430
-          ]
-        ],
-        "peakMm": 6.218869728515732,
-        "peakAtMs": 4419,
-        "last": 6000
-      },
-      "FRtoe": {
-        "contactMs": 2306,
+        "contactMs": 1649,
         "episodes": 9,
-        "gt1ms": 575,
-        "gt2ms": 265,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.0520612414581487,
-        "peakAtMs": 3963,
-        "last": 6000
-      },
-      "FLtoe": {
-        "contactMs": 1751,
-        "episodes": 2,
-        "gt1ms": 214,
-        "gt2ms": 41,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.531052673503507,
-        "peakAtMs": 4573,
-        "last": 6000
-      },
-      "RLtoe": {
-        "contactMs": 1593,
-        "episodes": 2,
-        "gt1ms": 53,
-        "gt2ms": 45,
-        "gt5ms": 18,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
         "gt5Intervals": [
           [
-            4412,
-            4429
+            4423,
+            4442
           ]
         ],
-        "peakMm": 6.16367030890265,
-        "peakAtMs": 4419,
-        "last": 6000
-      }
-    },
-    "jointLimitTimeMs": 3926,
-    "jointLimitMotor": 4,
-    "untilManual": {
-      "atCapMs": 745,
-      "clipMs": 3228,
-      "clipBelowCapMs": 2483,
-      "ground": {
-        "contactMs": 4602,
-        "episodes": 26,
-        "gt1ms": 1243,
-        "gt2ms": 509,
-        "gt5ms": 19,
-        "gt5Intervals": [
-          [
-            4412,
-            4430
-          ]
-        ],
-        "peakMm": 6.218869728515732,
-        "peakAtMs": 4419,
-        "last": 4665
-      },
-      "geoms": {
-        "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.8939753557522296,
-          "peakAtMs": 1969,
-          "last": 2387
-        },
-        "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.820952155682706,
-          "peakAtMs": 1773,
-          "last": 3187
-        },
-        "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.134792454470233,
-          "peakAtMs": 1970,
-          "last": 2387
-        },
-        "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
-          "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.98893343870355,
-          "peakAtMs": 1769,
-          "last": 3189
-        },
-        "FRcase": {
-          "contactMs": 294,
-          "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.554003412699967,
-          "peakAtMs": 3205,
-          "last": 3400
-        },
-        "RRcase": {
-          "contactMs": 270,
-          "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.4854227438779706,
-          "peakAtMs": 3206,
-          "last": 3392
-        },
-        "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
-          "gt1ms": 62,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 1.4673601596919514,
-          "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.3340008171466638,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10620034482641816,
-          "peakAtMs": 3391,
-          "last": 3449
-        },
-        "FRlower": {
-          "contactMs": 80,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.7365971572602312,
-          "peakAtMs": 3444,
-          "last": 3467
-        },
-        "RRtoe": {
-          "contactMs": 303,
-          "episodes": 4,
-          "gt1ms": 53,
-          "gt2ms": 45,
-          "gt5ms": 19,
-          "gt5Intervals": [
-            [
-              4412,
-              4430
-            ]
-          ],
-          "peakMm": 6.218869728515732,
-          "peakAtMs": 4419,
-          "last": 4665
-        },
-        "FRtoe": {
-          "contactMs": 987,
-          "episodes": 8,
-          "gt1ms": 575,
-          "gt2ms": 265,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.0520612414581487,
-          "peakAtMs": 3963,
-          "last": 4665
-        },
-        "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 214,
-          "gt2ms": 41,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.531052673503507,
-          "peakAtMs": 4573,
-          "last": 4665
-        },
-        "RLtoe": {
-          "contactMs": 258,
-          "episodes": 2,
-          "gt1ms": 53,
-          "gt2ms": 45,
-          "gt5ms": 18,
-          "gt5Intervals": [
-            [
-              4412,
-              4429
-            ]
-          ],
-          "peakMm": 6.16367030890265,
-          "peakAtMs": 4419,
-          "last": 4665
-        }
-      }
-    },
-    "tiltEnd": 0.21898793620832546,
-    "footContact": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "driveMm": 207.68004109531452
-  },
-  {
-    "settleMs": 2600,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.9689036428002,
-    "startSpin": 2.658069128797452e-9,
-    "manualMs": 4665,
-    "clipMs": 3228,
-    "atCapMs": 744,
-    "clipBelowCapMs": 2484,
-    "nonGroundContactMs": 0,
-    "applied": 0,
-    "peakNm": 1.6,
-    "peakSpeed": 9.873673138770046,
-    "peakMotoringSpeed": 4.71232571557278,
-    "jointLimitOvershootDeg": 1.9651308267454555,
-    "ground": {
-      "contactMs": 5938,
-      "episodes": 25,
-      "gt1ms": 1243,
-      "gt2ms": 510,
-      "gt5ms": 19,
-      "gt5Intervals": [
-        [
-          4412,
-          4430
-        ]
-      ],
-      "peakMm": 6.207036126179703,
-      "peakAtMs": 4419,
-      "last": 6000
-    },
-    "geoms": {
-      "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.8939753556020893,
-        "peakAtMs": 1969,
-        "last": 2387
-      },
-      "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.820952155745059,
-        "peakAtMs": 1773,
-        "last": 3187
-      },
-      "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.134792454322584,
-        "peakAtMs": 1970,
-        "last": 2387
-      },
-      "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
-        "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.9889334387592,
-        "peakAtMs": 1769,
-        "last": 3189
-      },
-      "FRcase": {
-        "contactMs": 294,
-        "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.5540030547750585,
-        "peakAtMs": 3205,
-        "last": 3400
-      },
-      "RRcase": {
-        "contactMs": 270,
-        "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.4854224060698282,
-        "peakAtMs": 3206,
-        "last": 3392
-      },
-      "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
-        "gt1ms": 62,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 1.4673625179888738,
-        "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.3340000694751384,
-        "peakAtMs": 3387,
-        "last": 3397
-      },
-      "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.10620018675325249,
-        "peakAtMs": 3391,
-        "last": 3449
-      },
-      "FRlower": {
-        "contactMs": 80,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.7365973298090849,
-        "peakAtMs": 3444,
-        "last": 3467
-      },
-      "RRtoe": {
-        "contactMs": 1630,
-        "episodes": 6,
-        "gt1ms": 53,
-        "gt2ms": 45,
-        "gt5ms": 19,
-        "gt5Intervals": [
-          [
-            4412,
-            4430
-          ]
-        ],
-        "peakMm": 6.207036126179703,
-        "peakAtMs": 4419,
+        "peakMm": 6.299205667025428,
+        "peakAtMs": 4430,
         "last": 6000
       },
       "FRtoe": {
-        "contactMs": 2306,
-        "episodes": 9,
-        "gt1ms": 575,
-        "gt2ms": 266,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.052116421740343,
-        "peakAtMs": 3963,
-        "last": 6000
-      },
-      "FLtoe": {
-        "contactMs": 1751,
-        "episodes": 2,
-        "gt1ms": 214,
-        "gt2ms": 42,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.5501626476305446,
-        "peakAtMs": 4573,
-        "last": 6000
-      },
-      "RLtoe": {
-        "contactMs": 1593,
-        "episodes": 2,
-        "gt1ms": 53,
-        "gt2ms": 45,
-        "gt5ms": 18,
-        "gt5Intervals": [
-          [
-            4412,
-            4429
-          ]
-        ],
-        "peakMm": 6.147837562865346,
-        "peakAtMs": 4419,
-        "last": 6000
-      }
-    },
-    "jointLimitTimeMs": 3926,
-    "jointLimitMotor": 4,
-    "untilManual": {
-      "atCapMs": 744,
-      "clipMs": 3228,
-      "clipBelowCapMs": 2484,
-      "ground": {
-        "contactMs": 4603,
-        "episodes": 25,
-        "gt1ms": 1243,
-        "gt2ms": 510,
-        "gt5ms": 19,
-        "gt5Intervals": [
-          [
-            4412,
-            4430
-          ]
-        ],
-        "peakMm": 6.207036126179703,
-        "peakAtMs": 4419,
-        "last": 4665
-      },
-      "geoms": {
-        "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.8939753556020893,
-          "peakAtMs": 1969,
-          "last": 2387
-        },
-        "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.820952155745059,
-          "peakAtMs": 1773,
-          "last": 3187
-        },
-        "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.134792454322584,
-          "peakAtMs": 1970,
-          "last": 2387
-        },
-        "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
-          "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.9889334387592,
-          "peakAtMs": 1769,
-          "last": 3189
-        },
-        "FRcase": {
-          "contactMs": 294,
-          "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.5540030547750585,
-          "peakAtMs": 3205,
-          "last": 3400
-        },
-        "RRcase": {
-          "contactMs": 270,
-          "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.4854224060698282,
-          "peakAtMs": 3206,
-          "last": 3392
-        },
-        "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
-          "gt1ms": 62,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 1.4673625179888738,
-          "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.3340000694751384,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10620018675325249,
-          "peakAtMs": 3391,
-          "last": 3449
-        },
-        "FRlower": {
-          "contactMs": 80,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.7365973298090849,
-          "peakAtMs": 3444,
-          "last": 3467
-        },
-        "RRtoe": {
-          "contactMs": 303,
-          "episodes": 5,
-          "gt1ms": 53,
-          "gt2ms": 45,
-          "gt5ms": 19,
-          "gt5Intervals": [
-            [
-              4412,
-              4430
-            ]
-          ],
-          "peakMm": 6.207036126179703,
-          "peakAtMs": 4419,
-          "last": 4665
-        },
-        "FRtoe": {
-          "contactMs": 987,
-          "episodes": 8,
-          "gt1ms": 575,
-          "gt2ms": 266,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 3.052116421740343,
-          "peakAtMs": 3963,
-          "last": 4665
-        },
-        "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 214,
-          "gt2ms": 42,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 2.5501626476305446,
-          "peakAtMs": 4573,
-          "last": 4665
-        },
-        "RLtoe": {
-          "contactMs": 258,
-          "episodes": 2,
-          "gt1ms": 53,
-          "gt2ms": 45,
-          "gt5ms": 18,
-          "gt5Intervals": [
-            [
-              4412,
-              4429
-            ]
-          ],
-          "peakMm": 6.147837562865346,
-          "peakAtMs": 4419,
-          "last": 4665
-        }
-      }
-    },
-    "tiltEnd": 0.21898768418299505,
-    "footContact": [
-      1,
-      1,
-      1,
-      1
-    ],
-    "driveMm": 207.68004773904488
-  },
-  {
-    "settleMs": 3500,
-    "kg": 1.5912978281486991,
-    "startTilt": 179.9689036430346,
-    "startSpin": 3.86303319023504e-9,
-    "manualMs": 4666,
-    "clipMs": 3227,
-    "atCapMs": 744,
-    "clipBelowCapMs": 2483,
-    "nonGroundContactMs": 0,
-    "applied": 0,
-    "peakNm": 1.6,
-    "peakSpeed": 9.873673138750705,
-    "peakMotoringSpeed": 4.712325451184811,
-    "jointLimitOvershootDeg": 1.9649089796113102,
-    "ground": {
-      "contactMs": 5937,
-      "episodes": 26,
-      "gt1ms": 1247,
-      "gt2ms": 516,
-      "gt5ms": 17,
-      "gt5Intervals": [
-        [
-          4413,
-          4429
-        ]
-      ],
-      "peakMm": 5.895203883729391,
-      "peakAtMs": 4419,
-      "last": 6000
-    },
-    "geoms": {
-      "FLhip": {
-        "contactMs": 1820,
-        "episodes": 33,
-        "gt1ms": 117,
-        "gt2ms": 56,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.8939753557788266,
-        "peakAtMs": 1969,
-        "last": 2387
-      },
-      "FRhip": {
-        "contactMs": 2248,
-        "episodes": 58,
-        "gt1ms": 161,
-        "gt2ms": 84,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.820952155671771,
-        "peakAtMs": 1773,
-        "last": 3187
-      },
-      "RLhip": {
-        "contactMs": 1855,
-        "episodes": 43,
-        "gt1ms": 122,
-        "gt2ms": 63,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 3.1347924544967256,
-        "peakAtMs": 1970,
-        "last": 2387
-      },
-      "RRhip": {
-        "contactMs": 2242,
-        "episodes": 62,
-        "gt1ms": 153,
-        "gt2ms": 85,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 4.988933438693995,
-        "peakAtMs": 1769,
-        "last": 3189
-      },
-      "FRcase": {
-        "contactMs": 294,
-        "episodes": 2,
-        "gt1ms": 90,
-        "gt2ms": 24,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.5540035838957227,
-        "peakAtMs": 3205,
-        "last": 3400
-      },
-      "RRcase": {
-        "contactMs": 270,
-        "episodes": 3,
-        "gt1ms": 66,
-        "gt2ms": 27,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 2.4854229054511077,
-        "peakAtMs": 3206,
-        "last": 3392
-      },
-      "FRKReturn": {
-        "contactMs": 274,
-        "episodes": 8,
-        "gt1ms": 62,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 1.4673590300763422,
-        "peakAtMs": 3611,
-        "last": 3962
-      },
-      "RRKReturn": {
-        "contactMs": 20,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.3340011747565569,
-        "peakAtMs": 3387,
-        "last": 3397
-      },
-      "RRlower": {
-        "contactMs": 41,
-        "episodes": 4,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.10620042043162775,
-        "peakAtMs": 3391,
-        "last": 3449
-      },
-      "FRlower": {
-        "contactMs": 80,
-        "episodes": 1,
-        "gt1ms": 0,
-        "gt2ms": 0,
-        "gt5ms": 0,
-        "gt5Intervals": [],
-        "peakMm": 0.7365970747297695,
-        "peakAtMs": 3444,
-        "last": 3467
-      },
-      "RRtoe": {
-        "contactMs": 1631,
-        "episodes": 6,
-        "gt1ms": 54,
-        "gt2ms": 45,
-        "gt5ms": 17,
-        "gt5Intervals": [
-          [
-            4413,
-            4429
-          ]
-        ],
-        "peakMm": 5.895203883729391,
-        "peakAtMs": 4419,
-        "last": 6000
-      },
-      "FRtoe": {
-        "contactMs": 2305,
+        "contactMs": 2301,
         "episodes": 10,
-        "gt1ms": 576,
-        "gt2ms": 267,
+        "gt1ms": 538,
+        "gt2ms": 282,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 3.0522085196740387,
-        "peakAtMs": 3963,
+        "peakMm": 3.2511905912602588,
+        "peakAtMs": 3956,
         "last": 6000
       },
       "FLtoe": {
-        "contactMs": 1750,
-        "episodes": 2,
-        "gt1ms": 217,
-        "gt2ms": 48,
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
         "gt5ms": 0,
         "gt5Intervals": [],
-        "peakMm": 2.6135201797779053,
-        "peakAtMs": 4574,
+        "peakMm": 2.5668460472013517,
+        "peakAtMs": 4587,
         "last": 6000
       },
       "RLtoe": {
-        "contactMs": 1594,
+        "contactMs": 1583,
         "episodes": 2,
         "gt1ms": 52,
         "gt2ms": 43,
-        "gt5ms": 16,
+        "gt5ms": 14,
         "gt5Intervals": [
           [
-            4413,
-            4428
+            4425,
+            4438
           ]
         ],
-        "peakMm": 5.786392108226662,
-        "peakAtMs": 4419,
+        "peakMm": 5.621932023187003,
+        "peakAtMs": 4431,
         "last": 6000
       }
     },
-    "jointLimitTimeMs": 3926,
+    "jointLimitTimeMs": 3931,
     "jointLimitMotor": 4,
     "untilManual": {
-      "atCapMs": 744,
-      "clipMs": 3227,
-      "clipBelowCapMs": 2483,
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
       "ground": {
-        "contactMs": 4603,
-        "episodes": 26,
-        "gt1ms": 1247,
-        "gt2ms": 516,
-        "gt5ms": 17,
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
         "gt5Intervals": [
           [
-            4413,
-            4429
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
           ]
         ],
-        "peakMm": 5.895203883729391,
-        "peakAtMs": 4419,
-        "last": 4666
+        "peakMm": 6.299205667025428,
+        "peakAtMs": 4430,
+        "last": 4679
       },
       "geoms": {
         "FLhip": {
-          "contactMs": 1820,
-          "episodes": 33,
-          "gt1ms": 117,
-          "gt2ms": 56,
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.8939753557788266,
-          "peakAtMs": 1969,
-          "last": 2387
+          "peakMm": 2.664666819336192,
+          "peakAtMs": 1964,
+          "last": 2373
         },
         "FRhip": {
-          "contactMs": 2248,
-          "episodes": 58,
-          "gt1ms": 161,
-          "gt2ms": 84,
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 4.820952155671771,
-          "peakAtMs": 1773,
-          "last": 3187
+          "peakMm": 4.591248368309174,
+          "peakAtMs": 1765,
+          "last": 3180
         },
         "RLhip": {
-          "contactMs": 1855,
-          "episodes": 43,
-          "gt1ms": 122,
-          "gt2ms": 63,
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 3.1347924544967256,
-          "peakAtMs": 1970,
-          "last": 2387
+          "peakMm": 3.098856234752128,
+          "peakAtMs": 1966,
+          "last": 2374
         },
         "RRhip": {
-          "contactMs": 2242,
-          "episodes": 62,
+          "contactMs": 2221,
+          "episodes": 58,
           "gt1ms": 153,
-          "gt2ms": 85,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 4.988933438693995,
-          "peakAtMs": 1769,
-          "last": 3189
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.122237231287269,
+          "peakAtMs": 1763,
+          "last": 3181
         },
         "FRcase": {
-          "contactMs": 294,
+          "contactMs": 324,
           "episodes": 2,
-          "gt1ms": 90,
-          "gt2ms": 24,
+          "gt1ms": 112,
+          "gt2ms": 22,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.5540035838957227,
-          "peakAtMs": 3205,
-          "last": 3400
+          "peakMm": 2.38121597263731,
+          "peakAtMs": 3199,
+          "last": 3415
         },
         "RRcase": {
-          "contactMs": 270,
+          "contactMs": 290,
           "episodes": 3,
-          "gt1ms": 66,
-          "gt2ms": 27,
+          "gt1ms": 107,
+          "gt2ms": 18,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.4854229054511077,
-          "peakAtMs": 3206,
-          "last": 3392
+          "peakMm": 2.2419738979858814,
+          "peakAtMs": 3201,
+          "last": 3391
         },
         "FRKReturn": {
-          "contactMs": 274,
-          "episodes": 8,
+          "contactMs": 209,
+          "episodes": 7,
           "gt1ms": 62,
           "gt2ms": 0,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 1.4673590300763422,
+          "peakMm": 1.3993320120521489,
           "peakAtMs": 3611,
-          "last": 3962
-        },
-        "RRKReturn": {
-          "contactMs": 20,
-          "episodes": 1,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.3340011747565569,
-          "peakAtMs": 3387,
-          "last": 3397
-        },
-        "RRlower": {
-          "contactMs": 41,
-          "episodes": 4,
-          "gt1ms": 0,
-          "gt2ms": 0,
-          "gt5ms": 0,
-          "gt5Intervals": [],
-          "peakMm": 0.10620042043162775,
-          "peakAtMs": 3391,
-          "last": 3449
+          "last": 3964
         },
         "FRlower": {
-          "contactMs": 80,
+          "contactMs": 86,
           "episodes": 1,
           "gt1ms": 0,
           "gt2ms": 0,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 0.7365970747297695,
-          "peakAtMs": 3444,
-          "last": 3467
+          "peakMm": 0.8249782453146892,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.25403366420495044,
+          "peakAtMs": 3406,
+          "last": 3448
         },
         "RRtoe": {
-          "contactMs": 305,
-          "episodes": 5,
-          "gt1ms": 54,
-          "gt2ms": 45,
-          "gt5ms": 17,
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
           "gt5Intervals": [
             [
-              4413,
-              4429
+              4423,
+              4442
             ]
           ],
-          "peakMm": 5.895203883729391,
-          "peakAtMs": 4419,
-          "last": 4666
+          "peakMm": 6.299205667025428,
+          "peakAtMs": 4430,
+          "last": 4679
         },
         "FRtoe": {
-          "contactMs": 987,
+          "contactMs": 995,
           "episodes": 9,
-          "gt1ms": 576,
-          "gt2ms": 267,
+          "gt1ms": 538,
+          "gt2ms": 282,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 3.0522085196740387,
-          "peakAtMs": 3963,
-          "last": 4666
+          "peakMm": 3.2511905912602588,
+          "peakAtMs": 3956,
+          "last": 4679
         },
         "FLtoe": {
-          "contactMs": 416,
-          "episodes": 2,
-          "gt1ms": 217,
-          "gt2ms": 48,
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
           "gt5ms": 0,
           "gt5Intervals": [],
-          "peakMm": 2.6135201797779053,
-          "peakAtMs": 4574,
-          "last": 4666
+          "peakMm": 2.5668460472013517,
+          "peakAtMs": 4587,
+          "last": 4679
         },
         "RLtoe": {
-          "contactMs": 260,
+          "contactMs": 262,
           "episodes": 2,
           "gt1ms": 52,
           "gt2ms": 43,
-          "gt5ms": 16,
+          "gt5ms": 14,
           "gt5Intervals": [
             [
-              4413,
-              4428
+              4425,
+              4438
             ]
           ],
-          "peakMm": 5.786392108226662,
-          "peakAtMs": 4419,
-          "last": 4666
+          "peakMm": 5.621932023187003,
+          "peakAtMs": 4431,
+          "last": 4679
         }
       }
     },
-    "tiltEnd": 0.21899153613874878,
+    "tiltEnd": 0.21877926685857768,
     "footContact": [
       1,
       1,
       1,
       1
     ],
-    "driveMm": 207.35784961104153
+    "driveMm": 205.37824955522274
+  },
+  {
+    "settleMs": 1350,
+    "kg": 1.588943072997033,
+    "startTilt": 179.96909269528777,
+    "startSpin": 1.214170380206046e-8,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.37787745101264,
+    "peakMotoringSpeed": 4.712231837334545,
+    "jointLimitOvershootDeg": 1.7558952304082431,
+    "ground": {
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
+      "gt5Intervals": [
+        [
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
+        ]
+      ],
+      "peakMm": 6.299187312878769,
+      "peakAtMs": 4430,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.6646668193143417,
+        "peakAtMs": 1964,
+        "last": 2373
+      },
+      "FRhip": {
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.591248368312973,
+        "peakAtMs": 1765,
+        "last": 3180
+      },
+      "RLhip": {
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.09885623472899,
+        "peakAtMs": 1966,
+        "last": 2374
+      },
+      "RRhip": {
+        "contactMs": 2221,
+        "episodes": 58,
+        "gt1ms": 153,
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.122237231291394,
+        "peakAtMs": 1763,
+        "last": 3181
+      },
+      "FRcase": {
+        "contactMs": 324,
+        "episodes": 2,
+        "gt1ms": 112,
+        "gt2ms": 22,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.3812159876097847,
+        "peakAtMs": 3199,
+        "last": 3415
+      },
+      "RRcase": {
+        "contactMs": 290,
+        "episodes": 3,
+        "gt1ms": 107,
+        "gt2ms": 18,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.2419739119849473,
+        "peakAtMs": 3201,
+        "last": 3391
+      },
+      "FRKReturn": {
+        "contactMs": 209,
+        "episodes": 7,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.3993320180091233,
+        "peakAtMs": 3611,
+        "last": 3964
+      },
+      "FRlower": {
+        "contactMs": 86,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.8249782426119466,
+        "peakAtMs": 3433,
+        "last": 3464
+      },
+      "RRlower": {
+        "contactMs": 58,
+        "episodes": 2,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.2540336676549529,
+        "peakAtMs": 3406,
+        "last": 3448
+      },
+      "RRtoe": {
+        "contactMs": 1649,
+        "episodes": 9,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
+        "gt5Intervals": [
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299187312878769,
+        "peakAtMs": 4430,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2301,
+        "episodes": 10,
+        "gt1ms": 538,
+        "gt2ms": 282,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.2511905634526017,
+        "peakAtMs": 3956,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.566857412966514,
+        "peakAtMs": 4587,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1583,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 14,
+        "gt5Intervals": [
+          [
+            4425,
+            4438
+          ]
+        ],
+        "peakMm": 5.621914053968342,
+        "peakAtMs": 4431,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3931,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
+      "ground": {
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299187312878769,
+        "peakAtMs": 4430,
+        "last": 4679
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.6646668193143417,
+          "peakAtMs": 1964,
+          "last": 2373
+        },
+        "FRhip": {
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.591248368312973,
+          "peakAtMs": 1765,
+          "last": 3180
+        },
+        "RLhip": {
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.09885623472899,
+          "peakAtMs": 1966,
+          "last": 2374
+        },
+        "RRhip": {
+          "contactMs": 2221,
+          "episodes": 58,
+          "gt1ms": 153,
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.122237231291394,
+          "peakAtMs": 1763,
+          "last": 3181
+        },
+        "FRcase": {
+          "contactMs": 324,
+          "episodes": 2,
+          "gt1ms": 112,
+          "gt2ms": 22,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.3812159876097847,
+          "peakAtMs": 3199,
+          "last": 3415
+        },
+        "RRcase": {
+          "contactMs": 290,
+          "episodes": 3,
+          "gt1ms": 107,
+          "gt2ms": 18,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.2419739119849473,
+          "peakAtMs": 3201,
+          "last": 3391
+        },
+        "FRKReturn": {
+          "contactMs": 209,
+          "episodes": 7,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.3993320180091233,
+          "peakAtMs": 3611,
+          "last": 3964
+        },
+        "FRlower": {
+          "contactMs": 86,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.8249782426119466,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.2540336676549529,
+          "peakAtMs": 3406,
+          "last": 3448
+        },
+        "RRtoe": {
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
+          "gt5Intervals": [
+            [
+              4423,
+              4442
+            ]
+          ],
+          "peakMm": 6.299187312878769,
+          "peakAtMs": 4430,
+          "last": 4679
+        },
+        "FRtoe": {
+          "contactMs": 995,
+          "episodes": 9,
+          "gt1ms": 538,
+          "gt2ms": 282,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.2511905634526017,
+          "peakAtMs": 3956,
+          "last": 4679
+        },
+        "FLtoe": {
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.566857412966514,
+          "peakAtMs": 4587,
+          "last": 4679
+        },
+        "RLtoe": {
+          "contactMs": 262,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 14,
+          "gt5Intervals": [
+            [
+              4425,
+              4438
+            ]
+          ],
+          "peakMm": 5.621914053968342,
+          "peakAtMs": 4431,
+          "last": 4679
+        }
+      }
+    },
+    "tiltEnd": 0.21877926794315838,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 205.37824953382304
+  },
+  {
+    "settleMs": 2200,
+    "kg": 1.588943072997033,
+    "startTilt": 179.96909275302238,
+    "startSpin": 4.216870403914119e-9,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.377877451018454,
+    "peakMotoringSpeed": 4.712231963565495,
+    "jointLimitOvershootDeg": 1.7558937405935946,
+    "ground": {
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
+      "gt5Intervals": [
+        [
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
+        ]
+      ],
+      "peakMm": 6.299150487301094,
+      "peakAtMs": 4430,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.664666819288793,
+        "peakAtMs": 1964,
+        "last": 2373
+      },
+      "FRhip": {
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.591248368328378,
+        "peakAtMs": 1765,
+        "last": 3180
+      },
+      "RLhip": {
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.0988562347051274,
+        "peakAtMs": 1966,
+        "last": 2374
+      },
+      "RRhip": {
+        "contactMs": 2221,
+        "episodes": 58,
+        "gt1ms": 153,
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.122237231304457,
+        "peakAtMs": 1763,
+        "last": 3181
+      },
+      "FRcase": {
+        "contactMs": 324,
+        "episodes": 2,
+        "gt1ms": 112,
+        "gt2ms": 22,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.3812160176519446,
+        "peakAtMs": 3199,
+        "last": 3415
+      },
+      "RRcase": {
+        "contactMs": 290,
+        "episodes": 3,
+        "gt1ms": 107,
+        "gt2ms": 18,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.2419739400737977,
+        "peakAtMs": 3201,
+        "last": 3391
+      },
+      "FRKReturn": {
+        "contactMs": 209,
+        "episodes": 7,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.3993320299604244,
+        "peakAtMs": 3611,
+        "last": 3964
+      },
+      "FRlower": {
+        "contactMs": 86,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.8249782371885714,
+        "peakAtMs": 3433,
+        "last": 3464
+      },
+      "RRlower": {
+        "contactMs": 58,
+        "episodes": 2,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.25403367457679793,
+        "peakAtMs": 3406,
+        "last": 3448
+      },
+      "RRtoe": {
+        "contactMs": 1649,
+        "episodes": 9,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
+        "gt5Intervals": [
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299150487301094,
+        "peakAtMs": 4430,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2301,
+        "episodes": 10,
+        "gt1ms": 538,
+        "gt2ms": 282,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.251190507649212,
+        "peakAtMs": 3956,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.566880218424026,
+        "peakAtMs": 4587,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1583,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 14,
+        "gt5Intervals": [
+          [
+            4425,
+            4438
+          ]
+        ],
+        "peakMm": 5.621877999063992,
+        "peakAtMs": 4431,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3931,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
+      "ground": {
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299150487301094,
+        "peakAtMs": 4430,
+        "last": 4679
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.664666819288793,
+          "peakAtMs": 1964,
+          "last": 2373
+        },
+        "FRhip": {
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.591248368328378,
+          "peakAtMs": 1765,
+          "last": 3180
+        },
+        "RLhip": {
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.0988562347051274,
+          "peakAtMs": 1966,
+          "last": 2374
+        },
+        "RRhip": {
+          "contactMs": 2221,
+          "episodes": 58,
+          "gt1ms": 153,
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.122237231304457,
+          "peakAtMs": 1763,
+          "last": 3181
+        },
+        "FRcase": {
+          "contactMs": 324,
+          "episodes": 2,
+          "gt1ms": 112,
+          "gt2ms": 22,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.3812160176519446,
+          "peakAtMs": 3199,
+          "last": 3415
+        },
+        "RRcase": {
+          "contactMs": 290,
+          "episodes": 3,
+          "gt1ms": 107,
+          "gt2ms": 18,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.2419739400737977,
+          "peakAtMs": 3201,
+          "last": 3391
+        },
+        "FRKReturn": {
+          "contactMs": 209,
+          "episodes": 7,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.3993320299604244,
+          "peakAtMs": 3611,
+          "last": 3964
+        },
+        "FRlower": {
+          "contactMs": 86,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.8249782371885714,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.25403367457679793,
+          "peakAtMs": 3406,
+          "last": 3448
+        },
+        "RRtoe": {
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
+          "gt5Intervals": [
+            [
+              4423,
+              4442
+            ]
+          ],
+          "peakMm": 6.299150487301094,
+          "peakAtMs": 4430,
+          "last": 4679
+        },
+        "FRtoe": {
+          "contactMs": 995,
+          "episodes": 9,
+          "gt1ms": 538,
+          "gt2ms": 282,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.251190507649212,
+          "peakAtMs": 3956,
+          "last": 4679
+        },
+        "FLtoe": {
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.566880218424026,
+          "peakAtMs": 4587,
+          "last": 4679
+        },
+        "RLtoe": {
+          "contactMs": 262,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 14,
+          "gt5Intervals": [
+            [
+              4425,
+              4438
+            ]
+          ],
+          "peakMm": 5.621877999063992,
+          "peakAtMs": 4431,
+          "last": 4679
+        }
+      }
+    },
+    "tiltEnd": 0.21877926867967787,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 205.3782495272837
+  },
+  {
+    "settleMs": 2600,
+    "kg": 1.588943072997033,
+    "startTilt": 179.96909275297523,
+    "startSpin": 2.7826449229123758e-9,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.377877451009956,
+    "peakMotoringSpeed": 4.712244848587426,
+    "jointLimitOvershootDeg": 1.7558959213809997,
+    "ground": {
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
+      "gt5Intervals": [
+        [
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
+        ]
+      ],
+      "peakMm": 6.299204392834419,
+      "peakAtMs": 4430,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.664666819332688,
+        "peakAtMs": 1964,
+        "last": 2373
+      },
+      "FRhip": {
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.591248368307908,
+        "peakAtMs": 1765,
+        "last": 3180
+      },
+      "RLhip": {
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.098856234747618,
+        "peakAtMs": 1966,
+        "last": 2374
+      },
+      "RRhip": {
+        "contactMs": 2221,
+        "episodes": 58,
+        "gt1ms": 153,
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.122237231286901,
+        "peakAtMs": 1763,
+        "last": 3181
+      },
+      "FRcase": {
+        "contactMs": 324,
+        "episodes": 2,
+        "gt1ms": 112,
+        "gt2ms": 22,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.381215973676621,
+        "peakAtMs": 3199,
+        "last": 3415
+      },
+      "RRcase": {
+        "contactMs": 290,
+        "episodes": 3,
+        "gt1ms": 107,
+        "gt2ms": 18,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.241973898957604,
+        "peakAtMs": 3201,
+        "last": 3391
+      },
+      "FRKReturn": {
+        "contactMs": 209,
+        "episodes": 7,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.3993320124661042,
+        "peakAtMs": 3611,
+        "last": 3964
+      },
+      "FRlower": {
+        "contactMs": 86,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.8249782451273079,
+        "peakAtMs": 3433,
+        "last": 3464
+      },
+      "RRlower": {
+        "contactMs": 58,
+        "episodes": 2,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.25403366444463893,
+        "peakAtMs": 3406,
+        "last": 3448
+      },
+      "RRtoe": {
+        "contactMs": 1649,
+        "episodes": 9,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
+        "gt5Intervals": [
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299204392834419,
+        "peakAtMs": 4430,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2301,
+        "episodes": 10,
+        "gt1ms": 538,
+        "gt2ms": 282,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.25119058932973,
+        "peakAtMs": 3956,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5668468362287853,
+        "peakAtMs": 4587,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1583,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 14,
+        "gt5Intervals": [
+          [
+            4425,
+            4438
+          ]
+        ],
+        "peakMm": 5.621930775736101,
+        "peakAtMs": 4431,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3931,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
+      "ground": {
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.299204392834419,
+        "peakAtMs": 4430,
+        "last": 4679
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.664666819332688,
+          "peakAtMs": 1964,
+          "last": 2373
+        },
+        "FRhip": {
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.591248368307908,
+          "peakAtMs": 1765,
+          "last": 3180
+        },
+        "RLhip": {
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.098856234747618,
+          "peakAtMs": 1966,
+          "last": 2374
+        },
+        "RRhip": {
+          "contactMs": 2221,
+          "episodes": 58,
+          "gt1ms": 153,
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.122237231286901,
+          "peakAtMs": 1763,
+          "last": 3181
+        },
+        "FRcase": {
+          "contactMs": 324,
+          "episodes": 2,
+          "gt1ms": 112,
+          "gt2ms": 22,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.381215973676621,
+          "peakAtMs": 3199,
+          "last": 3415
+        },
+        "RRcase": {
+          "contactMs": 290,
+          "episodes": 3,
+          "gt1ms": 107,
+          "gt2ms": 18,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.241973898957604,
+          "peakAtMs": 3201,
+          "last": 3391
+        },
+        "FRKReturn": {
+          "contactMs": 209,
+          "episodes": 7,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.3993320124661042,
+          "peakAtMs": 3611,
+          "last": 3964
+        },
+        "FRlower": {
+          "contactMs": 86,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.8249782451273079,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.25403366444463893,
+          "peakAtMs": 3406,
+          "last": 3448
+        },
+        "RRtoe": {
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
+          "gt5Intervals": [
+            [
+              4423,
+              4442
+            ]
+          ],
+          "peakMm": 6.299204392834419,
+          "peakAtMs": 4430,
+          "last": 4679
+        },
+        "FRtoe": {
+          "contactMs": 995,
+          "episodes": 9,
+          "gt1ms": 538,
+          "gt2ms": 282,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.25119058932973,
+          "peakAtMs": 3956,
+          "last": 4679
+        },
+        "FLtoe": {
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5668468362287853,
+          "peakAtMs": 4587,
+          "last": 4679
+        },
+        "RLtoe": {
+          "contactMs": 262,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 14,
+          "gt5Intervals": [
+            [
+              4425,
+              4438
+            ]
+          ],
+          "peakMm": 5.621930775736101,
+          "peakAtMs": 4431,
+          "last": 4679
+        }
+      }
+    },
+    "tiltEnd": 0.2187792691326853,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 205.37824953447236
+  },
+  {
+    "settleMs": 3500,
+    "kg": 1.588943072997033,
+    "startTilt": 179.96909275302238,
+    "startSpin": 4.318110176256567e-9,
+    "manualMs": 4679,
+    "clipMs": 3238,
+    "atCapMs": 854,
+    "clipBelowCapMs": 2384,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.37787745101145,
+    "peakMotoringSpeed": 4.7122318115123525,
+    "jointLimitOvershootDeg": 1.7558955350594798,
+    "ground": {
+      "contactMs": 5904,
+      "episodes": 37,
+      "gt1ms": 1232,
+      "gt2ms": 508,
+      "gt5ms": 28,
+      "gt5Intervals": [
+        [
+          1760,
+          1767
+        ],
+        [
+          4423,
+          4442
+        ]
+      ],
+      "peakMm": 6.2991948476029735,
+      "peakAtMs": 4430,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1836,
+        "episodes": 37,
+        "gt1ms": 115,
+        "gt2ms": 53,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.6646668193259124,
+        "peakAtMs": 1964,
+        "last": 2373
+      },
+      "FRhip": {
+        "contactMs": 2221,
+        "episodes": 57,
+        "gt1ms": 136,
+        "gt2ms": 81,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.591248368311572,
+        "peakAtMs": 1765,
+        "last": 3180
+      },
+      "RLhip": {
+        "contactMs": 1857,
+        "episodes": 49,
+        "gt1ms": 123,
+        "gt2ms": 62,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.0988562347417785,
+        "peakAtMs": 1966,
+        "last": 2374
+      },
+      "RRhip": {
+        "contactMs": 2221,
+        "episodes": 58,
+        "gt1ms": 153,
+        "gt2ms": 84,
+        "gt5ms": 8,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ]
+        ],
+        "peakMm": 5.122237231289638,
+        "peakAtMs": 1763,
+        "last": 3181
+      },
+      "FRcase": {
+        "contactMs": 324,
+        "episodes": 2,
+        "gt1ms": 112,
+        "gt2ms": 22,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.3812159814675278,
+        "peakAtMs": 3199,
+        "last": 3415
+      },
+      "RRcase": {
+        "contactMs": 290,
+        "episodes": 3,
+        "gt1ms": 107,
+        "gt2ms": 18,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.241973906241923,
+        "peakAtMs": 3201,
+        "last": 3391
+      },
+      "FRKReturn": {
+        "contactMs": 209,
+        "episodes": 7,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.3993320155654358,
+        "peakAtMs": 3611,
+        "last": 3964
+      },
+      "FRlower": {
+        "contactMs": 86,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.8249782437206865,
+        "peakAtMs": 3433,
+        "last": 3464
+      },
+      "RRlower": {
+        "contactMs": 58,
+        "episodes": 2,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.25403366623955037,
+        "peakAtMs": 3406,
+        "last": 3448
+      },
+      "RRtoe": {
+        "contactMs": 1649,
+        "episodes": 9,
+        "gt1ms": 70,
+        "gt2ms": 46,
+        "gt5ms": 20,
+        "gt5Intervals": [
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.2991948476029735,
+        "peakAtMs": 4430,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2301,
+        "episodes": 10,
+        "gt1ms": 538,
+        "gt2ms": 282,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.2511905748601606,
+        "peakAtMs": 3956,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1761,
+        "episodes": 3,
+        "gt1ms": 227,
+        "gt2ms": 34,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.566852747131336,
+        "peakAtMs": 4587,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1583,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 14,
+        "gt5Intervals": [
+          [
+            4425,
+            4438
+          ]
+        ],
+        "peakMm": 5.621921430732603,
+        "peakAtMs": 4431,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3931,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 854,
+      "clipMs": 3238,
+      "clipBelowCapMs": 2384,
+      "ground": {
+        "contactMs": 4583,
+        "episodes": 37,
+        "gt1ms": 1232,
+        "gt2ms": 508,
+        "gt5ms": 28,
+        "gt5Intervals": [
+          [
+            1760,
+            1767
+          ],
+          [
+            4423,
+            4442
+          ]
+        ],
+        "peakMm": 6.2991948476029735,
+        "peakAtMs": 4430,
+        "last": 4679
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1836,
+          "episodes": 37,
+          "gt1ms": 115,
+          "gt2ms": 53,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.6646668193259124,
+          "peakAtMs": 1964,
+          "last": 2373
+        },
+        "FRhip": {
+          "contactMs": 2221,
+          "episodes": 57,
+          "gt1ms": 136,
+          "gt2ms": 81,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.591248368311572,
+          "peakAtMs": 1765,
+          "last": 3180
+        },
+        "RLhip": {
+          "contactMs": 1857,
+          "episodes": 49,
+          "gt1ms": 123,
+          "gt2ms": 62,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.0988562347417785,
+          "peakAtMs": 1966,
+          "last": 2374
+        },
+        "RRhip": {
+          "contactMs": 2221,
+          "episodes": 58,
+          "gt1ms": 153,
+          "gt2ms": 84,
+          "gt5ms": 8,
+          "gt5Intervals": [
+            [
+              1760,
+              1767
+            ]
+          ],
+          "peakMm": 5.122237231289638,
+          "peakAtMs": 1763,
+          "last": 3181
+        },
+        "FRcase": {
+          "contactMs": 324,
+          "episodes": 2,
+          "gt1ms": 112,
+          "gt2ms": 22,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.3812159814675278,
+          "peakAtMs": 3199,
+          "last": 3415
+        },
+        "RRcase": {
+          "contactMs": 290,
+          "episodes": 3,
+          "gt1ms": 107,
+          "gt2ms": 18,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.241973906241923,
+          "peakAtMs": 3201,
+          "last": 3391
+        },
+        "FRKReturn": {
+          "contactMs": 209,
+          "episodes": 7,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.3993320155654358,
+          "peakAtMs": 3611,
+          "last": 3964
+        },
+        "FRlower": {
+          "contactMs": 86,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.8249782437206865,
+          "peakAtMs": 3433,
+          "last": 3464
+        },
+        "RRlower": {
+          "contactMs": 58,
+          "episodes": 2,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.25403366623955037,
+          "peakAtMs": 3406,
+          "last": 3448
+        },
+        "RRtoe": {
+          "contactMs": 335,
+          "episodes": 8,
+          "gt1ms": 70,
+          "gt2ms": 46,
+          "gt5ms": 20,
+          "gt5Intervals": [
+            [
+              4423,
+              4442
+            ]
+          ],
+          "peakMm": 6.2991948476029735,
+          "peakAtMs": 4430,
+          "last": 4679
+        },
+        "FRtoe": {
+          "contactMs": 995,
+          "episodes": 9,
+          "gt1ms": 538,
+          "gt2ms": 282,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.2511905748601606,
+          "peakAtMs": 3956,
+          "last": 4679
+        },
+        "FLtoe": {
+          "contactMs": 440,
+          "episodes": 3,
+          "gt1ms": 227,
+          "gt2ms": 34,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.566852747131336,
+          "peakAtMs": 4587,
+          "last": 4679
+        },
+        "RLtoe": {
+          "contactMs": 262,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 14,
+          "gt5Intervals": [
+            [
+              4425,
+              4438
+            ]
+          ],
+          "peakMm": 5.621921430732603,
+          "peakAtMs": 4431,
+          "last": 4679
+        }
+      }
+    },
+    "tiltEnd": 0.2187792679347802,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 205.37824953367803
   }
 ]

@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert stock chassis','I']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills / rails','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert stock chassis','I']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -78,9 +78,12 @@ function setIcon(el,ic,label,show=false){
 function display(d){
  if(state.scene!==d.scene||state.seed!==d.seed){
   document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.scene===d.scene)))
-  id('shuffle').hidden=d.scene!==3
-  put('detail',['','12° bank','','Seed '+d.seed,'5 and 6 mm','140 mm'][d.scene])
+  const rail=d.scene===4
+  id('trail').hidden=id('shuffle').hidden=!(rail||d.scene===3)
+  setIcon(id('shuffle'),'shuffle',rail?'New rails':'New hills',true)
+  put('detail',['','12° bank','','Seed '+d.seed,d.seed===427?'5 and 6 mm':'Seed '+d.seed,'140 mm'][d.scene])
  }
+ if(d.trail!==state.trail)setIcon(id('trail'),d.trail?'square':'play',d.trail?'Take over':'Biped run',true)
  if(d.rig!==state.rig)id('rig').setAttribute('aria-pressed',String(d.rig))
  if(d.want!==state.want||d.fallen!==state.fallen||d.recovering!==state.recovering){
   const button=id('hind')
@@ -188,6 +191,10 @@ async function connect(){
     if(location.hash==='#belly')send('bellyTest')
     if(location.hash==='#roll')send('rollTest')
     if(location.hash==='#hoops')send('rig')
+    if(location.hash==='#hills'||location.hash==='#rails'){
+      send('scene',location.hash==='#hills'?3:4)
+      send('trail')
+    }
     if(location.hash==='#slope')send('scene',1)
     return
    }
@@ -260,7 +267,7 @@ function action(a){
  if((state.upright||state.fallen)&&['policy','trim'].includes(a))return
  if((a==='hind'||a==='recover')&&state.fallen)a=state.recovering?'stop':'recover'
 
- if(['demo','pause','reset','stop','next','shuffle','bellyTest','rollTest','rig'].includes(a))clear()
+ if(['trail','demo','pause','reset','stop','next','shuffle','bellyTest','rollTest','rig'].includes(a))clear()
  if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before kicking');return}
  send(a)
  if(a==='push')flash('Kick · 45 N · 50 ms',750)

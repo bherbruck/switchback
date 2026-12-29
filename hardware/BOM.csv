@@ -30,7 +30,7 @@ Accu SSCF-M3-4-A2-R360 candidate,16,,https://accu-components.com/us/metric-cap-h
 Pitch case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,Unverified 2 x 5 envelope. FAQ describes 2 x 6 self-tapper. Check actual OEM stock and safe penetration.
 1.1 hourglass Upper,4,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. Two left, two right. Finish per Leg-drilling.csv."
 1.1 shin,4,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. Two left, two right. Finish per Leg-drilling.csv."
-Ball foot 30 mm,4,,https://now.formlabs.com/resources/tpu-90a-sls,"SLS TPU 90A, Ball30.3mf. One sample before four. Check grip and fasteners."
+Ball foot 30 mm,4,,https://now.formlabs.com/resources/tpu-90a-sls,"SLS TPU 90A, Foot-30-Rim.3mf. One sample before four. Check grip and fasteners."
 M3 x 22 ISO 7380-1 button head,8,,https://accu-components.com/us/socket-button-screws/8285-SSB-M3-22-A4,2 mm hex. Verify grip on printed part.
 M3 ISO 7089 flat washer,16,,https://accu-components.com/us/metric-flat-washers/415470-HPW-M3-V1-A2,"OD 7 mm, 0.5 mm thick. One under each head and nut."
 M3 x 0.5 ISO 4032 hex nut,8,,https://www.aspenfasteners.com/m3-0-5-din-934-iso-4032-metric-hex-finished-nuts-a2-stainless-steel/,5.5 mm wrench. Test retention after compression and creep.

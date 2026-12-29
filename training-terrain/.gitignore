@@ -1,0 +1,4 @@
+env/
+data.json
+rough.json
+g[0-9]*.npy

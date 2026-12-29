@@ -1,5 +1,7 @@
 # Switchback 1.1 · hardware review
 
+The [terrain revision](../Rim/) updates the foot, fastener recesses and base assembly. The sheet metal in this archive is unchanged.
+
 
 [Open the working robot](Switchback-bare.sc) · [STEP](Switchback-bare.step) · [One TPU foot](Ball30.3mf) · [Parts](BOM.csv) · [Mounting diagram](Mounts.pdf)
 

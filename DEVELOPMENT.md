@@ -1,3 +1,7 @@
+# Terrain controller
+
+Use [the terrain training guide](training-terrain/) for the 1.589 kg robot, revised rim, terrain gait and inversion recovery. From app/, run node trail-test.mjs for the new demos. All earlier notes refer to prior revisions.
+
 # Switchback 1.1 simulator
 
 See [inversion training](training-I/) and [launch validation](launch-training-I/) for the final 1.591 kg body and 30 mm feet. The browser retains the existing walking feedback policy. The bare launch transferred from a previous chassis and was tested again. The inversion trajectory was optimized on this chassis.

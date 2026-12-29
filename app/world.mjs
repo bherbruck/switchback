@@ -31,9 +31,34 @@ function newHills(seed,xml){
   return xml.replace(/<hfield [^>]+>/,'<hfield name="trail" nrow="121" ncol="121" size="2 2 '+height+' .03" elevation="'+Array.from(z,x=>x.toFixed(6)).join(' ')+'"/>')
     .replace(/name="ground" type="hfield" pos="[^"]+"/,'name="ground" type="hfield" pos="0 0 '+min+'"');
 }
+// Two independent lanes. All heights, widths and gaps are in metres.
+export function randomRails(seed){
+  let r=seed>>>0
+  function unit(){r=(Math.imul(1664525,r)+1013904223)>>>0;return r/4294967296}
+  const blocks=[]
+  for(const sign of [1,-1]){
+    let x=.26+.085*unit()
+    for(let i=0;i<6;i++){
+      const h=.004+.004*unit(),width=.006+.008*unit()
+      blocks.push({pos:[x,sign*.14,h/2],size:[width/2,.11,h/2]})
+      x+=.105+.085*unit()
+    }
+  }
+  return blocks
+}
+export function course(scene,seed){
+  const def=worlds[scene]
+  let xml=scene===3&&seed!==427?newHills(seed,def.xml):def.xml,blocks=def.blocks
+  if(scene===4&&seed!==427){
+    blocks=randomRails(seed)
+    const boxes=blocks.map(({pos,size},i)=>'<geom name="obstacle'+i+'" type="box" size="'+size.join(' ')+'" pos="'+pos.join(' ')+'" friction="0.9 .003 .0001" />').join('')
+    xml=xml.replace(/<geom name="obstacle\d+"[^>]+>/g,'').replace('</worldbody>',boxes+'</worldbody>')
+  }
+  return {xml,blocks}
+}
 export function world(mj,scene,seed,rig=false){
   const def=worlds[scene];
-  let xml=scene===3&&seed!==427?newHills(seed,def.xml):def.xml;
+  let {xml,blocks}=course(scene,seed);
   if(rig){
     const tubes=hoops.map(line=>'<geom type="capsule" fromto="'+line.join(' ')+'" size=".004" density="1150"/>').join('');
     xml=xml.replace('<geom name="hull"','<body name="RollHoops">'+tubes+'</body><geom name="hull"');
@@ -47,7 +72,7 @@ export function world(mj,scene,seed,rig=false){
   }
   const side=M.nhfield?M.hfield_nrow[0]:0, grade=scene===1?-Math.tan(Math.PI/15):0;
   const z=side?Float32Array.from(M.hfield_data,(v)=>v*M.hfield_size[2]+M.geom_pos[2]):new Float32Array();
-  const terrain={scene,seed,rig,side,grade,z,blocks:def.blocks};
+  const terrain={scene,seed,rig,side,grade,z,blocks};
   // Bind pose of the CAD assembly, before applying the simulated joint angles.
   d.qpos.set([0,0,0,1,0,0,0]);
   mj.mj_kinematics(M,d);

@@ -60,7 +60,7 @@ export class Recovery {
         this.rollTime=this.t
       }
       // The hoop rig needs a slightly faster push to clear the balance point.
-      const interval=s.terrain.rig?(this.side<0?123:148):165
+      const interval=s.terrain.rig?(this.side<0?124:148):165
       const elapsed=this.t-this.rollTime
       if(this.belly&&elapsed<belly[belly.length-1][0]){
         const row=belly.find(r=>elapsed<r[0])

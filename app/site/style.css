@@ -180,3 +180,8 @@ footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}footer b{margin-r
 @media(max-width:1050px){.links a:nth-child(2),.links a:nth-child(3){display:none}.links{gap:13px;margin-left:0}}
 @media(max-width:950px){#driveLab{height:auto;min-height:0}.split{grid-template-columns:1fr}.figures{grid-template-columns:1fr 1fr}}
 @media(max-width:660px){.links a.git,#connection{display:none}.links{font-size:12px}header{gap:7px}.brand{font-size:0;gap:0}#notebook footer{gap:17px}footer b{width:100%}}
+
+#trail{height:26px;padding:0 8px;font-size:12px;color:var(--blue)}
+#trail svg{width:14px}
+@media(max-width:620px){.terrainHead{gap:5px}#trail,#shuffle{padding:0 4px;gap:4px}.terrainHead h2:has(~ #trail:not([hidden])){display:none}}
+@media(max-width:370px){.terrainHead #detail{font-size:10px}}

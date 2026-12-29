@@ -1,8 +1,10 @@
-# Switchback 1.1 hardware
+# Switchback hardware
 
-[Start with the current build guide](current/) · [SolidCraft model](Switchback.sc) · [STEP](Switchback.step) · [Bill of materials](BOM.csv) · [Drive it](https://bherbruck.github.io/switchback/)
+[Revised feet and fit guide](Rim/) · [SolidCraft model](Switchback.sc) · [STEP](Switchback.step) · [Bill of materials](BOM.csv) · [Drive it](https://bherbruck.github.io/switchback/)
 
-Use the [30 mm TPU foot](current/Ball30.3mf) with the handed shins in **current**. The [forming schedule](current/FORMING.md) and [bend table](current/OSH-Cut-Bends.csv) supersede all older blanks, bend rules and foot designs. Preview.3mf shows the complete robot in a simulated stance.
+Use the [rounded TPU foot](Rim/Foot-30-Rim.3mf) with the handed shins in **current**. The [forming schedule](current/FORMING.md) and [bend table](current/OSH-Cut-Bends.csv) supersede all older blanks, bend rules and foot designs. Preview.3mf shows the complete robot in a simulated stance.
+
+The 1.589 kg terrain model replaces the foot in the 1.1 engineering archive. Use [Rim](Rim/) for the revised foot and [current](current/) for the unchanged sheet metal.
 
 ## Historical design notes
 

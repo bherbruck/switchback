@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import {Simulation} from './simulation.mjs'
 import {joint} from './servo.mjs'
 const mj=await load(),s=new Simulation(mj)
-const weight=1.591297828148699
+const weight=1.5889430729970326
 for(const rig of [false,true]){
  for(let scene=0;scene<6;scene++){
   s.reset(scene,0,rig)

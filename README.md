@@ -6,7 +6,13 @@ Switchback is a 12-servo inspection robot that can walk on four legs, hop onto i
 
 [![Switchback with 30 mm ball feet](docs/cover.png)](https://bherbruck.github.io/switchback/)
 
-## Try this first
+## Try the new two-leg courses
+
+[Random hills](https://bherbruck.github.io/switchback/#hills) · [Step rails](https://bherbruck.github.io/switchback/#rails) · [Training and test logs](training-terrain/)
+
+Both links start a two-leg run. Tap **Take over** or steer with the drive keys. Press **N** for a new layout and **Biped run** to replay it. Select the terrain again for the original course. The 1.589 kg model completed 30 of 32 hill trials and 31 of 32 random rail trials. Contact outside the rear feet occurred in 19 successful rail runs. Physical tests are still pending.
+
+## Manual driving
 
 Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn. Release the keys to balance, then tap **U** to land. The clock and robot keep moving through the transition.
 
@@ -25,15 +31,15 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | T / Enter | Change terrain or run the four-leg demo |
 | P / R | Pause or reset |
 
-[Start upside down](https://bherbruck.github.io/switchback/#belly), wait two seconds, then press **X**. The stock robot uses its legs to rock onto its side and stand. Tap **X** again to cancel. The optional [roll hoops](https://bherbruck.github.io/switchback/#hoops) are a simulation experiment. They are absent from the CAD and parts list. Two-leg control was trained on flat ground.
+[Start upside down](https://bherbruck.github.io/switchback/#belly), wait two seconds, then press **X**. The stock robot uses its legs to rock onto its side and stand. Tap **X** again to cancel. The optional [roll hoops](https://bherbruck.github.io/switchback/#hoops) are a simulation experiment. They are absent from the CAD and parts list. The experimental hoop rig uses its original launch and gait.
 
 Touch controls and standard gamepads work too. Use the bottom face button to change stance or self-right and the right face button to kick. Drag to orbit and scroll or pinch to zoom.
 
 ## 30 mm ball feet
 
-[Print one foot](hardware/current/Ball30.3mf) · [Threaded clamp](hardware/current/Ball30-clamp.sc) · [Fit and assembly guide](hardware/current/)
+[Print one foot](hardware/Rim/Foot-30-Rim.3mf) · [Threaded clamp](hardware/Rim/Foot-30-Rim-Clamp.sc) · [Fit and assembly guide](hardware/Rim/)
 
-![Section through the TPU foot and shin](docs/pocket.png)
+![Rounded foot and assembled clamp](hardware/Rim/fastened.png)
 
 The TPU pocket follows the shin with 0.50 mm of contour clearance. Two opposing M3 × 22 screws clamp the foot. Measure the stock against the 2.60 mm slot and check thread engagement before printing a set.
 
@@ -57,14 +63,14 @@ The four roll motors bolt into the end folds of the tray. A thinner vented lid c
 
 The four-legged gait pairs a footstep planner with learned balance corrections. When you press U, a second MuJoCo state tests launch timing against the current pose. The live controller sends torque commands through the rise, uses feedback to alternate rear-foot placement, then times the descent to the support phase.
 
-The [24 randomized flat-ground trials](app/trial.json) completed the rise and landing without non-foot contacts. Rough terrain still causes falls. The [recovery search](training-I/) optimized 48 leg targets on the final chassis. The bare robot returned to manual control in six of six trials at a 1.6 N·m peak limit. The run with a 0.98 N·m cap failed.
+The [24 randomized flat-ground trials](app/trial.json) completed the rise and landing without non-foot contacts. Rough terrain still causes falls. The [recovery search](training-terrain/) optimized 48 leg targets on the final chassis. The bare robot returned to manual control in six of six trials at a 1.6 N·m peak limit. The previous 1.591 kg revision failed with a 0.98 N·m cap.
 
 ## Build status
 
-**Simulation-tested prototype.** Both CAD and MuJoCo use a base mass of 1.591 kg. See the [22 bends](hardware/current/OSH-Cut-Bends.csv), [forming sequence](hardware/current/FORMING.md) and [optional scanner bridge](hardware/current/). The scanner is excluded from the browser tests. Confirm die support near rounded flange ends, screw engagement, power distribution, cable routing and thermal limits before building. Compliant contacts allow several millimeters of overlap in the recovery test. This controller uses simulator state and has never driven physical servos.
+**Simulation-tested prototype.** Both CAD and MuJoCo use a base mass of 1.589 kg. See the [22 bends](hardware/current/OSH-Cut-Bends.csv), [forming sequence](hardware/current/FORMING.md) and [optional scanner bridge](hardware/current/). The scanner is excluded from the browser tests. Confirm die support near rounded flange ends, screw engagement, power distribution, cable routing and thermal limits before building. Compliant contacts allow several millimeters of overlap in the recovery test. This controller uses simulator state and has never driven physical servos.
 
 ## Tools and license
 
-Designed with an AI coding agent using [SolidCraft](https://solidcraft.io/). See the [design workflow](hardware/README.md) and [native command sequence](hardware/current/bare.json). Simulation uses [MuJoCo](https://mujoco.org/).
+Designed with an AI coding agent using [SolidCraft](https://solidcraft.io/). See the [design workflow](hardware/README.md) and [native command sequence](hardware/Rim/whole.json). Simulation uses [MuJoCo](https://mujoco.org/).
 
 [MIT](LICENSE) covers all original project files, including the code, designs and documentation. Third-party dependencies, fonts and icons retain their [respective licenses](app/licenses). The SolidCraft name and logo belong to their owner.

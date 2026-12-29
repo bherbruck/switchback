@@ -23,7 +23,7 @@ export class Simulation {
     if(this.M){this.p.dispose();this.d.delete();this.M.delete();this.M=null}
   }
   reset(scene=this.scene,drop=0,rig=!!drop){
-    this.dispose();this.override=false;this.recovery=null;this.upright=false;this.hind=null;
+    this.trail=false;this.dispose();this.override=false;this.recovery=null;this.upright=false;this.hind=null;
     Object.assign(this,world(this.mj,scene,this.seed,rig));
     const {M,d,mj}=this;this.scene=scene;this.revision++;
     const p=this.p=new Planner(mj,M,scene);
@@ -72,6 +72,10 @@ export class Simulation {
     if(!this.demo&&!this.paused)this.setInput(cmd);
   }
   action(op,value,...args){
+    if(this.trail&&(['stop','hind','recover','push'].includes(op)||(op==='input'&&(value||args.some(Boolean))))){
+      this.trail=false
+      this.manual(neutral)
+    }
     if((this.upright||this.recovery)&&['policy','trim'].includes(op))return;
 
     switch(op){
@@ -95,10 +99,14 @@ export class Simulation {
         if(this.hind){this.hind.want=!this.hind.want;break}
         this.demo=false;this.pending=null;this.upright=true;this.idle=false;
         this.hind=new Hind(this);break;
-      case 'input':this.manual([value,args[0],args[1],args[2]*(args[2]>0?5:16)]);break;
-      case 'scene':this.reset(value,0,this.terrain.rig);break;
-      case 'next':this.reset((this.scene+1)%6,0,this.terrain.rig);break;
-      case 'shuffle':this.seed=(this.seed*1664525+1013904223)%100000;this.reset(3,0,this.terrain.rig);break;
+      case 'input':if(this.trail)break;this.manual([value,args[0],args[1],args[2]*(args[2]>0?5:16)]);break;
+      case 'scene':this.seed=427;this.reset(value,0,this.terrain.rig);break;
+      case 'next':this.seed=427;this.reset((this.scene+1)%6,0,this.terrain.rig);break;
+      case 'trail':
+        if(this.trail){this.action('stop');break}
+        if(this.scene===3||this.scene===4){this.reset(this.scene,0,false);this.trail=true}
+        break;
+      case 'shuffle':this.seed=(this.seed*1664525+1013904223)%100000;this.reset(this.scene===4?4:3,0,this.terrain.rig);break;
       case 'reset':this.reset();break;
       case 'demo':if(this.demo){this.action('stop');this.paused=false}else{this.reset(this.scene,0,this.terrain.rig);this.demo=true}break;
       case 'pause':this.paused=!this.paused;this.pending=null;this.manual(neutral);break;
@@ -143,6 +151,7 @@ export class Simulation {
     if(p.quick)this.turnWeight=Math.max(smooth(p.delta[2]/p.period/.45),smooth((p.delta[0]/p.period-110)/85));
   }
   fallen(){
+    this.trail=false;
     this.recovery=new Recovery(this);
     this.upright=this.idle=this.demo=false;
     this.pending=this.hind=null;
@@ -158,6 +167,17 @@ export class Simulation {
     if(g.want)this.action('hind');
   }
   step(){
+    // The terrain demo dispatches ordinary controls. A driver can take over at any point.
+    if(this.trail){
+      if(this.steps===950){
+        this.trail=false;this.action('hind');this.trail=true
+        this.manual([1,0,0,0])
+      }
+      if(this.steps===16175){
+        this.trail=false;this.manual(neutral)
+        if(this.hind)this.hind.want=false
+      }
+    }
     if(!this.views.qpos.length)this.captureViews();
     this.views.xfrc[7]=this.steps<this.pushUntil?45:0;
     if(this.recovery){
@@ -277,7 +297,7 @@ export class Simulation {
     const q=this.views.qpos;
     const g=this.hind,ct=this.upright||this.recovery?this.footContacts():null;
     const stage=this.recovery?.stage||g?.stage||'Manual';
-    return {rig:this.terrain.rig,fallen:!!this.recovery,recovering:!!this.recovery?.active,want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
+    return {trail:this.trail,rig:this.terrain.rig,fallen:!!this.recovery,recovering:!!this.recovery?.active,want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
       paused:this.paused,edge:this.edge,cmd:this.input,policy:this.policy,trim:this.trim,contact:ct||Array.from(this.support.prob),
       loaded:ct||Array.from(this.support.loaded),heading:g?g.heading*rad:heading(q),height:this.d.site_xpos[2]*1000,
       tilt:2*rad*Math.asin(Math.min(1,Math.hypot(q[4],q[5]))),yaw:this.turnspeed,speed:this.speed,clip:this.clipped};

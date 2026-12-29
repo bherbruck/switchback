@@ -1,3 +1,5 @@
+import rough from './rough.json' with {type:'json'}
+const hillTimes=[-18,12,0,-12,30,-6,21,-21,6,39,-15,15,48,-9,27,3,-24,36]
 import down from './down.json' with {type:'json'}
 import k from './steer.json' with {type:'json'}
 const ease=v=>(v=Math.max(0,Math.min(1,v)),v*v*(3-2*v))
@@ -8,8 +10,10 @@ const clamp=(v,l,h)=>Math.max(l,Math.min(v,h))
 const {sin,cos,atan2}=Math
 import {servoStep} from './servo.mjs'
 export class Hind {
-  constructor(sim,config=sim.terrain?.rig?rigPolicy:[0,1,3].includes(sim.scene)?terrain:policy){
+  constructor(sim,config=sim.terrain?.rig?rigPolicy:[0,1].includes(sim.scene)?terrain:policy){
     this.toes=sim.toes
+    this.rough=!sim.terrain?.rig&&(sim.scene===3||sim.scene===4)
+    this.hills=this.rough&&sim.scene===3
     this.entry=sim.steps?Array.from(sim.target):down.stance
     this.plant=0;this.desc=0;this.lat=0;this.err=0;this.prev=null;this.want=true
     this.stage='Planting';this.lift=0;this.travel=0
@@ -23,7 +27,12 @@ export class Hind {
     const t=this.count+(this.pulse||0)*ease((this.count-530)/180)*ease((1040-this.count)/175),k=Math.floor(t/dt),x=t%dt+1
     for(let j=0;j<12;j++){
       const value=((c[0][k][j]*x+c[1][k][j])*x+c[2][k][j])*x+c[3][k][j]
-      this.u[j]=clamp(value,[-.52,-.48,-2.02][j%3],[.52,1.54,-.025][j%3])
+      let adjust=0
+      if(this.hills&&this.count>=240){
+        const h=rough.lift,m=Math.min(6,Math.floor((this.count-240)/120)),v=this.count-239-m*120
+        adjust=((h[0][m][j]*v+h[1][m][j])*v+h[2][m][j])*v+h[3][m][j]
+      }
+      this.u[j]=clamp(value+adjust,[-.52,-.48,-2.02][j%3],[.52,1.54,-.025][j%3])
     }
   }
   walk(sim,t){
@@ -60,6 +69,17 @@ export class Hind {
     let x2=slow*(k[4]+k[5]*cos(2*phase)+k[6]*sin(2*phase))+ramp*(a[26]*cos(2*phase)+a[27]*sin(2*phase))+clamp(a[28]*p+a[29]*V,-.009,.009)
     z2+=slow*(k[7]+k[8]*cos(2*phase)+k[9]*sin(2*phase))
     let lr=0
+    if(this.rough){
+      // Trained residuals use motion of the body and feet. No height field or obstacle lookup.
+      const w=this.hills?rough.w:rough.rail, blend=clamp((t-.06)*4,0,1)*clamp((this.speed+.015)/.13,0,1)
+      const latV=-v[3]*s+v[4]*c-(H[3]*c+H[4]*s)/.42
+      const dz=pos[lToe+2]-pos[rToe+2], dev=V-speed,st=sin(2*phase),ct=cos(2*phase)
+      x1+=blend*(w[0]*S+w[1]*C-w[2]*this.err+w[3]*Y+w[4]*roll+w[5]*rr+w[6]*latV)
+      z1+=blend*(w[7]*S+w[8]*C+w[9]*roll+w[10]*rr+w[11]*latV+w[12]*Y+w[13]*dz)
+      x2+=blend*(w[14]+w[15]*ct+w[16]*st+w[17]*p+w[18]*dev+w[19]*spin)
+      z2+=blend*(w[20]+w[21]*ct+w[22]*st+w[23]*p+w[24]*dev)
+      lr+=blend*(w[25]*S+w[26]*C+w[27]*roll+w[28]*rr+w[29]*(Y+.16*latV))
+    }
     for(let i=0;i<2;i++){
       const q=10+i*10,cmd=i?this.lat:this.turn
       x1+=cmd*k[q];x2+=cmd*(k[q+1]*C+k[q+2]*S);z1+=cmd*k[q+3]
@@ -79,14 +99,14 @@ export class Hind {
     // Compare short launch continuations in the planner's private MuJoCo data.
     // The live state only receives the winning joint-target adjustment.
     const {mj,M}=sim,d=sim.p.data
-    const i=(this.count-240)/40
-    if(this.best<1.1)return
-    const timings=this.net===policy?[6,3,-3,0,-2,5,-5]:this.net===rigPolicy?[0,2,4,-2,-4,6,-6]:[0,2,-2,4,-4,7,-7]
+    const i=(this.count-240)/(this.hills?16:40)
+    if(this.best<(this.hills?.65:1.1))return
+    const timings=this.hills?hillTimes:this.net===policy?[6,3,-3,0,-2,5,-5]:this.net===rigPolicy?[0,2,4,-2,-4,6,-6]:[0,2,-2,4,-4,7,-7]
     const p=timings[i]
     mj.mj_copyState(M,sim.d,d,mj.mjtState.mjSTATE_INTEGRATION.value)
     const virtual={mj,M,d,toes:sim.toes,steps:0,clipped:0,input:[1,0,0,0],target:sim.target}
     const alt=new Hind(virtual,this.net)
-    alt.plant=1000;alt.count=this.count;alt.pulse=p;alt.shadow=true
+    alt.rough=this.rough;alt.hills=this.hills;alt.plant=1000;alt.count=this.count;alt.pulse=p;alt.shadow=true
     let score=0
     while(alt.count<1650){
       alt.step(virtual)
@@ -106,7 +126,7 @@ export class Hind {
       for(let j=0;j<12;j++)this.u[j]=this.entry[j]*(1-w)+down.stance[j]*w
       if(!this.want&&this.plant>260)this.done=true
     }else if(this.count<1200){
-      if(!this.shadow&&this.count>=240&&this.count<520&&this.count%40===0)this.predict(sim)
+      if(!this.shadow&&this.count>=240&&(this.hills?this.count<528&&this.count%16===0:this.count<520&&this.count%40===0))this.predict(sim)
       this.stage='Hop up';this.rise();this.count++
       this.lift=ease((this.count-280)/690)
     }else{
