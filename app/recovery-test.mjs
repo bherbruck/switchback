@@ -20,7 +20,6 @@ function recover(){
   assert.deepEqual(d.qpos,q)
   assert.deepEqual(d.qvel,v)
   s.tick(300)
-  s.action('recover')
   assert.equal(s.recovery.t,300)
   s.action('pause');s.tick(100);assert.equal(s.steps,steps+300);s.action('pause')
   for(let i=0;i<47;i++){
@@ -37,6 +36,19 @@ function drive(){
   const x=s.d.site_xpos.slice(0,2)
   s.manual([1,0,0,0]);s.tick(1800)
   assert(Math.hypot(s.d.site_xpos[0]-x[0],s.d.site_xpos[1]-x[1])>.05)
+}
+for(const [ms,op] of [[50,'stop'],[600,'recover'],[1250,'stop'],[1500,'recover'],[2100,'stop']]){
+  s.action('rollTest',1);s.tick(1800);s.action('recover');s.tick(ms)
+  assert(s.recovery.active)
+  if(ms===600)s.action('pause')
+  const {steps,M,d}=s,q=d.qpos.slice(),v=d.qvel.slice()
+  s.action(op)
+  assert(!s.recovery&&s.d===d&&s.M===M&&s.steps===steps)
+  assert.deepEqual(d.qpos,q);assert.deepEqual(d.qvel,v)
+  if(s.paused)s.action('pause')
+  s.manual([1,0,0,0]);s.tick(45)
+  assert(!s.recovery&&s.request[0]===1&&s.steps===steps+45)
+  console.log('Released to manual at',ms,'ms')
 }
 for(const side of [1,-1]){
   s.action('rollTest',side)

@@ -17,7 +17,8 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | Q / E | Turn, including while moving |
 | U | Hop up or return to all fours on any course |
 | J | Kick sideways with 45 N for 50 ms |
-| X | Attempt to self-right after a fall |
+| X | Start or cancel self-righting |
+| Esc / Space | Stop recovery and return to manual control |
 | K | Start a new inverted roll test with experimental hoops |
 | Shift | Precision drive |
 | T / Enter | Change terrain or run the four-leg demo |

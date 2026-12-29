@@ -22,7 +22,7 @@ export class Simulation {
     if(this.M){this.p.dispose();this.d.delete();this.M.delete();this.M=null}
   }
   reset(scene=this.scene,drop=0,rig=!!drop){
-    this.dispose();this.recovery=null;this.upright=false;this.hind=null;
+    this.dispose();this.override=false;this.recovery=null;this.upright=false;this.hind=null;
     Object.assign(this,world(this.mj,scene,this.seed,rig));
     const {M,d,mj}=this;this.scene=scene;this.revision++;
     const p=this.p=new Planner(mj,M,scene);
@@ -78,13 +78,14 @@ export class Simulation {
         this.dropSide=value||-(this.dropSide||-1);
         this.reset(2,this.dropSide);break;
       case 'recover':
+        if(this.recovery?.active){this.action('stop');break}
         if(this.edge)break;
         if(!this.recovery){
           if(this.hind&&!this.hind.lost&&this.d.xmat[17]>.2){this.hind.want=false;break}
           if(!this.hind&&this.d.xmat[17]>.9)break;
           this.fallen();
         }
-        this.recovery.start();break;
+        this.override=false;this.recovery.start();break;
       case 'hind':
         if(this.recovery)break;
         if(this.edge)break;
@@ -98,7 +99,15 @@ export class Simulation {
       case 'reset':this.reset();break;
       case 'demo':if(this.demo){this.action('stop');this.paused=false}else{this.reset(this.scene,0,this.terrain.rig);this.demo=true}break;
       case 'pause':this.paused=!this.paused;this.pending=null;this.manual(neutral);break;
-      case 'stop':this.demo=false;this.pending=null;this.manual(neutral);break;
+      case 'stop':
+        this.demo=false;this.pending=null;this.manual(neutral);
+        if(this.recovery){
+          // Return control without moving the body. Do not immediately re-enter
+          // the fall handler if the operator wants to drive while overturned.
+          this.override=true;
+          this.resume(this.recovery);
+        }
+        break;
       case 'push':this.pushUntil=this.steps+50;break;
       case 'policy':this.balance.on=this.policy=!this.policy;break;
       case 'trim':this.support.trim=this.trim=!this.trim;if(!this.trim)this.support.command=0;break;
@@ -221,7 +230,8 @@ export class Simulation {
     this.turnspeed+=(v.qvel[5]*rad-this.turnspeed)/90;
     this.peakTilt=Math.max(this.peakTilt,Math.hypot(v.qpos[4],v.qpos[5]));
     if(this.phase%this.size===0&&this.idleSince>=8)this.idle=true;
-    if(this.d.xmat[17]<.65)this.fallen();
+    if(this.d.xmat[17]>.9)this.override=false;
+    if(!this.override&&this.d.xmat[17]<.65)this.fallen();
     if(revised&&!this.demo){this.pending=null;this.setInput(this.input)}
 
   }

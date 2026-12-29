@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right','X'],['Roll test','K']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test','K']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -84,11 +84,11 @@ function display(d){
  if(d.rig!==state.rig)id('rig').setAttribute('aria-pressed',String(d.rig))
  if(d.want!==state.want||d.fallen!==state.fallen||d.recovering!==state.recovering){
   const button=id('hind')
-  button.disabled=d.recovering
+  button.disabled=false
   button.classList.toggle('recover',d.fallen)
   if(d.fallen){
-   setIcon(button,'rotate-ccw',d.recovering?'Recovering':'Self-right',true)
-   button.title='Attempt to stand up in place (X)'
+   setIcon(button,d.recovering?'square':'rotate-ccw',d.recovering?'Stop':'Self-right',true)
+   button.title=d.recovering?'Cancel recovery (Esc, Space or X)':'Attempt to stand up in place (X)'
    button.removeAttribute('aria-pressed')
   }else{
    setIcon(button,d.want?'arrow-down':'arrow-up',d.want?'Hop down':'Hop up',true)
@@ -98,7 +98,7 @@ function display(d){
  if(d.fallen!==state.fallen||d.rig!==state.rig||d.stage!==state.stage){
   document.body.classList.toggle('fallen',d.fallen)
   put('rigName',d.rig?'Experimental roll hoops':'Stock chassis')
-  put('recoveryTip',d.recovering?'Using the leg motors to stand up.':d.stage==='Try again'?
+  put('recoveryTip',d.recovering?'Tap Stop or press Esc to cancel recovery.':d.stage==='Try again'?
     (d.rig?'Try X again or press R to reset.':'Fully inverted? Press K for a new test with hoops, then X.'):
     'Press X or tap Self-right to try to stand up here.')
  }
@@ -257,7 +257,7 @@ function inputs(){
 function clear(){keys.clear();pointers.clear();oldCommand='0,0,0,0';send('input',0,0,0,0)}
 function action(a){
  if((state.upright||state.fallen)&&['policy','trim'].includes(a))return
- if(a==='hind'&&state.fallen)a='recover'
+ if((a==='hind'||a==='recover')&&state.fallen)a=state.recovering?'stop':'recover'
 
  if(['demo','pause','reset','stop','next','shuffle','rollTest','rig'].includes(a))clear()
  if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before kicking');return}
@@ -266,7 +266,7 @@ function action(a){
  if(a==='rollTest')flash('Roll hoops · Tap Self-right',1250)
  if(a==='recover'||a==='reset')flash('')
  if(a==='rig')flash(state.rig?'Stock chassis':'Experimental roll hoops',1400)
- if(a==='stop')flash('Stopping',800)
+ if(a==='stop')flash(state.fallen?'Manual control':'Stopping',800)
 }
 document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>action(b.dataset.act))
 document.querySelectorAll('[data-scene]').forEach(b=>b.onclick=()=>{clear();send('scene',+b.dataset.scene)})
