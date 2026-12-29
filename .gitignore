@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.obj
+*.dll
+*.lib
+*.exp
+*.def
+*.pt
+mjpath.txt
+rerun/
+samples/
+app/liveFrames.json
+app/results.json
+app/index.html
+.DS_Store
+Thumbs.db

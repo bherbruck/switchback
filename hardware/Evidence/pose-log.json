@@ -1,0 +1,8390 @@
+[
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.06959
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.06959
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 729,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.43105
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.43105
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 730,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -52.50317
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -52.50317
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 731,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.6483
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.6483
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.42278
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.42278
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 733,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 25.65087
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 25.65087
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 734,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -67.21402
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -67.21402
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 735,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.01127
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.01127
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.77799
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.77799
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 737,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.4822
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.4822
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 738,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -78.38949
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -78.38949
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 739,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00778
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00778
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 4.41147
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 4.41147
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 741,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.57858
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.57858
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 742,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.7101
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.7101
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 743,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.79535
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.79535
+      }
+    ]
+  },
+  {
+    "boolean_ms": 21737.677,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 4072.218,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 421,
+    "pairs_cleared": 55,
+    "pairs_excluded": 0,
+    "pairs_intersected": 366,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.33408
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.33408
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 729,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.0641
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.0641
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 730,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -77.65672
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -77.65672
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 731,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00677
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00677
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.28272
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.28272
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 733,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 37.16963
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 37.16963
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 734,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.92218
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.92218
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 735,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.92719
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.92719
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.54713
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 6.54713
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 737,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 17.22804
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 17.22804
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 738,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -51.42678
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -51.42678
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 739,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.53934
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.53934
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.75565
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 5.75565
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 741,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 45.3884
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 45.3884
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 742,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -68.33358
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -68.33358
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 743,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.46896
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.46896
+      }
+    ]
+  },
+  {
+    "boolean_ms": 17929.219,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 1576.774,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 424,
+    "pairs_cleared": 55,
+    "pairs_excluded": 0,
+    "pairs_intersected": 369,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.43068
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.43068
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 729,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 25.65016
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 25.65016
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 730,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -67.21291
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -67.21291
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 731,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.00835
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.00835
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.96321
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.96321
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 733,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.56487
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.56487
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 734,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -52.43921
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -52.43921
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 735,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.31446
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.31446
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -4.54958
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -4.54958
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 737,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.4934
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.4934
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 738,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.7307
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -70.7307
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 739,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.08369
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -1.08369
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.78533
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.78533
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 741,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.48984
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.48984
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 742,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -78.38953
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -78.38953
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 743,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.03512
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.03512
+      }
+    ]
+  },
+  {
+    "boolean_ms": 18503.717,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 1518.617,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 421,
+    "pairs_cleared": 55,
+    "pairs_excluded": 0,
+    "pairs_intersected": 366,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.16506
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.16506
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 729,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.87892
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 36.87892
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 730,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -71.05487
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -71.05487
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 731,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.74904
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.74904
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -6.33473
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -6.33473
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 733,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.06857
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 43.06857
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 734,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -77.65592
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -77.65592
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 735,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00732
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.00732
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.80175
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -5.80175
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 737,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 45.50941
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 45.50941
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 738,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -68.25094
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -68.25094
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 739,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.68719
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -0.68719
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -6.66502
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -6.66502
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 741,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 17.29913
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -30.0,
+          90.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 17.29913
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 742,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -51.40575
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -118.0,
+          0.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -51.40575
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 743,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.17657
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -12.0,
+          12.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 0.17657
+      }
+    ]
+  },
+  {
+    "boolean_ms": 17976.421,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 1355.92,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 424,
+    "pairs_cleared": 55,
+    "pairs_excluded": 0,
+    "pairs_intersected": 369,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ]
+  },
+  {
+    "boolean_ms": 19291.471,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 1523.96,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 438,
+    "pairs_cleared": 69,
+    "pairs_excluded": 0,
+    "pairs_intersected": 369,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 728,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 732,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 736,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": -32.0
+      }
+    ]
+  },
+  {
+    "conflicts": [],
+    "dof": [
+      {
+        "dof": 0,
+        "occurrence": 0
+      },
+      {
+        "dof": 0,
+        "occurrence": 2
+      },
+      {
+        "dof": 1,
+        "occurrence": 213
+      },
+      {
+        "dof": 2,
+        "occurrence": 261
+      },
+      {
+        "dof": 3,
+        "occurrence": 309
+      },
+      {
+        "dof": 4,
+        "occurrence": 336
+      },
+      {
+        "dof": 1,
+        "occurrence": 342
+      },
+      {
+        "dof": 2,
+        "occurrence": 390
+      },
+      {
+        "dof": 3,
+        "occurrence": 438
+      },
+      {
+        "dof": 4,
+        "occurrence": 465
+      },
+      {
+        "dof": 1,
+        "occurrence": 471
+      },
+      {
+        "dof": 2,
+        "occurrence": 519
+      },
+      {
+        "dof": 3,
+        "occurrence": 567
+      },
+      {
+        "dof": 4,
+        "occurrence": 594
+      },
+      {
+        "dof": 1,
+        "occurrence": 600
+      },
+      {
+        "dof": 2,
+        "occurrence": 648
+      },
+      {
+        "dof": 3,
+        "occurrence": 696
+      },
+      {
+        "dof": 4,
+        "occurrence": 723
+      }
+    ],
+    "errors": [],
+    "fixed": [
+      0,
+      2
+    ],
+    "joint": 740,
+    "moved": true,
+    "requested": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ],
+    "stopped_by_contact": null,
+    "stopped_by_loop": null,
+    "values": [
+      {
+        "dynamics": null,
+        "limits": [
+          -32.0,
+          32.0
+        ],
+        "name": "angle",
+        "unit": "deg",
+        "value": 32.0
+      }
+    ]
+  },
+  {
+    "boolean_ms": 18883.837,
+    "budget_exceeded": false,
+    "budget_s": 90.0,
+    "checked": 183,
+    "count": 0,
+    "interferences": [],
+    "ms": 1858.103,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 466,
+    "pairs_cleared": 97,
+    "pairs_excluded": 0,
+    "pairs_intersected": 369,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 -1",
+        "boolean_ms": 718.275,
+        "ms": 718.28,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut 58 1",
+        "boolean_ms": 462.59,
+        "ms": 462.598,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Service lid",
+        "boolean_ms": 439.212,
+        "ms": 439.238,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 -1",
+        "boolean_ms": 345.824,
+        "ms": 345.83,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Clinch M3 nut -58 1",
+        "boolean_ms": 313.79,
+        "ms": 313.796,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "FLR ST3215",
+        "boolean_ms": 291.252,
+        "ms": 291.259,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Harness mass budget",
+        "boolean_ms": 285.159,
+        "ms": 285.173,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Electronics pan",
+        "b": "Bus adapter spacer 1 -1",
+        "boolean_ms": 282.709,
+        "ms": 282.714,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 16,
+    "truncated": false,
+    "unchecked": []
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "flightMS": 99,
+  "maxMinClearanceMM": 9.017507032146696,
+  "peakTorqueNm": 1.6,
+  "peakJointRPM": 56.16170658949985,
+  "minActiveJointMarginDeg": 2.278043028771191,
+  "frontTouchMS": 0,
+  "walkPitchDeg": [
+    61.57980785931253,
+    64.0888635819291
+  ],
+  "walkClipMS": 67,
+  "riseClipMS": 766,
+  "contactsMS": {
+    "0-6": 498,
+    "0-11": 512,
+    "0-16": 6854,
+    "0-21": 7254
+  },
+  "maxLiftMM": [
+    25.957614832224756,
+    23.038039935298357
+  ],
+  "landings": "LRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRLRL",
+  "travel10s": 1.138981439243946,
+  "yaw10deg": -4.100353931317533,
+  "testedThroughMS": 62400,
+  "travelEnd": 6.87907004657946
+}

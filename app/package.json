@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@mujoco/mujoco": "^4.2.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "meshoptimizer": "^1.3.0"
+  }
+}

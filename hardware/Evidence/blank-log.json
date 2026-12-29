@@ -1,0 +1,1897 @@
+[
+  {
+    "errors": [],
+    "rule": {
+      "angle_display": "bend",
+      "bend_radius": "0.8128",
+      "bend_relief_shape": "obround",
+      "corner_relief": "5",
+      "corner_relief_shape": "rectangular",
+      "gap": "3",
+      "hem_gap": "0.01 mm",
+      "k_factor": "0.37",
+      "name": "5052 H32 090",
+      "relief_depth": "3.61",
+      "relief_width": "2.6",
+      "thickness": "2.286",
+      "unfold_method": "deduction",
+      "unfold_value": "3.6068"
+    },
+    "values": {
+      "angle_display": "bend",
+      "bend_radius": 0.8128,
+      "bend_relief_shape": "obround",
+      "corner_relief": 5.0,
+      "corner_relief_shape": "rectangular",
+      "gap": 3.0,
+      "hem_gap": 0.01,
+      "k_factor": 0.3659468531277033,
+      "relief_depth": 3.61,
+      "relief_width": 2.6,
+      "thickness": 2.286
+    }
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "FL roll wing",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end",
+        "l2.end",
+        "l3.end",
+        "l4.end",
+        "l5.end"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "FL offset yoke"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "FL offset yoke"
+    ],
+    "feature": 2,
+    "ms": 4.1015,
+    "name": "FL blank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "FL offset yoke"
+    ],
+    "changed_bodies": [
+      "FL offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 3,
+    "ms": 18.717100000000002,
+    "name": "FL pitch web",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "FL cable",
+    "projected": null,
+    "sketch": 4,
+    "sketching_view": 1
+  },
+  {
+    "arcs": [
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "centre": "p13",
+    "constraints": [
+      "k1",
+      "k2",
+      "k3",
+      "k4",
+      "k5",
+      "k6",
+      "k7",
+      "k8",
+      "k9",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17"
+    ],
+    "created": {
+      "constraints": [
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "k5",
+        "k6",
+        "k8",
+        "k9",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17"
+      ],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "l5"
+      ],
+      "dimensions": [
+        "k7"
+      ],
+      "points": [
+        "p5",
+        "p6",
+        "a1.center",
+        "p7",
+        "p8",
+        "a2.center",
+        "p9",
+        "p10",
+        "a3.center",
+        "p11",
+        "p12",
+        "a4.center",
+        "p13"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "diagonal": "l5",
+    "param": "d3",
+    "sides": {
+      "bottom": "l1",
+      "left": "l4",
+      "right": "l2",
+      "top": "l3"
+    },
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 4
+  },
+  {
+    "bodies": [
+      "FL offset yoke"
+    ],
+    "changed_bodies": [
+      "FL offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 5,
+    "ms": 64.879,
+    "name": "FL cable access",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bend_zones": [
+      [
+        40.972,
+        43.5628,
+        181.0,
+        233.0
+      ]
+    ],
+    "bends": [
+      {
+        "allowance": 2.5907999999999998,
+        "angle_deg": 90.0,
+        "bend": 1,
+        "direction": "up",
+        "end": [
+          42.2674,
+          181.0
+        ],
+        "included_angle_deg": 90.0,
+        "length": 52.0,
+        "radius": 0.8128,
+        "start": [
+          42.2674,
+          233.0
+        ]
+      }
+    ],
+    "blank_angle_deg": 0.0,
+    "blank_axes": "bends",
+    "blank_size_mm": [
+      62.9292,
+      52.0
+    ],
+    "body": "FL offset yoke",
+    "cutout_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                27.0708,
+                206.0
+              ],
+              [
+                13.0708,
+                206.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                13.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": 270.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                11.0708,
+                208.0
+              ],
+              [
+                11.0708,
+                214.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                13.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": 180.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                13.0708,
+                216.0
+              ],
+              [
+                27.0708,
+                216.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                27.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": 90.0,
+              "sweep_deg": -90.0
+            }
+          },
+          {
+            "line": [
+              [
+                29.0708,
+                214.0
+              ],
+              [
+                29.0708,
+                208.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                27.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": 0.0,
+              "sweep_deg": -90.0
+            }
+          }
+        ]
+      }
+    ],
+    "flat_size_mm": [
+      62.9292,
+      52.0,
+      2.286
+    ],
+    "k_factor": 0.3659468531277033,
+    "outline_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                5.0708,
+                233.0
+              ],
+              [
+                5.070799999999998,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                5.070799999999998,
+                181.0
+              ],
+              [
+                64.0,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                64.0,
+                181.0
+              ],
+              [
+                68.0,
+                185.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                68.0,
+                185.0
+              ],
+              [
+                68.0,
+                210.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                68.0,
+                210.0
+              ],
+              [
+                52.0,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                52.0,
+                233.0
+              ],
+              [
+                5.0708,
+                233.0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "perforations": [],
+    "pockets": [],
+    "roll_lines": [],
+    "roll_table": [],
+    "rolls": 0,
+    "rule": "5052 H32 090",
+    "thickness": 2.286,
+    "unfolded": false
+  },
+  {
+    "bends": 1,
+    "path": "FL-cut.dxf"
+  },
+  {
+    "bends": 1,
+    "path": "FL-form.dxf"
+  },
+  {
+    "bends": 1,
+    "format": "csv",
+    "path": "FL-bends.csv"
+  },
+  {
+    "bytes": 47900,
+    "format": "Step",
+    "path": "FL-formed.step"
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "FR roll wing",
+    "projected": null,
+    "sketch": 6,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end",
+        "l2.end",
+        "l3.end",
+        "l4.end",
+        "l5.end"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 6
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "FR offset yoke"
+    ],
+    "feature": 7,
+    "ms": 2.2282,
+    "name": "FR blank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke"
+    ],
+    "changed_bodies": [
+      "FR offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 8,
+    "ms": 9.9741,
+    "name": "FR pitch web",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "FR cable",
+    "projected": null,
+    "sketch": 9,
+    "sketching_view": 1
+  },
+  {
+    "arcs": [
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "centre": "p13",
+    "constraints": [
+      "k1",
+      "k2",
+      "k3",
+      "k4",
+      "k5",
+      "k6",
+      "k7",
+      "k8",
+      "k9",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17"
+    ],
+    "created": {
+      "constraints": [
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "k5",
+        "k6",
+        "k8",
+        "k9",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17"
+      ],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "l5"
+      ],
+      "dimensions": [
+        "k7"
+      ],
+      "points": [
+        "p5",
+        "p6",
+        "a1.center",
+        "p7",
+        "p8",
+        "a2.center",
+        "p9",
+        "p10",
+        "a3.center",
+        "p11",
+        "p12",
+        "a4.center",
+        "p13"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "diagonal": "l5",
+    "param": "d7",
+    "sides": {
+      "bottom": "l1",
+      "left": "l4",
+      "right": "l2",
+      "top": "l3"
+    },
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 9
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke"
+    ],
+    "changed_bodies": [
+      "FR offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 10,
+    "ms": 45.8915,
+    "name": "FR cable access",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bend_zones": [
+      [
+        -43.5628,
+        -40.972,
+        181.0,
+        233.0
+      ]
+    ],
+    "bends": [
+      {
+        "allowance": 2.5907999999999998,
+        "angle_deg": 90.0,
+        "bend": 1,
+        "direction": "up",
+        "end": [
+          -42.2674,
+          233.0
+        ],
+        "included_angle_deg": 90.0,
+        "length": 52.0,
+        "radius": 0.8128,
+        "start": [
+          -42.2674,
+          181.0
+        ]
+      }
+    ],
+    "blank_angle_deg": 0.0,
+    "blank_axes": "bends",
+    "blank_size_mm": [
+      62.9292,
+      52.0
+    ],
+    "body": "FR offset yoke",
+    "cutout_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                -13.0708,
+                206.0
+              ],
+              [
+                -27.0708,
+                206.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -27.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": -89.99999999999999,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                -29.0708,
+                208.0
+              ],
+              [
+                -29.0708,
+                214.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -27.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": -180.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                -27.0708,
+                216.0
+              ],
+              [
+                -13.0708,
+                216.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -13.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": -270.0,
+              "sweep_deg": -90.0
+            }
+          },
+          {
+            "line": [
+              [
+                -11.0708,
+                214.0
+              ],
+              [
+                -11.0708,
+                208.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -13.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": -360.0,
+              "sweep_deg": -90.0
+            }
+          }
+        ]
+      }
+    ],
+    "flat_size_mm": [
+      62.9292,
+      52.0,
+      2.286
+    ],
+    "k_factor": 0.3659468531277033,
+    "outline_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                -68.0,
+                210.0
+              ],
+              [
+                -68.0,
+                185.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -68.0,
+                185.0
+              ],
+              [
+                -64.0,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -64.0,
+                181.0
+              ],
+              [
+                -5.0708,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -5.0708,
+                181.0
+              ],
+              [
+                -5.070799999999998,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -5.070799999999998,
+                233.0
+              ],
+              [
+                -52.0,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -52.0,
+                233.0
+              ],
+              [
+                -68.0,
+                210.0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "perforations": [],
+    "pockets": [],
+    "roll_lines": [],
+    "roll_table": [],
+    "rolls": 0,
+    "rule": "5052 H32 090",
+    "thickness": 2.286,
+    "unfolded": false
+  },
+  {
+    "bends": 1,
+    "path": "FR-cut.dxf"
+  },
+  {
+    "bends": 1,
+    "path": "FR-form.dxf"
+  },
+  {
+    "bends": 1,
+    "format": "csv",
+    "path": "FR-bends.csv"
+  },
+  {
+    "bytes": 47939,
+    "format": "Step",
+    "path": "FR-formed.step"
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "RL roll wing",
+    "projected": null,
+    "sketch": 11,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end",
+        "l2.end",
+        "l3.end",
+        "l4.end",
+        "l5.end"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 11
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "RL offset yoke"
+    ],
+    "feature": 12,
+    "ms": 2.4993,
+    "name": "RL blank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke"
+    ],
+    "changed_bodies": [
+      "RL offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 11.4293,
+    "name": "RL pitch web",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "RL cable",
+    "projected": null,
+    "sketch": 14,
+    "sketching_view": 1
+  },
+  {
+    "arcs": [
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "centre": "p13",
+    "constraints": [
+      "k1",
+      "k2",
+      "k3",
+      "k4",
+      "k5",
+      "k6",
+      "k7",
+      "k8",
+      "k9",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17"
+    ],
+    "created": {
+      "constraints": [
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "k5",
+        "k6",
+        "k8",
+        "k9",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17"
+      ],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "l5"
+      ],
+      "dimensions": [
+        "k7"
+      ],
+      "points": [
+        "p5",
+        "p6",
+        "a1.center",
+        "p7",
+        "p8",
+        "a2.center",
+        "p9",
+        "p10",
+        "a3.center",
+        "p11",
+        "p12",
+        "a4.center",
+        "p13"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "diagonal": "l5",
+    "param": "d11",
+    "sides": {
+      "bottom": "l1",
+      "left": "l4",
+      "right": "l2",
+      "top": "l3"
+    },
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 14
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke"
+    ],
+    "changed_bodies": [
+      "RL offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 31.3087,
+    "name": "RL cable access",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bend_zones": [
+      [
+        -43.5628,
+        -40.972,
+        181.0,
+        233.0
+      ]
+    ],
+    "bends": [
+      {
+        "allowance": 2.5907999999999998,
+        "angle_deg": 90.0,
+        "bend": 1,
+        "direction": "up",
+        "end": [
+          -42.2674,
+          233.0
+        ],
+        "included_angle_deg": 90.0,
+        "length": 52.0,
+        "radius": 0.8128,
+        "start": [
+          -42.2674,
+          181.0
+        ]
+      }
+    ],
+    "blank_angle_deg": 0.0,
+    "blank_axes": "bends",
+    "blank_size_mm": [
+      62.9292,
+      52.0
+    ],
+    "body": "RL offset yoke",
+    "cutout_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                -13.0708,
+                206.0
+              ],
+              [
+                -27.0708,
+                206.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -27.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": -89.99999999999999,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                -29.0708,
+                208.0
+              ],
+              [
+                -29.0708,
+                214.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -27.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": -180.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                -27.0708,
+                216.0
+              ],
+              [
+                -13.0708,
+                216.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -13.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": -270.0,
+              "sweep_deg": -90.0
+            }
+          },
+          {
+            "line": [
+              [
+                -11.0708,
+                214.0
+              ],
+              [
+                -11.0708,
+                208.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                -13.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": -360.0,
+              "sweep_deg": -90.0
+            }
+          }
+        ]
+      }
+    ],
+    "flat_size_mm": [
+      62.9292,
+      52.0,
+      2.286
+    ],
+    "k_factor": 0.3659468531277033,
+    "outline_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                -68.0,
+                210.0
+              ],
+              [
+                -68.0,
+                185.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -68.0,
+                185.0
+              ],
+              [
+                -64.0,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -64.0,
+                181.0
+              ],
+              [
+                -5.0708,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -5.0708,
+                181.0
+              ],
+              [
+                -5.070799999999998,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -5.070799999999998,
+                233.0
+              ],
+              [
+                -52.0,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -52.0,
+                233.0
+              ],
+              [
+                -68.0,
+                210.0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "perforations": [],
+    "pockets": [],
+    "roll_lines": [],
+    "roll_table": [],
+    "rolls": 0,
+    "rule": "5052 H32 090",
+    "thickness": 2.286,
+    "unfolded": false
+  },
+  {
+    "bends": 1,
+    "path": "RL-cut.dxf"
+  },
+  {
+    "bends": 1,
+    "path": "RL-form.dxf"
+  },
+  {
+    "bends": 1,
+    "format": "csv",
+    "path": "RL-bends.csv"
+  },
+  {
+    "bytes": 48015,
+    "format": "Step",
+    "path": "RL-formed.step"
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "RR roll wing",
+    "projected": null,
+    "sketch": 16,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "l1.start",
+        "l1.end",
+        "l2.end",
+        "l3.end",
+        "l4.end",
+        "l5.end"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+    ],
+    "sketch": {
+      "dof": 12,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 16
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke",
+      "RR offset yoke"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "RR offset yoke"
+    ],
+    "feature": 17,
+    "ms": 2.9888,
+    "name": "RR blank",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke",
+      "RR offset yoke"
+    ],
+    "changed_bodies": [
+      "RR offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 15.3495,
+    "name": "RR pitch web",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "frame": "world",
+    "name": "RR cable",
+    "projected": null,
+    "sketch": 19,
+    "sketching_view": 1
+  },
+  {
+    "arcs": [
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "centre": "p13",
+    "constraints": [
+      "k1",
+      "k2",
+      "k3",
+      "k4",
+      "k5",
+      "k6",
+      "k7",
+      "k8",
+      "k9",
+      "k10",
+      "k11",
+      "k12",
+      "k13",
+      "k14",
+      "k15",
+      "k16",
+      "k17"
+    ],
+    "created": {
+      "constraints": [
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "k5",
+        "k6",
+        "k8",
+        "k9",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17"
+      ],
+      "curves": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "l5"
+      ],
+      "dimensions": [
+        "k7"
+      ],
+      "points": [
+        "p5",
+        "p6",
+        "a1.center",
+        "p7",
+        "p8",
+        "a2.center",
+        "p9",
+        "p10",
+        "a3.center",
+        "p11",
+        "p12",
+        "a4.center",
+        "p13"
+      ]
+    },
+    "curves": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "diagonal": "l5",
+    "param": "d15",
+    "sides": {
+      "bottom": "l1",
+      "left": "l4",
+      "right": "l2",
+      "top": "l3"
+    },
+    "sketch": {
+      "dof": 4,
+      "solved": true
+    }
+  },
+  {
+    "profiles": 1,
+    "sketch": 19
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke",
+      "RR offset yoke"
+    ],
+    "changed_bodies": [
+      "RR offset yoke"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 28.9167,
+    "name": "RR cable access",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bend_zones": [
+      [
+        40.972,
+        43.5628,
+        181.0,
+        233.0
+      ]
+    ],
+    "bends": [
+      {
+        "allowance": 2.5907999999999998,
+        "angle_deg": 90.0,
+        "bend": 1,
+        "direction": "up",
+        "end": [
+          42.2674,
+          181.0
+        ],
+        "included_angle_deg": 90.0,
+        "length": 52.0,
+        "radius": 0.8128,
+        "start": [
+          42.2674,
+          233.0
+        ]
+      }
+    ],
+    "blank_angle_deg": 0.0,
+    "blank_axes": "bends",
+    "blank_size_mm": [
+      62.9292,
+      52.0
+    ],
+    "body": "RR offset yoke",
+    "cutout_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                27.0708,
+                206.0
+              ],
+              [
+                13.0708,
+                206.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                13.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": 270.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                11.0708,
+                208.0
+              ],
+              [
+                11.0708,
+                214.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                13.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": 180.0,
+              "sweep_deg": -90.00000000000001
+            }
+          },
+          {
+            "line": [
+              [
+                13.0708,
+                216.0
+              ],
+              [
+                27.0708,
+                216.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                27.0708,
+                214.0
+              ],
+              "radius": 2.0,
+              "start_deg": 90.0,
+              "sweep_deg": -90.0
+            }
+          },
+          {
+            "line": [
+              [
+                29.0708,
+                214.0
+              ],
+              [
+                29.0708,
+                208.0
+              ]
+            ]
+          },
+          {
+            "arc": {
+              "center": [
+                27.0708,
+                208.0
+              ],
+              "radius": 2.0,
+              "start_deg": 0.0,
+              "sweep_deg": -90.0
+            }
+          }
+        ]
+      }
+    ],
+    "flat_size_mm": [
+      62.9292,
+      52.0,
+      2.286
+    ],
+    "k_factor": 0.3659468531277033,
+    "outline_shapes": [
+      {
+        "segments": [
+          {
+            "line": [
+              [
+                5.0708,
+                233.0
+              ],
+              [
+                5.070799999999998,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                5.070799999999998,
+                181.0
+              ],
+              [
+                64.0,
+                181.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                64.0,
+                181.0
+              ],
+              [
+                68.0,
+                185.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                68.0,
+                185.0
+              ],
+              [
+                68.0,
+                210.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                68.0,
+                210.0
+              ],
+              [
+                52.0,
+                233.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                52.0,
+                233.0
+              ],
+              [
+                5.0708,
+                233.0
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "perforations": [],
+    "pockets": [],
+    "roll_lines": [],
+    "roll_table": [],
+    "rolls": 0,
+    "rule": "5052 H32 090",
+    "thickness": 2.286,
+    "unfolded": false
+  },
+  {
+    "bends": 1,
+    "path": "RR-cut.dxf"
+  },
+  {
+    "bends": 1,
+    "path": "RR-form.dxf"
+  },
+  {
+    "bends": 1,
+    "format": "csv",
+    "path": "RR-bends.csv"
+  },
+  {
+    "bytes": 48036,
+    "format": "Step",
+    "path": "RR-formed.step"
+  },
+  {
+    "appearance": null,
+    "density_g_cm3": 2.68,
+    "name": "5052 H32",
+    "user": true
+  },
+  {
+    "bodies": [
+      "FL offset yoke",
+      "FR offset yoke",
+      "RL offset yoke",
+      "RR offset yoke"
+    ],
+    "material": "5052 H32"
+  },
+  {
+    "bytes": 69583,
+    "name": "Blanks",
+    "path": "Blanks.sc",
+    "print_faces_left_out": []
+  }
+]
