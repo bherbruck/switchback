@@ -15,12 +15,17 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | W / S | Walk forward or backward |
 | A / D | Strafe |
 | Q / E | Turn, including while moving |
-| U | Hop up or return to all fours on Flat |
+| U | Hop up or return to all fours on any course |
+| J | Kick sideways with 45 N for 50 ms |
+| X | Attempt to self-right after a fall |
+| K | Start a new inverted roll test with experimental hoops |
 | Shift | Precision drive |
 | T / Enter | Change terrain or run the four-leg demo |
 | P / R | Pause or reset |
 
-Touch controls and standard gamepads work too. Use the bottom face button to change stance. Drag to orbit and scroll or pinch to zoom.
+[Try the roll test](https://bherbruck.github.io/switchback/#roll) and press **X**. Or [drive with the experimental hoops](https://bherbruck.github.io/switchback/#hoops), press **U** on Flat, wait for balance, then kick with **J**. After a fall, **X** tries to stand up in place. **R** resets to the stock robot. The stock chassis can get stuck upside down. The hoops are a simulation experiment and are absent from the CAD and parts list. Two-leg control was trained on flat ground.
+
+Touch controls and standard gamepads work too. Use the bottom face button to change stance or self-right and the right face button to kick. Drag to orbit and scroll or pinch to zoom.
 
 ## Inside the robot
 
@@ -52,4 +57,3 @@ In [320 seeded simulation trials](app/trial.json), the robot completed all 320 t
 Designed with an AI coding agent using [SolidCraft](https://solidcraft.io/). See the [design workflow](hardware/README.md) and [native command sequence](hardware/Evidence/J1.json). Simulation uses [MuJoCo](https://mujoco.org/).
 
 [MIT](LICENSE) covers all original project files, including the code, designs and documentation. Third-party dependencies, fonts and icons retain their [respective licenses](app/licenses). The SolidCraft name and logo belong to their owner.
-

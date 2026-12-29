@@ -4,9 +4,17 @@ Open docs/index.html in Chrome or Edge. The file contains the simulator, render 
 
 ## Controls
 
-Choose Flat. U or the Hop up button requests the other stance. Hold W or S to move, A or D to strafe and Q or E to turn. Combine inputs while moving, including through a stance change. Shift requests precision movement. Release to balance on the rear legs or stop on four. P pauses and R resets. Touch controls and a standard gamepad are supported. Use the bottom face button to toggle, the left stick to move and the right stick to turn. Height adjustment, deliberate pushes and uneven surfaces are for the four-leg controller.
+All six courses allow a hop. U or the Hop up button requests the other stance. Hold W or S to move, A or D to strafe and Q or E to turn. Combine inputs while moving, including through a stance change. Shift requests precision movement. Release to balance on the rear legs or stop on four. P pauses and R resets. Touch controls and a standard gamepad are supported. Use the bottom face button to toggle, the left stick to move and the right stick to turn. Height adjustment is available on four legs. J or the right face button applies a 45 N world-Y force at the chassis center of mass for 50 ms in either stance. The impulse is 2.25 N·s.
 
-The robot plants for 525 ms before the 1.2 s rise. During that rise a private MuJoCo state evaluates candidate timing corrections, up to 12 ms either way. The live body retains its pose and momentum. The first 240 ms of rear-leg stepping capture balance before steering blends in. A landing request squares the stride for 410 to 718 ms, including a short forward step, then uses the learned 900 ms descent. These times are in simulation seconds. Retoggling changes the requested stance. A committed rise or descent finishes before reversing. The four-leg planner restarts from the landed stance. The simulation world, data and clock persist. Explicit reset, scene selection and the separate demo are fresh starts.
+The robot plants for 525 ms before the 1.2 s rise. During that rise a private MuJoCo state evaluates candidate timing corrections, up to 12 ms either way for the stock body. The hoop variant tests offsets of −18 to −24 ms to compensate for the added inertia. The live body retains its pose and momentum. The first 240 ms of rear-leg stepping capture balance before steering blends in. A landing request squares the stride for 410 to 718 ms, including a short forward step, then uses the learned 900 ms descent. These times are in simulation seconds. Retoggling changes the requested stance. A committed rise or descent finishes before reversing. The four-leg planner restarts from the landed stance. The simulation world, data and clock persist. Explicit reset, scene selection and the separate demo are fresh starts.
+
+## Recovery
+
+After a fall, the simulator holds the measured joint angles within command limits. The body can still slide, bounce and roll. Press X or tap Self-right to attempt recovery where it fell. The simulation uses body orientation, angular rates and foot contacts to choose and finish the motion. It gathers the legs, tucks outstretched knees and, when needed, pushes off the nose or tail before rolling. It mirrors six 165 ms joint targets for left and right falls. A successful recovery hands control back to the four-leg planner. A failed attempt leaves the robot where it stopped. No recovery step writes the body pose or supplies external forces.
+
+The stock body can get stranded upside down. Hoops restarts the selected course with two experimental 8 mm diameter roll hoops represented by twelve capsules, with 39.2 g of added mass at a modeled density of 1150 kg/m³. They stay attached as you switch terrain. K starts a separate inverted drop on Flat with hoops, alternating sides. R restores the stock model. The rolls, kicks and rough-ground hops are experimental. The hoops have no CAD, validated attachment, impact rating or hardware test.
+
+Run `python right.py` in a scratch copy of live with the built pool, dependencies below and sibling app directory. This refines a successful roll using CMA-ES on both sides in MuJoCo. It writes roll.json in the working directory. Copy the weights to app and run recovery-test.mjs before rebuilding. The hoop coordinates in app/hoops.json drive both rendering and collision geometry.
 
 ## Results and limits
 
@@ -21,6 +29,7 @@ In app, using Node 22.18 or later with npm, run the following. Installation need
     npm ci
     node build.mjs ../docs/index.html
     node rapid.mjs
+    node recovery-test.mjs
     node cycles.mjs 40
     node liveRoute.mjs
     node validate.mjs
@@ -40,5 +49,4 @@ Training used Windows, Visual Studio 2022 Build Tools, Python 3.12, MuJoCo 4.2.0
     python train.py
     python exportlive.py live
 
-Reruns overwrite weights and may differ slightly. Recheck the motion before rebuilding the HTML. All learned weights used by the shipped simulator are already in app.
-
+Reruns overwrite weights and may differ slightly. Recheck the motion before rebuilding the HTML. All learned weights used by the shipped simulator are already in app.

@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Lateral push','J']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right','X'],['Roll test','K']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -81,16 +81,33 @@ function display(d){
   id('shuffle').hidden=d.scene!==3
   put('detail',['','12° bank','','Seed '+d.seed,'5 and 6 mm','140 mm'][d.scene])
  }
- if(d.want!==state.want){
-  setIcon(id('hind'),d.want?'arrow-down':'arrow-up',d.want?'Hop down':'Hop up',true)
-  id('hind').setAttribute('aria-pressed',String(d.want))
+ if(d.rig!==state.rig)id('rig').setAttribute('aria-pressed',String(d.rig))
+ if(d.want!==state.want||d.fallen!==state.fallen||d.recovering!==state.recovering){
+  const button=id('hind')
+  button.disabled=d.recovering
+  button.classList.toggle('recover',d.fallen)
+  if(d.fallen){
+   setIcon(button,'rotate-ccw',d.recovering?'Recovering':'Self-right',true)
+   button.title='Attempt to stand up in place (X)'
+   button.removeAttribute('aria-pressed')
+  }else{
+   setIcon(button,d.want?'arrow-down':'arrow-up',d.want?'Hop down':'Hop up',true)
+   button.setAttribute('aria-pressed',String(d.want))
+  }
  }
- if(d.upright!==state.upright){
+ if(d.fallen!==state.fallen||d.rig!==state.rig||d.stage!==state.stage){
+  document.body.classList.toggle('fallen',d.fallen)
+  put('rigName',d.rig?'Experimental roll hoops':'Stock chassis')
+  put('recoveryTip',d.recovering?'Using the leg motors to stand up.':d.stage==='Try again'?
+    (d.rig?'Try X again or press R to reset.':'Fully inverted? Press K for a new test with hoops, then X.'):
+    'Press X or tap Self-right to try to stand up here.')
+ }
+ if(d.upright!==state.upright||d.fallen!==state.fallen){
   document.body.classList.toggle('upright',d.upright)
 
   const label=$('.contact h3 span')
-  label.textContent=d.upright?'Simulated':'Estimated'
-  label.title=d.upright?'Toe surface at or below the floor':'Estimated from simulated servo and IMU feedback'
+  label.textContent=d.upright||d.fallen?'Simulated':'Estimated'
+  label.title=d.upright||d.fallen?'MuJoCo contact between the foot and terrain':'Estimated from simulated servo and IMU feedback'
  }
  if(d.upright)put('travel',d.travel.toFixed(2)+' m')
  if(d.demo!==state.demo)setIcon(id('demo'),d.demo?'square':'play',d.demo?'End demo':'Run demo',true)
@@ -100,14 +117,14 @@ function display(d){
  if(d.edge&&!state.edge)flash('Edge reached · Reset to continue',600000)
  if(!d.edge&&state.edge)flash('')
  id('led').style.background=d.paused||d.edge?'#f5ba63':'var(--blue)'
- put('mode',d.edge?'At edge':d.paused?'Paused':d.upright?d.stage:d.demo?'Demo':precise||keys.has('SHIFT')?'Precision':'Manual')
+ put('mode',d.edge?'At edge':d.paused?'Paused':d.upright||d.fallen?d.stage:d.demo?'Demo':precise||keys.has('SHIFT')?'Precision':'Manual')
  put('time',String(Math.floor(d.t/60)).padStart(2,'0')+':'+(d.t%60).toFixed(1).padStart(4,'0'))
  id('progress').style.width=d.upright?100*d.lift+'%':d.demo?100*(d.t/d.end)+'%':'0'
  put('speed',Math.round(d.speed))
  for(let k of ['heading','yaw','height','tilt'])put(k,d[k].toFixed(k==='tilt'?2:1).replace(/^-0\.0+$/,'0.0')+(k==='height'?' mm':k==='yaw'?'°/s':'°'))
  feet.forEach((f,i)=>{
   const el=id(f),bar=el.querySelector('i')
-  el.title=f+' · '+Math.round(100*d.contact[i])+(d.upright?'% simulated contact':'% estimated contact')
+  el.title=f+' · '+Math.round(100*d.contact[i])+(d.upright||d.fallen?'% simulated contact':'% estimated contact')
   bar.style.transform='scaleX('+d.contact[i]+')';bar.style.background=d.loaded[i]?'#66bcff':'#f38e57'
  })
  for(let k of ['policy','trim'])if(state[k]!==d[k])$('[data-act='+k+']').setAttribute('aria-checked',d[k])
@@ -168,6 +185,9 @@ async function connect(){
    if(data.error)return error(data.error)
    if(data.version){
     URL.revokeObjectURL(src);version=data.version;ready=true;if(location.hash==='#hind')send('hind')
+    if(location.hash==='#roll')send('rollTest')
+    if(location.hash==='#hoops')send('rig')
+    if(location.hash==='#slope')send('scene',1)
     return
    }
    busy=false
@@ -194,7 +214,7 @@ function update(now){
     }
     if(lastPacket&&(dirty||!slow||now-lastDraw>230)){
      const data=lastPacket,d=data.state
-     const cam=camera(d.heading);cam[2]*=1+.37*d.lift;if(!camMode)cam[1]=Math.max(5,cam[1]-d.lift*5)
+     const cam=camera(d.heading);cam[2]*=(d.rig?1.15:1)*(1+.37*d.lift);if(!camMode)cam[1]=Math.max(5,cam[1]-d.lift*5)
      renderer.draw(data.matrices,cam,data.point,terrainData)
      lastDraw=now
      if(dirty||now-lastDisplay>=32||d.revision!==state.revision){
@@ -213,7 +233,7 @@ function update(now){
 }
 
 
-let precise=false,padHop=false
+let precise=false,padHop=false,padKick=false
 id('fine').onclick=()=>{precise=!precise;inputs()}
 function inputs(){
  if(!inView||document.hidden||id('shortcuts').open||!ready)return
@@ -222,7 +242,10 @@ function inputs(){
  let pad=null
  try{pad=Array.from(navigator.getGamepads?.()||[]).find(p=>p?.mapping==='standard')}catch{}
  const hopHeld=!!pad?.buttons[0]?.pressed
- if(hopHeld&&!padHop)action('hind')
+ if(hopHeld&&!padHop)action(state.fallen?'recover':'hind')
+ const kickHeld=!!pad?.buttons[1]?.pressed
+ if(kickHeld&&!padKick)action('push')
+ padKick=kickHeld
  padHop=hopHeld
  const stick=i=>{let v=pad?.axes[i]||0;return -Math.sign(v)*Math.max(0,(Math.abs(v)-.14)/.86)}
  let fine=precise||held.has('SHIFT')
@@ -233,12 +256,16 @@ function inputs(){
 }
 function clear(){keys.clear();pointers.clear();oldCommand='0,0,0,0';send('input',0,0,0,0)}
 function action(a){
- if(state.upright&&['push','policy','trim'].includes(a))return
- if(a==='hind'&&state.scene!==2){flash('Select Flat to hop onto two legs',2200);return}
- if(['demo','pause','reset','stop','next','shuffle'].includes(a))clear()
- if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before pushing');return}
+ if((state.upright||state.fallen)&&['policy','trim'].includes(a))return
+ if(a==='hind'&&state.fallen)a='recover'
+
+ if(['demo','pause','reset','stop','next','shuffle','rollTest','rig'].includes(a))clear()
+ if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before kicking');return}
  send(a)
- if(a==='push')flash('Lateral push · 4.5 N',750)
+ if(a==='push')flash('Kick · 45 N · 50 ms',750)
+ if(a==='rollTest')flash('Roll hoops · Tap Self-right',1250)
+ if(a==='recover'||a==='reset')flash('')
+ if(a==='rig')flash(state.rig?'Stock chassis':'Experimental roll hoops',1400)
  if(a==='stop')flash('Stopping',800)
 }
 document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>action(b.dataset.act))
@@ -276,7 +303,7 @@ window.onkeydown=e=>{
  if(k==='H')id('help').click()
  if(k==='ESCAPE')action('stop')
  if(/^[1-6]$/.test(k))$('[data-scene="'+(k-1)+'"]').click()
- let op={U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
+ let op={X:'recover',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
  if(op){e.preventDefault();action(op)}
 }
 window.onkeyup=e=>{keys.delete(key(e));inputs()}

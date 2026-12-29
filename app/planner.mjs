@@ -110,7 +110,7 @@ export class Planner {
   this.toes=['FL','FR','RL','RR'].map(code=>{
    const g=M.geom(code+'toe'),id=g.id;
    g.delete();
-   return {body:M.geom_bodyid[id],local:M.geom_pos.slice(id*3,id*3+3)};
+   return {id,body:M.geom_bodyid[id],local:M.geom_pos.slice(id*3,id*3+3)};
   });
   this.n=round(this.period*100);const size=5*this.n+1;
   this.q=rows(size,23);this.v=rows(size,22);this.acc=rows(size,22);

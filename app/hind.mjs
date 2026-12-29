@@ -4,9 +4,10 @@ const ease=v=>(v=Math.max(0,Math.min(1,v)),v*v*(3-2*v))
 import policy from './hind.json' with {type:'json'}
 const clamp=(v,l,h)=>Math.max(l,Math.min(v,h))
 const {sin,cos,atan2}=Math
-const joint=[7,8,9,11,12,13,15,16,17,19,20,21]
+import {servoStep} from './servo.mjs'
 export class Hind {
   constructor(sim,config=policy){
+    this.toes=sim.toes
     this.entry=sim.steps?Array.from(sim.target):down.stance
     this.plant=0;this.desc=0;this.lat=0;this.err=0;this.prev=null;this.want=true
     this.stage='Planting';this.lift=0;this.travel=0
@@ -29,7 +30,8 @@ export class Hind {
     const {a,bias:b}=this.net,u=this.u
     const pos=d.geom_xpos,com=d.subtree_com,v=d.subtree_linvel,H=d.subtree_angmom,R=d.xmat
     const yaw=atan2(-R[10],R[13]),c=cos(yaw),s=sin(yaw)
-    const dx=com[3]-(pos[48]+pos[63])*.5,dy=com[4]-(pos[49]+pos[64])*.5
+    const lToe=3*this.toes[2],rToe=3*this.toes[3]
+    const dx=com[3]-(pos[lToe]+pos[rToe])*.5,dy=com[4]-(pos[lToe+1]+pos[rToe+1])*.5
     const X=dx*c+dy*s,Y=-dx*s+dy*c
     const V=v[3]*c+v[4]*s+(H[4]*c-H[3]*s)/.42-X*v[5]/.263
     const p=atan2(R[15],R[17])-1.0978306882658972
@@ -77,9 +79,10 @@ export class Hind {
     const {mj,M}=sim,d=sim.p.data
     const i=(this.count-240)/40
     if(this.best<1.1)return
-    const p=[0,3,-3,7,-7,12,-12][i]
+    const timings=sim.terrain.rig?[-21,-20,-22,-19,-23,-18,-24]:[0,3,-3,7,-7,12,-12]
+    const p=timings[i]
     mj.mj_copyState(M,sim.d,d,mj.mjtState.mjSTATE_INTEGRATION.value)
-    const virtual={mj,M,d,steps:0,clipped:0,input:[1,0,0,0],target:sim.target}
+    const virtual={mj,M,d,toes:sim.toes,steps:0,clipped:0,input:[1,0,0,0],target:sim.target}
     const alt=new Hind(virtual)
     alt.plant=1000;alt.count=this.count;alt.pulse=p;alt.shadow=true
     let score=0
@@ -127,17 +130,7 @@ export class Hind {
         this.count++
       }
     }
-    const q=d.qpos,v=d.qvel,ctrl=d.ctrl
-    let clipped=false
-    for(let k=0;k<12;k++){
-      const i=joint[k],rate=v[i-1],tr=30*(this.u[k]-q[i])-.5*rate
-      const b=tr*rate>0?clamp(2.94*(1-Math.abs(rate)/4.712389),0,1.6):1.6
-      ctrl[k]=clamp(tr,-b,b)
-      if(Math.abs(ctrl[k]-tr)>.000001)clipped=true
-    }
-    if(clipped)sim.clipped++
-    mj.mj_step(M,d)
-    sim.steps++
+    servoStep(sim,this.u)
     const com=d.subtree_com,R=d.xmat
     if(this.count>=1200&&!this.desc){
       if(this.count===1200){this.x0=com[3];this.y0=com[4]}

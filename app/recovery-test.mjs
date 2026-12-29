@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict'
+import load from '@mujoco/mujoco'
+import {Simulation} from './simulation.mjs'
+
+const s=new Simulation(await load())
+function kick(){
+  const t=s.steps
+  s.action('push')
+  for(let i=0;i<51;i++){
+    s.tick(1)
+    assert.equal(s.d.xfrc_applied[7],i<50?45:0)
+  }
+  assert.equal(s.steps,t+51)
+  s.tick(2050)
+}
+function recover(){
+  const {M,d,steps,revision}=s,q=d.qpos.slice(),v=d.qvel.slice()
+  assert(s.recovery&&!s.recovery.active)
+  s.action('recover')
+  assert.deepEqual(d.qpos,q)
+  assert.deepEqual(d.qvel,v)
+  s.tick(300)
+  s.action('recover')
+  assert.equal(s.recovery.t,300)
+  s.action('pause');s.tick(100);assert.equal(s.steps,steps+300);s.action('pause')
+  for(let i=0;i<47;i++){
+    s.tick(100)
+    assert.equal(s.d.xfrc_applied[7],0)
+    assert(s.d.ctrl.every(x=>Math.abs(x)<=1.6))
+  }
+  assert(s.M===M&&s.d===d&&s.revision===revision)
+  assert.equal(s.steps,steps+5000)
+  assert(Math.abs(d.time-s.steps/1000)<1e-8)
+  return !s.recovery&&s.state().tilt<18
+}
+function drive(){
+  const x=s.d.site_xpos.slice(0,2)
+  s.manual([1,0,0,0]);s.tick(1800)
+  assert(Math.hypot(s.d.site_xpos[0]-x[0],s.d.site_xpos[1]-x[1])>.05)
+}
+for(const side of [1,-1]){
+  s.action('rollTest',side)
+  s.tick(2200)
+  assert(s.terrain.rig&&s.d.xmat[17]<0&&s.d.xmat[16]*side>.8)
+  assert(recover());drive()
+  console.log('Inverted drop, side',side,'recovered and drove')
+}
+for(const scene of [0,1]){
+  s.reset(scene);s.tick(950);s.action('hind');s.tick(6100)
+  assert(!s.terrain.rig)
+  assert(recover());drive()
+  console.log('Stock robot recovered after failed hop on course',scene)
+}
+for(const hind of [false,true]){
+  s.reset(2,0,true);s.tick(950)
+  if(hind){s.action('hind');s.tick(4000);assert.equal(s.state().stage,'Balancing')}
+  kick()
+  assert(recover());drive()
+  console.log('Kick with hoops,',hind?'two legs':'four legs','recovered and drove')
+}
+s.action('reset');assert(!s.terrain.rig)
+s.tick(950);kick()
+if(s.recovery){
+  const ok=recover()
+  if(!ok)assert.equal(s.state().stage,'Try again')
+  console.log('Stock robot after kick',s.state().stage,'tilt',s.state().tilt.toFixed(1))
+}
+s.dispose()

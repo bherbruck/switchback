@@ -138,8 +138,15 @@ dialog p{font-size:13px;color:#bac6d6;line-height:1.55}
 #hind{color:#a4d8ff;border-color:#4077a4;background:#122a40}
 #hind:hover{background:#205078}
 #hind[aria-pressed=true]{background:#2c5579;color:white}
-.upright .controls button,#hindInfo{display:none}
-.upright #hindInfo{display:grid;gap:13px;font-size:13px;color:#d0d8e3}
+.upright .controls .toggle,.fallen .controls .toggle,#hindInfo,#recoveryInfo{display:none}
+.controls h2{gap:6px}
+.controls h2 button{font-size:12px;height:27px;padding:0 7px;border:1px solid #475261;color:#bdd5eb}
+#rig[aria-pressed=true],#hind.recover{color:#ffce98;border-color:#b57942;background:#442910}
+#hind:disabled{opacity:.8;cursor:default}
+.fallen #recoveryInfo{display:grid;gap:7px;font-size:13px;color:#ffce98}
+#recoveryInfo p{line-height:1.5;color:#c3cfdf;margin:0}
+@media(max-height:850px) and (min-width:951px){#hindInfo p{display:none}.controls{gap:9px}.telemetry{gap:10px}}
+.upright #hindInfo{display:grid;gap:8px;font-size:13px;color:#d0d8e3}
 #hindInfo b{float:right;color:#88caff;font-weight:500}
 #hindInfo p{margin:0;line-height:1.55;color:#aab8ca}
 @media(max-width:1180px) and (min-width:951px),(max-width:800px){#fine{display:none}}

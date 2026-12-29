@@ -1,3 +1,4 @@
+import hoops from './hoops.json' with {type:'json'};
 import {MeshoptDecoder} from 'meshoptimizer/decoder';
 import {unzlibSync} from 'fflate';
 
@@ -204,12 +205,34 @@ function groundBatches(gl,{side,z,grade,blocks=[]}){
  return result;
 }
 
+// The optional test rig uses the same 8 mm capsules as the collision model.
+// Each ring is perpendicular to the tube, including the hemispherical end caps.
+function rollBatches(gl){
+ const xyz=[],idx=[],n=16;
+ for(const [x,y,z,X,Y,Z] of hoops){
+  const dy=Y-y,dz=Z-z,len=Math.hypot(dy,dz),uy=dy/len,uz=dz/len;
+  const start=xyz.length/3;
+  for(let i=0;i<10;i++){
+   const a=(i<5?i-4:i-5)*Math.PI/8,r=.004*Math.cos(a),t=(i<5?0:len)+.004*Math.sin(a);
+   for(let j=0;j<n;j++){
+    const b=j*2*Math.PI/n,w=r*Math.sin(b);
+    xyz.push(x+r*Math.cos(b),y+t*uy-w*uz,z+t*uz+w*uy);
+    if(i){
+     const k=start+(i-1)*n+j,l=start+(i-1)*n+(j+1)%n;
+     idx.push(k,l,l+n,k,l+n,k+n);
+    }
+   }
+  }
+ }
+ return makeBatch(gl,new Float32Array(xyz),new Uint32Array(idx),[1,.39,.09],0);
+}
+
 export async function initRenderer(canvas,bytes){
  const gl=canvas.getContext('webgl2',{alpha:false,antialias:true,depth:true,powerPreference:'high-performance'});
  if(!gl)throw new Error('Switchback needs WebGL 2. Enable graphics acceleration and reopen the page.');
  await MeshoptDecoder.ready;
  const shadowSize=2048,light=unit([.46,-.6,1]);
- let main,depth,fbo,texture,batches,terrainKey=null,ground=[],lost=false;
+ let main,depth,fbo,texture,batches,bars,terrainKey=null,ground=[],lost=false;
  const id=ident(),tmp=new Float32Array(16);
  function upload(loc,m,off=0) {
   for(let i=0;i<4;++i)for(let j=0;j<4;++j)tmp[4*j+i]=m[off+4*i+j];
@@ -235,7 +258,7 @@ export async function initRenderer(canvas,bytes){
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);
   gl.enable(gl.DEPTH_TEST);
   gl.clearColor(.105,.127,.154,1);
-  batches=robotBatches(gl,bytes);ground=[];terrainKey=null;
+  batches=robotBatches(gl,bytes);bars=rollBatches(gl);ground=[];terrainKey=null;
  }
  prepare();
  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();lost=true});
@@ -276,6 +299,7 @@ export async function initRenderer(canvas,bytes){
     gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_INT,0);
    }
    for(const g of batches)paint(g);
+   if(terrain.rig)paint(bars);
    for(let i=shadow?1:0;i<ground.length;i++)paint(ground[i]);
   }
   pass(depth,true);pass(main,false);

@@ -14,6 +14,21 @@ for(let start of [0,100,1250,2750,3300]){
  if(s.d!==d||s.hind||s.state().tilt>10||s.steps!==start+6577)throw Error('failed to land')
  console.log('Down',s.steps,s.state().tilt.toFixed(2))
 }
-s.reset(0)
-s.tick(204);s.action('hind');if(s.scene!==0||s.hind||s.steps!==204)throw Error('unexpected terrain change')
+for(const scene of [0,1,2,3,4,5,3]){
+ if(scene===3)s.action('shuffle')
+ else s.reset(scene)
+ const {M,d,terrain}=s
+ s.tick(900)
+ const q=d.qpos.slice()
+ s.action('hind')
+ if(!s.hind||s.steps!==900||!q.every((x,i)=>x===d.qpos[i]))throw Error('unexpected pose change')
+ s.manual([1,0,0,0])
+ for(let i=0;i<50;i++){
+  s.tick(100)
+  const st=s.state()
+  if(!Number.isFinite(st.tilt+st.speed+st.height)||st.contact.length!==4)throw Error('invalid telemetry')
+ }
+ if(s.scene!==scene||s.M!==M||s.d!==d||s.terrain!==terrain||s.steps!==5900||(!s.hind&&!s.recovery))throw Error('scene changed during hop')
+ console.log('Course',scene,s.state().stage,'tilt',s.state().tilt.toFixed(1),'deg',s.state().travel.toFixed(2),'m')
+}
 s.dispose()

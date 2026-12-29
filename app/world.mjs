@@ -1,5 +1,6 @@
 // The six original MJCFs include the exact initial height fields.
 // New seeds use the same multiscale Gaussian surface and smooth centre patch.
+import hoops from './hoops.json' with {type:'json'};
 import worlds from './worlds.json' with {type:'json'};
 export const clip=(x,a,b)=>Math.min(b,Math.max(a,x));
 function newHills(seed,xml){
@@ -30,13 +31,17 @@ function newHills(seed,xml){
   return xml.replace(/<hfield [^>]+>/,'<hfield name="trail" nrow="121" ncol="121" size="2 2 '+height+' .03" elevation="'+Array.from(z,x=>x.toFixed(6)).join(' ')+'"/>')
     .replace(/name="ground" type="hfield" pos="[^"]+"/,'name="ground" type="hfield" pos="0 0 '+min+'"');
 }
-export function world(mj,scene,seed){
+export function world(mj,scene,seed,rig=false){
   const def=worlds[scene];
-  const xml=scene===3&&seed!==427?newHills(seed,def.xml):def.xml;
+  let xml=scene===3&&seed!==427?newHills(seed,def.xml):def.xml;
+  if(rig){
+    const tubes=hoops.map(line=>'<geom type="capsule" fromto="'+line.join(' ')+'" size=".004" density="1150"/>').join('');
+    xml=xml.replace('<geom name="hull"','<body name="RollHoops">'+tubes+'</body><geom name="hull"');
+  }
   const M=mj.MjModel.from_xml_string(xml),d=new mj.MjData(M);
   const side=M.nhfield?M.hfield_nrow[0]:0, grade=scene===1?-Math.tan(Math.PI/15):0;
   const z=side?Float32Array.from(M.hfield_data,(v)=>v*M.hfield_size[2]+M.geom_pos[2]):new Float32Array();
-  const terrain={scene,seed,side,grade,z,blocks:def.blocks};
+  const terrain={scene,seed,rig,side,grade,z,blocks:def.blocks};
   // Bind pose of the CAD assembly, before applying the simulated joint angles.
   d.qpos.set([0,0,0,1,0,0,0]);
   mj.mj_kinematics(M,d);
@@ -61,4 +66,3 @@ export function world(mj,scene,seed){
   const route=def.route.map(([seconds,...cmd])=>({until:end+=Math.round(seconds*1000),cmd}));
   return {M,d,terrain,matrices,end,route};
 }
-

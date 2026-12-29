@@ -1,3 +1,4 @@
+import {Recovery} from './recovery.mjs';
 import {Hind} from './hind.mjs';
 import {world,clip} from './world.mjs';
 import {Planner} from './planner.mjs';
@@ -20,11 +21,12 @@ export class Simulation {
   dispose(){
     if(this.M){this.p.dispose();this.d.delete();this.M.delete();this.M=null}
   }
-  reset(scene=this.scene){
-    this.dispose();this.upright=false;this.hind=null;
-    Object.assign(this,world(this.mj,scene,this.seed));
+  reset(scene=this.scene,drop=0,rig=!!drop){
+    this.dispose();this.recovery=null;this.upright=false;this.hind=null;
+    Object.assign(this,world(this.mj,scene,this.seed,rig));
     const {M,d,mj}=this;this.scene=scene;this.revision++;
     const p=this.p=new Planner(mj,M,scene);
+    this.toes=p.toes.map(t=>t.id);
     this.balance=new Balance(nets,scene);this.balance.on=this.policy;
     this.support=new Support(nets);this.support.trim=this.trim;
     d.qpos.set(p.initial);
@@ -33,6 +35,12 @@ export class Simulation {
       const w=M.geom_quat[0],x=M.geom_quat[1],q=d.qpos;
       q.set(M.geom_quat.subarray(0,4),3);
       const y=q[1],z=q[2];q[1]=(1-2*x*x)*y-2*w*x*z;q[2]=2*w*x*y+(1-2*x*x)*z;
+    }
+    if(drop){
+      // Explicit new test fixture only. Recovery never writes the free joint.
+      const a=drop*(Math.PI-.2);
+      d.qpos.set([0,.193*Math.sin(a),.184-.193*Math.cos(a),Math.cos(a/2),Math.sin(a/2),0,0]);
+      this.recovery=new Recovery(this,true);
     }
     mj.mj_forward(M,d);
     this.size=Math.round(p.period*1000);this.recheck=p.quick?95:-1;
@@ -54,7 +62,7 @@ export class Simulation {
   }
   // Keep a short tap queued until the next landing or pre-lift revision.
   manual(cmd){
-    if(this.upright){this.input=cmd;return}
+    if(this.upright||this.recovery){this.input=cmd;return}
     if(cmd.some(Boolean))this.demo=false;
     if(!this.paused&&!this.edge&&!same(cmd,this.input)&&cmd.some(Boolean))
       this.pending=[cmd[0],cmd[1],cmd[2]||this.pending?.[2]||0,cmd[3]];
@@ -62,20 +70,33 @@ export class Simulation {
     if(!this.demo&&!this.paused)this.setInput(cmd);
   }
   action(op,value,...args){
-    if(this.upright&&['push','policy','trim'].includes(op))return;
+    if((this.upright||this.recovery)&&['policy','trim'].includes(op))return;
     
     switch(op){
+      case 'rig':this.reset(this.scene,0,!this.terrain.rig);break;
+      case 'rollTest':
+        this.dropSide=value||-(this.dropSide||-1);
+        this.reset(2,this.dropSide);break;
+      case 'recover':
+        if(this.edge)break;
+        if(!this.recovery){
+          if(this.hind&&!this.hind.lost&&this.d.xmat[17]>.2){this.hind.want=false;break}
+          if(!this.hind&&this.d.xmat[17]>.9)break;
+          this.fallen();
+        }
+        this.recovery.start();break;
       case 'hind':
-        if(this.scene!==2||this.edge)break;
+        if(this.recovery)break;
+        if(this.edge)break;
         if(this.hind){this.hind.want=!this.hind.want;break}
         this.demo=false;this.pending=null;this.upright=true;this.idle=false;
         this.hind=new Hind(this);break;
       case 'input':this.manual([value,args[0],args[1],args[2]*(args[2]>0?5:16)]);break;
-      case 'scene':this.reset(value);break;
-      case 'next':this.reset((this.scene+1)%6);break;
-      case 'shuffle':this.seed=(this.seed*1664525+1013904223)%100000;this.reset(3);break;
+      case 'scene':this.reset(value,0,this.terrain.rig);break;
+      case 'next':this.reset((this.scene+1)%6,0,this.terrain.rig);break;
+      case 'shuffle':this.seed=(this.seed*1664525+1013904223)%100000;this.reset(3,0,this.terrain.rig);break;
       case 'reset':this.reset();break;
-      case 'demo':if(this.demo){this.action('stop');this.paused=false}else{this.reset();this.demo=true}break;
+      case 'demo':if(this.demo){this.action('stop');this.paused=false}else{this.reset(this.scene,0,this.terrain.rig);this.demo=true}break;
       case 'pause':this.paused=!this.paused;this.pending=null;this.manual(neutral);break;
       case 'stop':this.demo=false;this.pending=null;this.manual(neutral);break;
       case 'push':this.pushUntil=this.steps+50;break;
@@ -109,25 +130,45 @@ export class Simulation {
     }
     if(p.quick)this.turnWeight=Math.max(smooth(p.delta[2]/p.period/.45),smooth((p.delta[0]/p.period-110)/85));
   }
+  fallen(){
+    this.recovery=new Recovery(this);
+    this.upright=this.idle=this.demo=false;
+    this.pending=this.hind=null;
+  }
+  resume(g){
+    // Restart the gait planner only. Keep the body, contacts, clock and momentum.
+    this.p.dispose();this.p=new Planner(this.mj,this.M,this.scene);this.captureViews();
+    this.balance=new Balance(nets,this.scene);this.balance.on=this.policy;
+    this.support=new Support(nets);this.support.trim=this.trim;
+    this.phase=this.idleSince=this.turnWeight=this.stationary=0;
+    this.pending=this.last=this.hind=this.recovery=null;this.upright=false;
+    this.target.set(g.u);this.setInput(this.input);
+    if(g.want)this.action('hind');
+  }
   step(){
     if(!this.views.qpos.length)this.captureViews();
+    this.views.xfrc[7]=this.steps<this.pushUntil?45:0;
+    if(this.recovery){
+      const recovery=this.recovery;
+      recovery.step(this);
+      this.speed+=(Math.hypot(...this.d.qvel.subarray(0,2))*1000-this.speed)/160;
+      this.turnspeed+=(this.d.qvel[5]*rad-this.turnspeed)/90;
+      if(recovery.done)this.resume(recovery);
+      return;
+    }
     if(this.hind){
       const g=this.hind,com=this.d.subtree_com;
       const x=com[3],y=com[4],yaw=g.heading;
-      this.idle=false;this.d.xfrc_applied[7]=0;g.step(this);
+      this.idle=false;g.step(this);
       const now=this.d.subtree_com;
       g.vx=((g.vx||0)*220+1e6*(now[3]-x))/221;g.vy=((g.vy||0)*220+1e6*(now[4]-y))/221;
       this.speed=Math.hypot(g.vx,g.vy);
       this.turnspeed+=(1e3*rad*Math.sin(g.heading-yaw)-this.turnspeed)/140;
-      if(g.done){
-        // Restart only the command planner on the same live physics state.
-        this.p.dispose();this.p=new Planner(this.mj,this.M,this.scene);this.captureViews();
-        this.balance=new Balance(nets,this.scene);this.balance.on=this.policy;
-        this.support=new Support(nets);this.support.trim=this.trim;
-        this.phase=this.idleSince=this.turnWeight=this.stationary=0;
-        this.pending=this.last=null;this.hind=null;this.upright=false;
-        this.target.set(g.u);this.setInput(this.input)
-        if(g.want)this.action('hind')
+      if(g.done)this.resume(g);
+      else if(g.count>=1200&&!g.desc){
+        const lost=Math.abs(g.pitch-1.098)>.65||Math.abs(this.d.xmat[16])>.68;
+        g.lost=lost?(g.lost||0)+1:0;
+        if(g.lost>90)this.fallen();
       }
       return;
     }
@@ -169,7 +210,6 @@ export class Simulation {
       if(Math.abs(torque-v.ctrl[k])>1e-6)clipped=true;
     }
     if(clipped)this.clipped++;
-    v.xfrc[7]=this.steps<this.pushUntil?4.5:0;
     this.mj.mj_step(this.M,this.d);
     if(this.steps%10===0){
       for(let k=0;k<12;k++){angle[k]=v.qpos[joint[k]];velocity[k]=v.qvel[joint[k]-1]}
@@ -181,35 +221,52 @@ export class Simulation {
     this.turnspeed+=(v.qvel[5]*rad-this.turnspeed)/90;
     this.peakTilt=Math.max(this.peakTilt,Math.hypot(v.qpos[4],v.qpos[5]));
     if(this.phase%this.size===0&&this.idleSince>=8)this.idle=true;
+    if(this.d.xmat[17]<.65)this.fallen();
     if(revised&&!this.demo){this.pending=null;this.setInput(this.input)}
-    if((this.scene===0||this.scene===3)&&Math.max(Math.abs(v.qpos[0]),Math.abs(v.qpos[1]))>1.75)this.edge=true;
+
   }
   tick(count){
     if(this.paused||this.edge)return;
-    if(!this.demo&&!this.hind)this.setInput(this.input);
-    for(let i=0;i<count&&!this.edge;i++)this.step();
+    if(!this.demo&&!this.hind&&!this.recovery)this.setInput(this.input);
+    for(let i=0;i<count&&!this.edge;i++){
+      this.step();
+      if(this.scene===0||this.scene===3){
+        const c=this.d.subtree_com;
+        if(Math.max(Math.abs(c[3]),Math.abs(c[4]))>1.75)this.edge=true;
+      }
+    }
     if(!this.views.qpos.length)this.captureViews();
     const q=this.views.qpos;
-    if(this.upright){
+    if(this.upright||this.recovery){
       const com=this.d.subtree_com;
       for(let i=0;i<2;i++)this.center[i]+=(com[3+i]+(i===0?.022:0)-this.center[i])*(1-Math.exp(-count/130));
-      this.center[2]=.095+.116*this.hind.lift;
+      this.center[2]+=(com[5]-.018-this.center[2])*(1-Math.exp(-count/140));
       return;
     }
     for(let i=0;i<2;i++)this.center[i]+=(q[i]-this.center[i])*(1-Math.exp(-count/140));
     this.center[2]=.095+this.center[1]*this.terrain.grade;
     if(!Number.isFinite(q[2]))throw Error('Invalid robot position. Reset the simulation.');
   }
+  footContacts(){
+    const hits=[0,0,0,0],{M,d}=this,list=d.contact;
+    try{
+      for(let i=0;i<d.ncon;i++){
+        const contact=list.get(i),[a,b]=contact.geom;
+        contact.delete();
+        const j=this.toes.indexOf(M.geom_bodyid[a]===0?b:M.geom_bodyid[b]===0?a:-1);
+        if(j>=0)hits[j]=1;
+      }
+    }finally{list.delete()}
+    return hits;
+  }
   state(){
     if(!this.views.qpos.length)this.captureViews();
     const q=this.views.qpos;
-    const g=this.hind,ct=this.upright?[6,11,16,21].map(i=>Number(this.d.geom_xpos[3*i+2]<=.013)):null;
-    const stage=g?.stage||'Manual';
-    return {want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
+    const g=this.hind,ct=this.upright||this.recovery?this.footContacts():null;
+    const stage=this.recovery?.stage||g?.stage||'Manual';
+    return {rig:this.terrain.rig,fallen:!!this.recovery,recovering:!!this.recovery?.active,want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
       paused:this.paused,edge:this.edge,cmd:this.input,policy:this.policy,trim:this.trim,contact:ct||Array.from(this.support.prob),
       loaded:ct||Array.from(this.support.loaded),heading:g?g.heading*rad:heading(q),height:this.d.site_xpos[2]*1000,
       tilt:2*rad*Math.asin(Math.min(1,Math.hypot(q[4],q[5]))),yaw:this.turnspeed,speed:this.speed,clip:this.clipped};
   }
 }
-
-
