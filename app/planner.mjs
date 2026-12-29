@@ -84,7 +84,7 @@ function inverseIK(q,xyz,yaw,feet,weights){
    knee=-acos(clip((dx*dx+z*z-86*86-96*96)/(2*86*96),-.999,.999));
    pitch=atan2(-dx,z)-atan2(96*sin(knee),86+96*cos(knee));
    hip=atan2(dy,h)-atan2(w,z);
-   dx=x+13*(pitch+knee+.52);dy=y-13*hip;
+   dx=x+15*(pitch+knee+.52);dy=y-15*hip;
   }
   q[7+3*j]=hip;q[8+3*j]=pitch;q[9+3*j]=knee;
  }
@@ -175,7 +175,7 @@ export class Planner {
      const m=9*b+3*k;
      pt[k]=xpos[3*b+k]+xmat[m]*l[0]+xmat[m+1]*l[1]+xmat[m+2]*l[2];
     }
-    pt[2]-=.013;
+    pt[2]-=.015;
     cx+=(pt[0]-z[0])*w[j];cy+=(pt[1]-z[1])*w[j];cz+=(pt[2]-z[2])*w[j];
    }
    const fx=req[0],fy=req[1],fz=req[2];

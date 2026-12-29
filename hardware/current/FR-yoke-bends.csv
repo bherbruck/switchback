@@ -1,0 +1,2 @@
+body,rule,thickness_mm,k_factor,bend,angle_deg,direction,radius_mm,allowance_mm,length_mm,start_x_mm,start_y_mm,end_x_mm,end_y_mm,included_angle_deg
+"FR offset yoke","OSH Cut 5052 H32 090 sheet",2.286000000,0.400000000,1,90.000000000,up,1.473200000,3.750433310,52.000000000,-42.347983345,181.000000000,-42.347983345,233.000000000,90.000000000

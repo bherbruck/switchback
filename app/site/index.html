@@ -14,13 +14,13 @@
 <meta name="twitter:title" content="Switchback · Walk on four legs or two">
 <meta name="twitter:image" content="https://bherbruck.github.io/switchback/og-image.png">
 <meta name="twitter:description" content="Drive Switchback in your browser. Open CAD, trained controllers and fabrication files.">
-<title>Switchback Foot D · Drive a quadruped in your browser</title><link rel="icon" href="/mark.png">
+<title>Switchback 30 mm feet · Drive a quadruped in your browser</title><link rel="icon" href="/mark.png">
 <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
 <body>
 <div id="driveLab">
 <header>
 <div class="brand"><img src="mark.png" width="33" height="33" alt="">SolidCraft</div>
-<span class="sep"></span><h1>Switchback · Foot D</h1><nav class="links"><a href="#film">Watch ↓</a><a href="#mechanics">Hardware</a><a href="#training">Training</a><a class="git" href="https://github.com/bherbruck/switchback">GitHub ↗</a></nav>
+<span class="sep"></span><h1>Switchback · 30 mm feet</h1><nav class="links"><a href="#film">Watch ↓</a><a href="#mechanics">Hardware</a><a href="#training">Training</a><a class="git" href="https://github.com/bherbruck/switchback">GitHub ↗</a></nav>
 <span class="space"></span><span id="connection"><i></i><span id="health">Starting</span></span>
 <span class="sep right"></span>
 <button id="help" title="Keyboard controls (H)" aria-label="Keyboard controls"><i data-i="keyboard"></i><span>Controls</span></button>
@@ -71,7 +71,7 @@
  <h2><i data-i="sliders-horizontal"></i>Controller<span class="space"></span><button id="rig" data-act="rig" aria-pressed="false" title="Restart this course with or without experimental roll hoops">Hoops</button><button id="rollTest" data-act="rollTest" title="Start a new inverted drop on Flat with roll hoops (K)">Roll test</button></h2>
  <div id="hindInfo"><div>Rear-leg gait <b>CMA-ES</b></div><div>From takeoff <b id="travel"></b></div><p>WASD to move, Q/E to turn. Release to balance. Press U to change stance.</p></div>
  <div id="recoveryInfo"><b id="rigName"></b><p id="recoveryTip"></p></div>
- <button class="toggle" role="switch" aria-checked="true" data-act="policy" title="Learned balance and posture adjustments (B)">PPO policy<i></i></button>
+ <button class="toggle" role="switch" aria-checked="true" data-act="policy" title="Learned balance and posture adjustments (B)">Balance policy<i></i></button>
  <button class="toggle" role="switch" aria-checked="true" data-act="trim" title="Adjust leg support after stopping (G)">Stance trim<i></i></button>
  <button class="push" data-act="push" title="Apply 45 N of lateral force for 50 ms (J)"><i data-i="wind"></i>Kick · 45 N<kbd>J</kbd></button>
  </section>
@@ -85,27 +85,28 @@
 <p>Try any course. Hold <kbd>W</kbd> and tap <kbd>U</kbd>. Add <kbd>Q</kbd> or <kbd>E</kbd> to turn, then tap <kbd>U</kbd> again to land. The two-leg gait learned on flat ground, so expect some tumbles.</p>
 <a class="go" href="#driveLab">Drive Switchback ↑</a></div>
 <video muted playsinline loop controls preload="none" poster="og-image.png" src="drive.mp4" aria-label="Simulated robot driving on four legs, hopping upright and returning to all fours"></video></section>
-<section class="figures"><div><b>12</b>serial bus servos</div><div><b>1.596 kg</b>simulated mass</div><div><b>6</b>simulated courses</div><div><b>26 mm</b>foot diameter</div></section>
+<section class="figures"><div><b>12</b>serial bus servos</div><div><b>1.591 kg</b>simulated mass</div><div><b>6</b>simulated courses</div><div><b>30 mm</b>foot diameter</div></section>
 <section id="mechanics" class="split">
-<div><small>02 &nbsp; / &nbsp; HARDWARE</small><h2>Two screws per foot.</h2>
-<p>Each round TPU foot slips over the end of a folded aluminum shin. Two M3 screws pass through the shin 10 mm apart, fixing the foot in place. The screw heads alternate sides to leave room for a driver.</p>
-<p>The simulation includes twelve 55 g ST3215-C018 servos and a 137 g battery. MuJoCo uses a sphere for ground contact. The rear shin came within the mesh tolerance of the floor during a hop and turn. Ground clearance, traction, motor heating and landing loads still need physical tests.</p>
-<a class="go" download href="Switchback.sc">Download CAD ↓</a> <a download href="Foot-D.3mf">Foot 3MF ↓</a> <a href="https://github.com/bherbruck/switchback/tree/main/hardware/Foot-D">Fit guide ↗</a> <a href="joints.html">Earlier joint review ↗</a>
+<div><small>02 &nbsp; / &nbsp; HARDWARE</small><h2>5052-H32 sheet metal.</h2>
+<p>The pan, yokes and legs use 0.090 in sheet with a 0.058 in inside bend radius. The 0.063 in lid bends to a 0.039 in inside radius. Both OSH Cut rules use a K-factor of 0.40.</p>
+<p>The pan has 27 slots and eight M3 accessory nuts. The lid accepts M4 screws on two 75 mm squares. We rounded 68 outside corners to a 3 mm radius. Each 30 mm TPU foot slips over the shin with a 2.60 mm slot, 0.50 mm of nominal relief around the tip and two M3 × 22 mm bolts.</p>
+<a class="go" download href="Switchback.sc">Download CAD ↓</a> <a download href="Ball30.3mf">Foot 3MF ↓</a> <a download href="OSH-Cut-Bends.csv">OSH Cut bend rules ↓</a> <a href="joints.html">Earlier joint review ↗</a>
 </div>
 <figure><img loading="lazy" src="drilled.png" alt="Front-left motor bracket with a rounded cable opening"><figcaption>Earlier J1 hip bracket · 5052-H32 aluminum</figcaption></figure></section>
 <section class="split" id="training"><div><small>03 &nbsp; / &nbsp; TRAINING</small><h2>How it finds its feet.</h2>
-<p>The footstep planner sets the stride while a trained policy adjusts balance. Switchback chooses a launch profile for the flat floor, other courses or the optional roll hoops.</p><p>When you ask for a hop, the browser tests possible launch timings in a second simulation. The live robot keeps its momentum throughout the transition.</p>
-<p>Try a recovery with <kbd>K</kbd>, then <kbd>X</kbd>. Two experimental roll hoops tip the inverted chassis onto one side. The controller mirrors a trained leg sequence to roll it back onto its feet. The hoops are a simulation experiment and aren’t in the CAD.</p>
-<p>In randomized flat-ground tests, Switchback finished 305 of 320 transitions. In 176 completed runs, only its feet touched the floor. Four-legged walking worked at rated torque. The hop required higher peak torque.</p>
+<p>The footstep planner sets the stride. A trained balance policy adjusts the stance. Switchback chooses a launch profile for the flat floor, other courses or the optional roll hoops.</p><p>When you ask for a hop, the browser tests possible launch timings in a second simulation. The live robot keeps its momentum throughout the transition.</p>
+<p>Press <kbd>I</kbd> to drop the stock robot onto its lid. Let it settle, then press <kbd>X</kbd>. A trained sequence swings its legs to rock the chassis over. Press <kbd>K</kbd> to compare the experimental roll hoops. Recovery is simulation only. The model allows 1.6 N·m peak torque per servo. In six inverted recovery tests, collision shapes overlapped the floor by up to 6.56 mm. Traction, heating and landing loads still need physical tests.</p>
+<p>Switchback completed all 24 randomized flat-ground tests, rising onto two legs and landing on all fours. MuJoCo detected ground contact only at the feet. Hops on rough ground remain unreliable.</p>
 <a href="https://github.com/bherbruck/switchback/blob/main/DEVELOPMENT.md">Explore the training code ↗</a></div>
-<div class="results"><h3>Four-leg steering</h3><p>Foot D on flat ground in MuJoCo</p>
-<dl><dt>Pivot left</dt><dd>48.5°/s</dd><dt>Pivot right</dt><dd>49.4°/s</dd><dt>Walking turn</dt><dd>31–32°/s</dd><dt>Speed in turn</dt><dd>91 mm/s</dd></dl></div></section>
+<div class="results"><h3>Four-leg steering</h3><p>30 mm feet on flat ground in MuJoCo</p>
+<dl><dt>Pivot left</dt><dd>48.8°/s</dd><dt>Pivot right</dt><dd>49.5°/s</dd><dt>Walking turn</dt><dd>31.8–32.2°/s</dd><dt>Speed in turn</dt><dd>91.5 mm/s</dd></dl></div></section>
 <footer><b>Switchback</b><a href="https://github.com/bherbruck/switchback">GitHub ↗</a><a href="https://github.com/bherbruck/switchback/tree/main/hardware">Fabrication files</a><a href="BOM.csv" download>Parts list ↓</a><a href="#driveLab">Back to drive ↑</a></footer></article>
 <dialog id="shortcuts">
 <h2>Driving controls<span class="space"></span><button id="close" aria-label="Close"><i data-i="x"></i></button></h2>
-<p>On any course, press U or the bottom gamepad button to hop up or land. Keep steering through the change. Release movement keys to balance in place. P pauses. R resets to the stock robot.</p><p>J kicks sideways. After a fall, press X or tap Self-right. To cancel, tap Stop or press Esc, Space or X. For a full roll, use K to start an inverted drop with experimental hoops, then press X. The Hoops button restarts your current course with the other chassis.</p>
+<p>On any course, press U or the bottom gamepad button to hop up or land. Keep steering through the change. Release movement keys to balance in place. P pauses. R resets to the stock robot.</p><p>J kicks sideways. After a fall, press X or tap Self-right. To cancel, tap Stop or press Esc, Space or X. Press I for an upside-down drop with the stock chassis. Use K to start an inverted drop with experimental hoops, then press X. The Hoops button restarts your current course with the other chassis.</p>
+<button id="invert" class="go">Invert stock chassis <kbd>I</kbd></button>
 <div id="bindings"></div>
 <p>Drag the scene to orbit. Scroll or pinch to zoom. A gamepad’s left stick moves the robot and the right stick turns it.</p>
-<p>Foot D uses two M3 screws to hold each foot on the shin. Contact is modeled as a sphere. Hops and rolls remain experimental. The rear shin can graze the ground. Physics and rendering run on this device. <a id="credits" download="Switchback-licenses.txt">Software credits</a></p></dialog>
+<p>Two M3 screws secure each 30 mm foot to the shin. Contact is modeled as a sphere. Hops and rolls remain experimental. Recovery is simulation only and uses a 1.6 N·m peak limit per servo. The model allows some overlap with the floor. Physics and rendering run on this device. <a id="credits" download="Switchback-licenses.txt">Software credits</a></p></dialog>
 </body></html>
 

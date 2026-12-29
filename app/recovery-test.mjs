@@ -22,13 +22,14 @@ function recover(){
   s.tick(300)
   assert.equal(s.recovery.t,300)
   s.action('pause');s.tick(100);assert.equal(s.steps,steps+300);s.action('pause')
-  for(let i=0;i<47;i++){
+  // The new stock rocking sequence can take over five seconds after a kick.
+  for(let i=0;i<62;i++){
     s.tick(100)
     assert.equal(s.d.xfrc_applied[7],0)
     assert(s.d.ctrl.every(x=>Math.abs(x)<=1.6))
   }
   assert(s.M===M&&s.d===d&&s.revision===revision)
-  assert.equal(s.steps,steps+5000)
+  assert.equal(s.steps,steps+6500)
   assert(Math.abs(d.time-s.steps/1000)<1e-8)
   return !s.recovery&&s.state().tilt<18
 }
@@ -60,6 +61,14 @@ for(const side of [1,-1]){
 for(const scene of [0,1]){
   s.reset(scene);s.tick(950);s.action('hind');s.tick(6100)
   assert(!s.terrain.rig)
+  if(!s.recovery){
+    assert(s.hind && s.state().stage==='Balancing')
+    s.action('hind');s.tick(2500)
+    assert(!s.hind&&!s.recovery&&s.state().tilt<16)
+    drive()
+    console.log('Stock robot balanced and landed on course',scene)
+    continue
+  }
   assert(recover());drive()
   console.log('Stock robot recovered after failed hop on course',scene)
 }

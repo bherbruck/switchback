@@ -31,7 +31,8 @@ export class Simulation {
     this.balance=new Balance(nets,scene);this.balance.on=this.policy;
     this.support=new Support(nets);this.support.trim=this.trim;
     d.qpos.set(p.initial);
-    d.qpos[2]+=.00062+(scene===2?0:.007);
+    // The 30 mm feet retain their old centers. Raise the chassis 2 mm to clear the larger tread.
+    d.qpos[2]+=.002+.00062+(scene===2?0:.007);
     if(scene===1){
       const w=M.geom_quat[0],x=M.geom_quat[1],q=d.qpos;
       q.set(M.geom_quat.subarray(0,4),3);
@@ -40,7 +41,7 @@ export class Simulation {
     if(drop){
       // Explicit new test fixture only. Recovery never writes the free joint.
       const a=drop*(Math.PI-.2);
-      d.qpos.set([0,.193*Math.sin(a),.184-.193*Math.cos(a),Math.cos(a/2),Math.sin(a/2),0,0]);
+      d.qpos.set(rig?[0,.193*Math.sin(a),.184-.193*Math.cos(a),Math.cos(a/2),Math.sin(a/2),0,0]:[0,0,.377,0,1,0,0]);
       this.recovery=new Recovery(this,true);
     }
     mj.mj_forward(M,d);
@@ -75,6 +76,7 @@ export class Simulation {
 
     switch(op){
       case 'rig':this.reset(this.scene,0,!this.terrain.rig);break;
+      case 'bellyTest':this.reset(2,1,false);break;
       case 'rollTest':
         this.dropSide=value||-(this.dropSide||-1);
         this.reset(2,this.dropSide);break;

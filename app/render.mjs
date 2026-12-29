@@ -72,7 +72,7 @@ float grid=1.-smoothstep(.15,1.1,min(line.x,line.y));
 float amb=1.;
 for(int i=0;i<4;i++){
 float r=distance(P.xy,toes[i].xy);
-amb*=1.-.73*exp(-r*r/.00033-abs(toes[i].z-.013-P.z)*78.);
+amb*=1.-.73*exp(-r*r/.00033-abs(toes[i].z-.015-P.z)*78.);
 }
 float d=distance(P.xy,(toes[0].xy+toes[1].xy+toes[2].xy+toes[3].xy)*.25);
 col=vec3(.050,.069,.091)*(1.+grid*.69)*(.54+.46*s)*amb*(1.-.64*exp(-d*d/.041));
@@ -174,7 +174,7 @@ function robotBatches(gl,bytes) {
    for(let i=0;i<vertices;i++){
     xyz[3*i]=(packed[4*i]-32768)*.000005;
     xyz[3*i+1]=(packed[4*i+1]-32768)*.000005;
-    xyz[3*i+2]=packed[4*i+2]*.000005;
+    xyz[3*i+2]=packed[4*i+2]*.000005-(b>0 && b%4===0?.002:0); // Undo unsigned foot encoding offset.
    }
    const color=[(c&255)/255,((c>>8)&255)/255,((c>>16)&255)/255];
    result.push(makeBatch(gl,xyz,index,color,b));

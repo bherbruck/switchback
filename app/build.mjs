@@ -7,7 +7,7 @@ const pack=async(file,format)=>(await build({entryPoints:[file],write:false,bund
 const logic=await pack('worker.mjs','iife'),front=await pack('site/app.js','iife');
 const scripts={logic:Buffer.from(logic.contents).toString('base64'),engine:gzipSync(fs.readFileSync('node_modules/@mujoco/mujoco/mujoco.wasm'),{level:9}).toString('base64'),robot:b64('robot.bin')};
 const assets=Object.entries(scripts).map(([key,data])=>'<script type="application/octet-stream" id="'+key+'">'+data+'</script>').join('\n');
-const txt=['Switchback S8 Â· SolidCraft Drive\nMuJoCo WASM 4.2.0 by Google DeepMind, distributed under Apache 2.0. JS glue bundled and minified.','The included licenses cover the engine and third-party dependencies.'];
+const txt=['Switchback 1.1 Â· SolidCraft Drive\nMuJoCo WASM 4.2.0 by Google DeepMind, distributed under Apache 2.0. JS glue bundled and minified.','The included licenses cover the engine and third-party dependencies.'];
 for(let f of fs.readdirSync('licenses'))txt.push(f+'\n\n'+read('licenses/'+f));
 const credits='data:text/plain;charset=utf-8;base64,'+Buffer.from(txt.join('\n\n')).toString('base64');
 const styles=read('site/style.css').replace(/url\((inter|mono).woff2\)/g,(_,f)=>"url(data:font/woff2;base64,"+b64('site/'+f+'.woff2')+')');

@@ -1,17 +1,19 @@
-# Switchback
+# Switchback 1.1
 
-[Drive Switchback in your browser](https://bherbruck.github.io/switchback/) · [Get the CAD, DXFs, bill of materials and training code](https://github.com/bherbruck/switchback)
+[Drive Switchback](https://bherbruck.github.io/switchback/) · [Inspect the fabrication files](https://github.com/bherbruck/switchback/tree/main/hardware/current)
 
-Open **Switchback.sc** first. The 183-body assembly includes a vented aluminum tray, a tabbed service lid, 12 serial bus servos and four passive feet. The estimated CAD mass is 1.59 kg. I designed it with a coding agent in SolidCraft as a small inspection robot.
+Open **Switchback.sc** first. I designed this 12-servo inspection quadruped in SolidCraft with a coding agent. The complete assembly has 224 solids and an estimated base mass of 1.591 kg.
 
-## Inspect the joints
+## Try the recovery
 
-Open **Blanks.sc** to see the four motor brackets before drilling. The first version needed a machined T-section. Each revised mount folds from 2.286 mm 5052-H32 with a single 90° bend. The mounting holes are drilled after forming to keep them clear of die distortion. See the [illustrated joint review](https://bherbruck.github.io/switchback/joints.html) for assembly order, tool access and the checks still open.
+[Start on its back](https://bherbruck.github.io/switchback/#belly), let the robot settle for two seconds and press **X**. Press **X** again to take control. **WASD** drives, **Q/E** steers and **U** switches between four legs and two. The browser runs MuJoCo. You can reproduce the training and read the [test results](https://github.com/bherbruck/switchback/tree/main/training-I).
 
-**Switchback.step** is the complete assembly for other CAD systems. **Preview.3mf** is a simplified viewing mesh in a simulated standing pose. Use the individual part files and drawings in the repository for engineering review.
+## Inspect the hardware
 
-## Try the hop
+**Ball30.sc** contains the flexible foot. **Ball30-clamp.sc** shows the shin pocket and opposed fasteners. The 30 mm ball follows the metal profile with 0.50 mm clearance in the plane of the leg. Print one fit sample and check sheet thickness and thread engagement first.
 
-Motion runs in the linked MuJoCo simulator. On Flat, hold W, press U and add Q or E to steer on two legs. Press U again to return to all fours. Touch controls and a standard gamepad also work.
+The 5052-H32 chassis and leg parts have 68 rounded outside corners. The [bend schedule](https://bherbruck.github.io/switchback/OSH-Cut-Bends.csv) covers 22 bends. The lid has two 75 mm square M4 mounting patterns. The optional scanner adapter is in the repository and excluded from the driving tests.
 
-This is a simulation-tested prototype. No physical build has been tested. Verify motor and screw fit, power, cable routing, foot compliance and impact loads before fabrication. The motion controller uses simulation state and cannot command physical motors.
+**Switchback.step** is the complete assembly for other CAD systems. **Preview.3mf** shows a simulated stance.
+
+This prototype has only been tested in simulation. Recovery succeeded at a 1.6 N·m peak limit and failed at a 0.98 N·m cap. Confirm the short flange ends with the shop before cutting. Original project files are MIT licensed.

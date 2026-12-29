@@ -1,0 +1,896 @@
+{
+ "commands": [
+  {
+   "command": "material.create",
+   "params": {
+    "name": "TPU",
+    "density_g_cm3": 1.17
+   }
+  },
+  {
+   "command": "sheet.manage_rules",
+   "params": {
+    "name": "OSH Cut 5052 H32 090",
+    "thickness": 2.286,
+    "bend_radius": 1.4732,
+    "k_factor": 0.4,
+    "unfold_method": "k_factor",
+    "relief_width": 2.6,
+    "relief_depth": 4,
+    "gap": 3,
+    "corner_relief": 5,
+    "corner_relief_shape": "rectangular",
+    "active": false,
+    "bend_relief_shape": "obround"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "FL shin profile",
+    "plane": {
+     "origin": [
+      142,
+      119.536,
+      0
+     ],
+     "x_dir": [
+      -1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -12,
+      6
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      12,
+      23
+     ],
+     [
+      0.5,
+      34.5
+     ],
+     [
+      0.5,
+      90.5
+     ],
+     [
+      12,
+      102
+     ],
+     [
+      12,
+      121
+     ],
+     [
+      -12,
+      121
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l1.start",
+    "radius": 11
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l2.start",
+    "radius": 11
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l3.start",
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l4.start",
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l5.start",
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l6.start",
+    "radius": 4
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l7.start",
+    "radius": 11
+   }
+  },
+  {
+   "command": "sketch.fillet",
+   "params": {
+    "point": "l8.start",
+    "radius": 11
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sheet.flange",
+   "params": {
+    "name": "FL shin web",
+    "body_name": "FL shin",
+    "sketch": "FL shin profile",
+    "rule": "OSH Cut 5052 H32 090"
+   }
+  },
+  {
+   "command": "sheet.flange",
+   "params": {
+    "name": "FL shin return",
+    "body": "FL shin",
+    "edges": [
+     [
+      154,
+      121.822,
+      63.5
+     ]
+    ],
+    "height": 10.5,
+    "position": "outside",
+    "end_setback": 8
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "name": "FL shin soft corners",
+    "body": "FL shin",
+    "edges": [
+     [
+      156.6162,
+      130.036,
+      25
+     ],
+     [
+      156.6162,
+      130.036,
+      110
+     ]
+    ],
+    "radius": 3
+   }
+  },
+  {
+   "command": "material.create",
+   "params": {
+    "name": "5052 H32",
+    "density_g_cm3": 2.68
+   }
+  },
+  {
+   "command": "material.assign",
+   "params": {
+    "bodies": [
+     "FL shin"
+    ],
+    "material": "5052 H32"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     146.9497475,
+     119.536,
+     113.9497475
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 1.7,
+    "height": 2.286,
+    "name": "FL shin bore D3.4 427",
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     146.9497475,
+     119.536,
+     104.0502525
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 1.7,
+    "height": 2.286,
+    "name": "FL shin bore D3.4 431",
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     137.0502525,
+     119.536,
+     104.0502525
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 1.7,
+    "height": 2.286,
+    "name": "FL shin bore D3.4 435",
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     137.0502525,
+     119.536,
+     113.9497475
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 1.7,
+    "height": 2.286,
+    "name": "FL shin bore D3.4 439",
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "base": [
+     142,
+     119.536,
+     109
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "radius": 3.25,
+    "height": 2.286,
+    "name": "FL shin bore D6.5 442",
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "FL M3 shin -1",
+    "base": [
+     137,
+     119.536,
+     14
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": 3.4,
+    "height": 2.286,
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "FL M3 shin 1",
+    "base": [
+     147,
+     119.536,
+     14
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": 3.4,
+    "height": 2.286,
+    "operation": "cut",
+    "targets": [
+     "FL shin"
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "TestFoot",
+    "grounded": false,
+    "parent": "root",
+    "activate": true
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ballRadius",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slotWidth",
+    "expression": "2.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "soleBase",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pinBore",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "headBore",
+    "expression": "8.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "toolBore",
+    "expression": "9.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "seatOffset",
+    "expression": "9.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pitch",
+    "expression": "10.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pinHeight",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "Round contact surface",
+    "center": [
+     0,
+     0,
+     13
+    ],
+    "radius": "ballRadius",
+    "operation": "new",
+    "body_name": "Sole"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Shin end profile",
+    "plane": {
+     "origin": [
+      0,
+      "slotWidth/2",
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     -12.5,
+     "soleBase"
+    ],
+    "p1": [
+     12.5,
+     47
+    ],
+    "radius": 11.5
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Shin end profile",
+    "name": "Shin pocket",
+    "distance": "slotWidth",
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear M3 clearance",
+    "base": [
+     "-pitch/2",
+     -16,
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "pinBore",
+    "height": 32,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear button and washer seat",
+    "base": [
+     "-pitch/2",
+     "seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "headBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "rear nut and washer seat",
+    "base": [
+     "-pitch/2",
+     "-seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "toolBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front M3 clearance",
+    "base": [
+     "pitch/2",
+     -16,
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "pinBore",
+    "height": 32,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front button and washer seat",
+    "base": [
+     "pitch/2",
+     "-seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "diameter": "headBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "front nut and washer seat",
+    "base": [
+     "pitch/2",
+     "seatOffset",
+     "pinHeight"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "diameter": "toolBore",
+    "height": 16,
+    "operation": "cut",
+    "targets": [
+     "Sole"
+    ]
+   }
+  },
+  {
+   "command": "material.assign",
+   "params": {
+    "bodies": [
+     "Sole"
+    ],
+    "material": "TPU"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Sole"
+    ],
+    "color": "#303841",
+    "pbr": {
+     "metallic": 0,
+     "roughness": 0.73,
+     "dielectric_ior": 1.5
+    }
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Sole"
+    ],
+    "translate": [
+     142,
+     120.679,
+     0
+    ]
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": "root"
+   }
+  },
+  {
+   "command": "file.save",
+   "params": {
+    "path": "dryr.sc",
+    "cache": true,
+    "overwrite": true
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "washer",
+    "size": "M3",
+    "point": [
+     147,
+     111.429,
+     14
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "name": "Outer washer1"
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "washer",
+    "size": "M3",
+    "point": [
+     147,
+     129.929,
+     14
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "name": "Inner washer1"
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "button_head_cap_screw",
+    "size": "M3",
+    "point": [
+     147,
+     110.929,
+     14
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "name": "M3x221",
+    "thread": "modeled",
+    "length": 22
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "hex_nut",
+    "size": "M3",
+    "point": [
+     147,
+     130.429,
+     14
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "name": "Nut1",
+    "thread": "modeled"
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "washer",
+    "size": "M3",
+    "point": [
+     137,
+     129.929,
+     14
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "name": "Outer washer-1"
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "washer",
+    "size": "M3",
+    "point": [
+     137,
+     111.429,
+     14
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "name": "Inner washer-1"
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "button_head_cap_screw",
+    "size": "M3",
+    "point": [
+     137,
+     130.429,
+     14
+    ],
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "name": "M3x22-1",
+    "thread": "modeled",
+    "length": 22
+   }
+  },
+  {
+   "command": "parts.insert",
+   "params": {
+    "family": "hex_nut",
+    "size": "M3",
+    "point": [
+     137,
+     110.929,
+     14
+    ],
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "name": "Nut-1",
+    "thread": "modeled"
+   }
+  },
+  {
+   "command": "inspect.measure",
+   "params": {}
+  },
+  {
+   "command": "file.save",
+   "params": {
+    "path": "Ball30-clamp.sc",
+    "cache": true,
+    "overwrite": true
+   }
+  },
+  {
+   "command": "inspect.interference",
+   "params": {
+    "budget_s": 120
+   }
+  },
+  {
+   "command": "file.export",
+   "params": {
+    "path": "guard.stl",
+    "bodies": [
+     "Sole"
+    ],
+    "overwrite": true,
+    "chord": 0.015
+   }
+  },
+  {
+   "command": "file.export",
+   "params": {
+    "path": "tip.stl",
+    "bodies": [
+     "FL shin"
+    ],
+    "overwrite": true,
+    "chord": 0.015
+   }
+  },
+  {
+   "command": "file.export",
+   "params": {
+    "path": "pins.stl",
+    "bodies": [
+     "Body1",
+     "Body2",
+     "Body3",
+     "Body4",
+     "Body5",
+     "Body6",
+     "Body7",
+     "Body8"
+    ],
+    "overwrite": true,
+    "chord": 0.015
+   }
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+  "bare": {
+    "mass_g": 1591.2978281486992,
+    "closed_after_reopen": 224,
+    "pan_g": 187.2040363714943,
+    "checks": [
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 462
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 462
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 503
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 504
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 503
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 504
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 532
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 526
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 462
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 462
+      }
+    ]
+  },
+  "nose": {
+    "mass_g": 1735.0258479792146,
+    "closed_after_reopen": 238,
+    "pan_g": 187.2040363714943,
+    "checks": [
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 497
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 497
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 538
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 539
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 538
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 539
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 567
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 561
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 497
+      },
+      {
+        "count": 0,
+        "pairs_not_checked": 0,
+        "skipped_pairs": 0,
+        "pairs_candidate": 497
+      }
+    ]
+  },
+  "flat": {
+    "C1-bridge.dxf": {
+      "loops": 10,
+      "area_mm2": 3765.401
+    },
+    "FL-yoke-cut.dxf": {
+      "loops": 2,
+      "area_mm2": 2890.642
+    },
+    "FR-yoke-cut.dxf": {
+      "loops": 2,
+      "area_mm2": 2890.642
+    },
+    "L-femur-cut.dxf": {
+      "loops": 1,
+      "area_mm2": 3683.687
+    },
+    "L-shin-cut.dxf": {
+      "loops": 1,
+      "area_mm2": 2767.706
+    },
+    "Lid.dxf": {
+      "loops": 54,
+      "area_mm2": 28306.283,
+      "insert_count": 8,
+      "minimum_center_to_other_cut_mm": 8.558,
+      "PEM_minimum_mm": 6.9
+    },
+    "Pan-cut.dxf": {
+      "loops": 72,
+      "area_mm2": 30470.634,
+      "insert_count": 8,
+      "minimum_center_to_other_cut_mm": 8.0,
+      "PEM_minimum_mm": 4.8
+    },
+    "R-femur-cut.dxf": {
+      "loops": 1,
+      "area_mm2": 3683.685
+    },
+    "R-shin-cut.dxf": {
+      "loops": 1,
+      "area_mm2": 2767.706
+    },
+    "RL-yoke-cut.dxf": {
+      "loops": 2,
+      "area_mm2": 2890.642
+    },
+    "RR-yoke-cut.dxf": {
+      "loops": 2,
+      "area_mm2": 2890.642
+    }
+  }
+}

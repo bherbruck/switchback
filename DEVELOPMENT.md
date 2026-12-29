@@ -1,4 +1,22 @@
-# Switchback â€” live stance control
+# Switchback 1.1 simulator
+
+See [inversion training](training-I/) and [launch validation](launch-training-I/) for the final 1.591 kg body and 30 mm feet. The browser retains the existing walking feedback policy. The bare launch transferred from a previous chassis and was tested again. The inversion trajectory was optimized on this chassis.
+
+From app/ with Node 22 and dependencies installed, run
+
+```sh
+node foot-test.mjs
+node belly-test.mjs
+node recovery-test.mjs
+node recovery-audit.mjs
+node build.mjs ../docs/index.html
+```
+
+Use **I** to drop the stock chassis upside down. Allow two seconds to settle, then press **X** to recover. Press **X** again to abort. **K** runs the separate hoop experiment. The [24 flat runs](app/trial.json) and [six courses](hardware/Legs/course-results.json) are limited simulation samples. Inspect the [contact audit](app/recovery-audit.json) before interpreting the upside-down results.
+
+## Earlier controller notes
+
+The following development history includes superseded controls, masses, trial counts and model versions.
 
 Open docs/index.html in Chrome or Edge. The file contains the simulator, render meshes, policies, and fonts. No backend or network is needed to drive.
 

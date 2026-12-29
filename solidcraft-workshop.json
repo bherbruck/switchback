@@ -3,10 +3,10 @@
   "id": "switchback",
   "name": "Switchback",
   "kind": "model",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "licence": "MIT",
   "min_app_version": "0.75.0",
-  "summary": "A 12-servo quadruped with a folded aluminum chassis. Drive it on four legs or two in the browser simulator.",
+  "summary": "Drive a 1.591 kg folded aluminum quadruped and watch it stand up from its back in MuJoCo.",
   "description": "WORKSHOP.md",
   "category": "mechanical",
   "tags": [
@@ -23,7 +23,11 @@
       "role": "design"
     },
     {
-      "path": "hardware/Yokes/Blanks.sc",
+      "path": "hardware/current/Ball30-clamp.sc",
+      "role": "design"
+    },
+    {
+      "path": "hardware/current/Ball30.sc",
       "role": "design"
     },
     {
@@ -39,11 +43,7 @@
       "role": "image"
     },
     {
-      "path": "docs/drive.gif",
-      "role": "image"
-    },
-    {
-      "path": "docs/upright.png",
+      "path": "docs/pocket.png",
       "role": "image"
     },
     {
@@ -52,4 +52,3 @@
     }
   ]
 }
-

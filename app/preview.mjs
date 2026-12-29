@@ -21,7 +21,7 @@ function robotBatches(gl,bytes) {
    for(let i=0;i<vertices;i++){
     xyz[3*i]=(packed[4*i]-32768)*.000005;
     xyz[3*i+1]=(packed[4*i+1]-32768)*.000005;
-    xyz[3*i+2]=packed[4*i+2]*.000005;
+    xyz[3*i+2]=packed[4*i+2]*.000005-(b>0 && b%4===0?.002:0); // Undo unsigned foot encoding offset.
    }
    const color=[(c&255)/255,((c>>8)&255)/255,((c>>16)&255)/255];
    result.push({xyz,index,color,b});

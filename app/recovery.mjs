@@ -1,3 +1,4 @@
+import belly from './belly.json' with {type:'json'}
 import down from './down.json' with {type:'json'}
 import roll from './roll.json' with {type:'json'}
 import {clip} from './world.mjs'
@@ -19,6 +20,7 @@ export class Recovery {
     this.t=0
     this.stable=0
     this.rollTime=this.tipTime=0
+    this.belly=false
     this.fold=this.u[1]>1.25&&this.u[4]>1.25&&this.u[2]>-.7
   }
   step(s){
@@ -46,15 +48,25 @@ export class Recovery {
         if(this.nose)this.u.set([-.54,-.50,-1.5],0)
         else this.u.set([.54,1.56,-.015],6)
       }
+      // The bare chassis can settle flat on its lid. The side roll alone
+      // cannot clear the corners. Build momentum first with the learned swing.
+      if(!s.terrain.rig&&!this.rollTime&&this.t>=ready&&R[17]<-.97&&Math.abs(s.d.qvel[3])<.08){
+        this.rollTime=this.t
+        this.belly=true
+      }
       if(!this.rollTime&&this.t>ready&&R[17]<.5&&
           (Math.abs(s.d.qvel[3])<.14&&Math.abs(R[16])>.5||this.t>=ready+550)){
         this.side=R[16]<0?-1:1
         this.rollTime=this.t
       }
-      // The mirrored rig needs a slightly faster push to clear the balance point.
-      const interval=s.terrain.rig&&this.side<0?156:165
+      // The hoop rig needs a slightly faster push to clear the balance point.
+      const interval=s.terrain.rig?(this.side<0?123:148):165
       const elapsed=this.t-this.rollTime
-      if(this.rollTime&&elapsed<roll.length*interval){
+      if(this.belly&&elapsed<belly[belly.length-1][0]){
+        const row=belly.find(r=>elapsed<r[0])
+        this.stage=elapsed<1550?'Rocking':'Rolling'
+        for(let j=0;j<12;j++)this.u[j]=row[1+j%6]
+      }else if(this.rollTime&&elapsed<roll.length*interval){
         this.stage='Rolling'
         const row=roll[Math.floor(elapsed/interval)]
         for(let j=0;j<12;j++){
@@ -67,7 +79,7 @@ export class Recovery {
         const quiet=R[17]>.9&&Math.hypot(v[3],v[4],v[5])<.65&&Math.abs(v[2])<.12
         this.stable=quiet?this.stable+1:0
         if(this.stable>=100&&s.footContacts().reduce((a,b)=>a+b)>=2)this.done=true
-        if(!this.done&&(this.rollTime?elapsed>2200:this.t>ready+1500)){
+        if(!this.done&&(this.rollTime?elapsed>(this.belly?4650:2200):this.t>ready+1500)){
           this.active=false
           this.stage='Try again'
         }

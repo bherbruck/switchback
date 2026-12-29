@@ -1,0 +1,17 @@
+Drawing,Hole,X mm,Z mm,Finished diameter mm,Datum
+femur,D3.4,4.949748,4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D3.4,4.949748,-4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D3.4,-4.949748,-4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D3.4,-4.949748,4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D6.5,0,0,6.5,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D2.4,-10.25,-77.7,2.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D2.4,10.25,-77.7,2.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D2.4,-10.25,-53.25,2.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+femur,D2.4,10.25,-53.25,2.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,4.949748,4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,4.949748,-4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,-4.949748,-4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,-4.949748,4.949748,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D6.5,0,0,6.5,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,-5,-95,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.
+shin,D3.4,5,-95,3.4,Both hands in straight pose. Origin at upper output axis of each link. X forward and Z up.

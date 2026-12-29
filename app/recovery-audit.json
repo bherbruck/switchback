@@ -1,0 +1,2372 @@
+[
+  {
+    "settleMs": 1800,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.96890364256578,
+    "startSpin": 3.6403658907218313e-9,
+    "manualMs": 4666,
+    "clipMs": 3227,
+    "atCapMs": 743,
+    "clipBelowCapMs": 2484,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138805646,
+    "peakMotoringSpeed": 4.712325451213747,
+    "jointLimitOvershootDeg": 1.9650437677583152,
+    "ground": {
+      "contactMs": 5937,
+      "episodes": 26,
+      "gt1ms": 1247,
+      "gt2ms": 516,
+      "gt5ms": 17,
+      "gt5Intervals": [
+        [
+          4413,
+          4429
+        ]
+      ],
+      "peakMm": 5.907443768319544,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.893975355780908,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.82095215569733,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.134792454499196,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.988933438729158,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.554001863852611,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.485421282090547,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673703328410368,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.33399758177638655,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10619966081610102,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365979039304759,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1631,
+        "episodes": 6,
+        "gt1ms": 54,
+        "gt2ms": 45,
+        "gt5ms": 17,
+        "gt5Intervals": [
+          [
+            4413,
+            4429
+          ]
+        ],
+        "peakMm": 5.907443768319544,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2305,
+        "episodes": 10,
+        "gt1ms": 575,
+        "gt2ms": 267,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.052249361766913,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1750,
+        "episodes": 2,
+        "gt1ms": 217,
+        "gt2ms": 48,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.6074407437086493,
+        "peakAtMs": 4574,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1594,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 16,
+        "gt5Intervals": [
+          [
+            4413,
+            4428
+          ]
+        ],
+        "peakMm": 5.797407445114203,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 743,
+      "clipMs": 3227,
+      "clipBelowCapMs": 2484,
+      "ground": {
+        "contactMs": 4603,
+        "episodes": 26,
+        "gt1ms": 1247,
+        "gt2ms": 516,
+        "gt5ms": 17,
+        "gt5Intervals": [
+          [
+            4413,
+            4429
+          ]
+        ],
+        "peakMm": 5.907443768319544,
+        "peakAtMs": 4419,
+        "last": 4666
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.893975355780908,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.82095215569733,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.134792454499196,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.988933438729158,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.554001863852611,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.485421282090547,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673703328410368,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.33399758177638655,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10619966081610102,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365979039304759,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 305,
+          "episodes": 5,
+          "gt1ms": 54,
+          "gt2ms": 45,
+          "gt5ms": 17,
+          "gt5Intervals": [
+            [
+              4413,
+              4429
+            ]
+          ],
+          "peakMm": 5.907443768319544,
+          "peakAtMs": 4419,
+          "last": 4666
+        },
+        "FRtoe": {
+          "contactMs": 987,
+          "episodes": 9,
+          "gt1ms": 575,
+          "gt2ms": 267,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.052249361766913,
+          "peakAtMs": 3963,
+          "last": 4666
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 217,
+          "gt2ms": 48,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.6074407437086493,
+          "peakAtMs": 4574,
+          "last": 4666
+        },
+        "RLtoe": {
+          "contactMs": 260,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 16,
+          "gt5Intervals": [
+            [
+              4413,
+              4428
+            ]
+          ],
+          "peakMm": 5.797407445114203,
+          "peakAtMs": 4419,
+          "last": 4666
+        }
+      }
+    },
+    "tiltEnd": 0.21899119562165947,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.3578127113426
+  },
+  {
+    "settleMs": 900,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.96889367292877,
+    "startSpin": 0.0000020178643337587385,
+    "manualMs": 4666,
+    "clipMs": 3226,
+    "atCapMs": 742,
+    "clipBelowCapMs": 2484,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138762848,
+    "peakMotoringSpeed": 4.71232545119114,
+    "jointLimitOvershootDeg": 1.965076941083015,
+    "ground": {
+      "contactMs": 5937,
+      "episodes": 26,
+      "gt1ms": 1246,
+      "gt2ms": 514,
+      "gt5ms": 22,
+      "gt5Intervals": [
+        [
+          4411,
+          4432
+        ]
+      ],
+      "peakMm": 6.558921210669268,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.8939753557742955,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.8209521556715,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.134792454491206,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.988933438692792,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5540032099280947,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4854225525039464,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673614964345396,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.33400039357918065,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10620025527768862,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365972550129156,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1629,
+        "episodes": 7,
+        "gt1ms": 54,
+        "gt2ms": 47,
+        "gt5ms": 22,
+        "gt5Intervals": [
+          [
+            4411,
+            4432
+          ]
+        ],
+        "peakMm": 6.558921210669268,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2308,
+        "episodes": 10,
+        "gt1ms": 574,
+        "gt2ms": 263,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.052151125008319,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1750,
+        "episodes": 2,
+        "gt1ms": 216,
+        "gt2ms": 44,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4884840784281694,
+        "peakAtMs": 4132,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1593,
+        "episodes": 3,
+        "gt1ms": 51,
+        "gt2ms": 43,
+        "gt5ms": 16,
+        "gt5Intervals": [
+          [
+            4413,
+            4428
+          ]
+        ],
+        "peakMm": 5.840614995601857,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 742,
+      "clipMs": 3226,
+      "clipBelowCapMs": 2484,
+      "ground": {
+        "contactMs": 4603,
+        "episodes": 26,
+        "gt1ms": 1246,
+        "gt2ms": 514,
+        "gt5ms": 22,
+        "gt5Intervals": [
+          [
+            4411,
+            4432
+          ]
+        ],
+        "peakMm": 6.558921210669268,
+        "peakAtMs": 4419,
+        "last": 4666
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.8939753557742955,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.8209521556715,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.134792454491206,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.988933438692792,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5540032099280947,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4854225525039464,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673614964345396,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.33400039357918065,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10620025527768862,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365972550129156,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 303,
+          "episodes": 6,
+          "gt1ms": 54,
+          "gt2ms": 47,
+          "gt5ms": 22,
+          "gt5Intervals": [
+            [
+              4411,
+              4432
+            ]
+          ],
+          "peakMm": 6.558921210669268,
+          "peakAtMs": 4419,
+          "last": 4666
+        },
+        "FRtoe": {
+          "contactMs": 990,
+          "episodes": 9,
+          "gt1ms": 574,
+          "gt2ms": 263,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.052151125008319,
+          "peakAtMs": 3963,
+          "last": 4666
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 216,
+          "gt2ms": 44,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4884840784281694,
+          "peakAtMs": 4132,
+          "last": 4666
+        },
+        "RLtoe": {
+          "contactMs": 259,
+          "episodes": 3,
+          "gt1ms": 51,
+          "gt2ms": 43,
+          "gt5ms": 16,
+          "gt5Intervals": [
+            [
+              4413,
+              4428
+            ]
+          ],
+          "peakMm": 5.840614995601857,
+          "peakAtMs": 4419,
+          "last": 4666
+        }
+      }
+    },
+    "tiltEnd": 0.2189904591419871,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.3578159231343
+  },
+  {
+    "settleMs": 1350,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.96890358279128,
+    "startSpin": 1.2572703860143623e-8,
+    "manualMs": 4666,
+    "clipMs": 3226,
+    "atCapMs": 742,
+    "clipBelowCapMs": 2484,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138786916,
+    "peakMotoringSpeed": 4.7123254512028145,
+    "jointLimitOvershootDeg": 1.9649658261409046,
+    "ground": {
+      "contactMs": 5937,
+      "episodes": 26,
+      "gt1ms": 1246,
+      "gt2ms": 514,
+      "gt5ms": 22,
+      "gt5Intervals": [
+        [
+          4411,
+          4432
+        ]
+      ],
+      "peakMm": 6.5526681864400915,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.8939753555621075,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.820952155764755,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.1347924542829073,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.988933438778511,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5540025448034833,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4854219247627993,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673658705437742,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.33399900419887885,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10619996153503342,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365975756566164,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1629,
+        "episodes": 7,
+        "gt1ms": 54,
+        "gt2ms": 47,
+        "gt5ms": 22,
+        "gt5Intervals": [
+          [
+            4411,
+            4432
+          ]
+        ],
+        "peakMm": 6.5526681864400915,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2308,
+        "episodes": 10,
+        "gt1ms": 574,
+        "gt2ms": 263,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.0521384684010484,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1750,
+        "episodes": 2,
+        "gt1ms": 216,
+        "gt2ms": 44,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.486637472316502,
+        "peakAtMs": 4132,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1593,
+        "episodes": 3,
+        "gt1ms": 51,
+        "gt2ms": 43,
+        "gt5ms": 16,
+        "gt5Intervals": [
+          [
+            4413,
+            4428
+          ]
+        ],
+        "peakMm": 5.835566237282674,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 742,
+      "clipMs": 3226,
+      "clipBelowCapMs": 2484,
+      "ground": {
+        "contactMs": 4603,
+        "episodes": 26,
+        "gt1ms": 1246,
+        "gt2ms": 514,
+        "gt5ms": 22,
+        "gt5Intervals": [
+          [
+            4411,
+            4432
+          ]
+        ],
+        "peakMm": 6.5526681864400915,
+        "peakAtMs": 4419,
+        "last": 4666
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.8939753555621075,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.820952155764755,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.1347924542829073,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.988933438778511,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5540025448034833,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4854219247627993,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673658705437742,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.33399900419887885,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10619996153503342,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365975756566164,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 303,
+          "episodes": 6,
+          "gt1ms": 54,
+          "gt2ms": 47,
+          "gt5ms": 22,
+          "gt5Intervals": [
+            [
+              4411,
+              4432
+            ]
+          ],
+          "peakMm": 6.5526681864400915,
+          "peakAtMs": 4419,
+          "last": 4666
+        },
+        "FRtoe": {
+          "contactMs": 990,
+          "episodes": 9,
+          "gt1ms": 574,
+          "gt2ms": 263,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.0521384684010484,
+          "peakAtMs": 3963,
+          "last": 4666
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 216,
+          "gt2ms": 44,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.486637472316502,
+          "peakAtMs": 4132,
+          "last": 4666
+        },
+        "RLtoe": {
+          "contactMs": 259,
+          "episodes": 3,
+          "gt1ms": 51,
+          "gt2ms": 43,
+          "gt5ms": 16,
+          "gt5Intervals": [
+            [
+              4413,
+              4428
+            ]
+          ],
+          "peakMm": 5.835566237282674,
+          "peakAtMs": 4419,
+          "last": 4666
+        }
+      }
+    },
+    "tiltEnd": 0.21899044173149884,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.35781636670697
+  },
+  {
+    "settleMs": 2200,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.96890364284707,
+    "startSpin": 4.102461938339111e-9,
+    "manualMs": 4665,
+    "clipMs": 3228,
+    "atCapMs": 745,
+    "clipBelowCapMs": 2483,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138756617,
+    "peakMotoringSpeed": 4.71237935348853,
+    "jointLimitOvershootDeg": 1.9648179804468764,
+    "ground": {
+      "contactMs": 5937,
+      "episodes": 26,
+      "gt1ms": 1243,
+      "gt2ms": 509,
+      "gt5ms": 19,
+      "gt5Intervals": [
+        [
+          4412,
+          4430
+        ]
+      ],
+      "peakMm": 6.218869728515732,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.8939753557522296,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.820952155682706,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.134792454470233,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.98893343870355,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.554003412699967,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4854227438779706,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673601596919514,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.3340008171466638,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10620034482641816,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365971572602312,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1630,
+        "episodes": 5,
+        "gt1ms": 53,
+        "gt2ms": 45,
+        "gt5ms": 19,
+        "gt5Intervals": [
+          [
+            4412,
+            4430
+          ]
+        ],
+        "peakMm": 6.218869728515732,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2306,
+        "episodes": 9,
+        "gt1ms": 575,
+        "gt2ms": 265,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.0520612414581487,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1751,
+        "episodes": 2,
+        "gt1ms": 214,
+        "gt2ms": 41,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.531052673503507,
+        "peakAtMs": 4573,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1593,
+        "episodes": 2,
+        "gt1ms": 53,
+        "gt2ms": 45,
+        "gt5ms": 18,
+        "gt5Intervals": [
+          [
+            4412,
+            4429
+          ]
+        ],
+        "peakMm": 6.16367030890265,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 745,
+      "clipMs": 3228,
+      "clipBelowCapMs": 2483,
+      "ground": {
+        "contactMs": 4602,
+        "episodes": 26,
+        "gt1ms": 1243,
+        "gt2ms": 509,
+        "gt5ms": 19,
+        "gt5Intervals": [
+          [
+            4412,
+            4430
+          ]
+        ],
+        "peakMm": 6.218869728515732,
+        "peakAtMs": 4419,
+        "last": 4665
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.8939753557522296,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.820952155682706,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.134792454470233,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.98893343870355,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.554003412699967,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4854227438779706,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673601596919514,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.3340008171466638,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10620034482641816,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365971572602312,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 303,
+          "episodes": 4,
+          "gt1ms": 53,
+          "gt2ms": 45,
+          "gt5ms": 19,
+          "gt5Intervals": [
+            [
+              4412,
+              4430
+            ]
+          ],
+          "peakMm": 6.218869728515732,
+          "peakAtMs": 4419,
+          "last": 4665
+        },
+        "FRtoe": {
+          "contactMs": 987,
+          "episodes": 8,
+          "gt1ms": 575,
+          "gt2ms": 265,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.0520612414581487,
+          "peakAtMs": 3963,
+          "last": 4665
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 214,
+          "gt2ms": 41,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.531052673503507,
+          "peakAtMs": 4573,
+          "last": 4665
+        },
+        "RLtoe": {
+          "contactMs": 258,
+          "episodes": 2,
+          "gt1ms": 53,
+          "gt2ms": 45,
+          "gt5ms": 18,
+          "gt5Intervals": [
+            [
+              4412,
+              4429
+            ]
+          ],
+          "peakMm": 6.16367030890265,
+          "peakAtMs": 4419,
+          "last": 4665
+        }
+      }
+    },
+    "tiltEnd": 0.21898793620832546,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.68004109531452
+  },
+  {
+    "settleMs": 2600,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.9689036428002,
+    "startSpin": 2.658069128797452e-9,
+    "manualMs": 4665,
+    "clipMs": 3228,
+    "atCapMs": 744,
+    "clipBelowCapMs": 2484,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138770046,
+    "peakMotoringSpeed": 4.71232571557278,
+    "jointLimitOvershootDeg": 1.9651308267454555,
+    "ground": {
+      "contactMs": 5938,
+      "episodes": 25,
+      "gt1ms": 1243,
+      "gt2ms": 510,
+      "gt5ms": 19,
+      "gt5Intervals": [
+        [
+          4412,
+          4430
+        ]
+      ],
+      "peakMm": 6.207036126179703,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.8939753556020893,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.820952155745059,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.134792454322584,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.9889334387592,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5540030547750585,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4854224060698282,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673625179888738,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.3340000694751384,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10620018675325249,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365973298090849,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1630,
+        "episodes": 6,
+        "gt1ms": 53,
+        "gt2ms": 45,
+        "gt5ms": 19,
+        "gt5Intervals": [
+          [
+            4412,
+            4430
+          ]
+        ],
+        "peakMm": 6.207036126179703,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2306,
+        "episodes": 9,
+        "gt1ms": 575,
+        "gt2ms": 266,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.052116421740343,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1751,
+        "episodes": 2,
+        "gt1ms": 214,
+        "gt2ms": 42,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5501626476305446,
+        "peakAtMs": 4573,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1593,
+        "episodes": 2,
+        "gt1ms": 53,
+        "gt2ms": 45,
+        "gt5ms": 18,
+        "gt5Intervals": [
+          [
+            4412,
+            4429
+          ]
+        ],
+        "peakMm": 6.147837562865346,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 744,
+      "clipMs": 3228,
+      "clipBelowCapMs": 2484,
+      "ground": {
+        "contactMs": 4603,
+        "episodes": 25,
+        "gt1ms": 1243,
+        "gt2ms": 510,
+        "gt5ms": 19,
+        "gt5Intervals": [
+          [
+            4412,
+            4430
+          ]
+        ],
+        "peakMm": 6.207036126179703,
+        "peakAtMs": 4419,
+        "last": 4665
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.8939753556020893,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.820952155745059,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.134792454322584,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.9889334387592,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5540030547750585,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4854224060698282,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673625179888738,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.3340000694751384,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10620018675325249,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365973298090849,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 303,
+          "episodes": 5,
+          "gt1ms": 53,
+          "gt2ms": 45,
+          "gt5ms": 19,
+          "gt5Intervals": [
+            [
+              4412,
+              4430
+            ]
+          ],
+          "peakMm": 6.207036126179703,
+          "peakAtMs": 4419,
+          "last": 4665
+        },
+        "FRtoe": {
+          "contactMs": 987,
+          "episodes": 8,
+          "gt1ms": 575,
+          "gt2ms": 266,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.052116421740343,
+          "peakAtMs": 3963,
+          "last": 4665
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 214,
+          "gt2ms": 42,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5501626476305446,
+          "peakAtMs": 4573,
+          "last": 4665
+        },
+        "RLtoe": {
+          "contactMs": 258,
+          "episodes": 2,
+          "gt1ms": 53,
+          "gt2ms": 45,
+          "gt5ms": 18,
+          "gt5Intervals": [
+            [
+              4412,
+              4429
+            ]
+          ],
+          "peakMm": 6.147837562865346,
+          "peakAtMs": 4419,
+          "last": 4665
+        }
+      }
+    },
+    "tiltEnd": 0.21898768418299505,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.68004773904488
+  },
+  {
+    "settleMs": 3500,
+    "kg": 1.5912978281486991,
+    "startTilt": 179.9689036430346,
+    "startSpin": 3.86303319023504e-9,
+    "manualMs": 4666,
+    "clipMs": 3227,
+    "atCapMs": 744,
+    "clipBelowCapMs": 2483,
+    "nonGroundContactMs": 0,
+    "applied": 0,
+    "peakNm": 1.6,
+    "peakSpeed": 9.873673138750705,
+    "peakMotoringSpeed": 4.712325451184811,
+    "jointLimitOvershootDeg": 1.9649089796113102,
+    "ground": {
+      "contactMs": 5937,
+      "episodes": 26,
+      "gt1ms": 1247,
+      "gt2ms": 516,
+      "gt5ms": 17,
+      "gt5Intervals": [
+        [
+          4413,
+          4429
+        ]
+      ],
+      "peakMm": 5.895203883729391,
+      "peakAtMs": 4419,
+      "last": 6000
+    },
+    "geoms": {
+      "FLhip": {
+        "contactMs": 1820,
+        "episodes": 33,
+        "gt1ms": 117,
+        "gt2ms": 56,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.8939753557788266,
+        "peakAtMs": 1969,
+        "last": 2387
+      },
+      "FRhip": {
+        "contactMs": 2248,
+        "episodes": 58,
+        "gt1ms": 161,
+        "gt2ms": 84,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.820952155671771,
+        "peakAtMs": 1773,
+        "last": 3187
+      },
+      "RLhip": {
+        "contactMs": 1855,
+        "episodes": 43,
+        "gt1ms": 122,
+        "gt2ms": 63,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.1347924544967256,
+        "peakAtMs": 1970,
+        "last": 2387
+      },
+      "RRhip": {
+        "contactMs": 2242,
+        "episodes": 62,
+        "gt1ms": 153,
+        "gt2ms": 85,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 4.988933438693995,
+        "peakAtMs": 1769,
+        "last": 3189
+      },
+      "FRcase": {
+        "contactMs": 294,
+        "episodes": 2,
+        "gt1ms": 90,
+        "gt2ms": 24,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.5540035838957227,
+        "peakAtMs": 3205,
+        "last": 3400
+      },
+      "RRcase": {
+        "contactMs": 270,
+        "episodes": 3,
+        "gt1ms": 66,
+        "gt2ms": 27,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.4854229054511077,
+        "peakAtMs": 3206,
+        "last": 3392
+      },
+      "FRKReturn": {
+        "contactMs": 274,
+        "episodes": 8,
+        "gt1ms": 62,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 1.4673590300763422,
+        "peakAtMs": 3611,
+        "last": 3962
+      },
+      "RRKReturn": {
+        "contactMs": 20,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.3340011747565569,
+        "peakAtMs": 3387,
+        "last": 3397
+      },
+      "RRlower": {
+        "contactMs": 41,
+        "episodes": 4,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.10620042043162775,
+        "peakAtMs": 3391,
+        "last": 3449
+      },
+      "FRlower": {
+        "contactMs": 80,
+        "episodes": 1,
+        "gt1ms": 0,
+        "gt2ms": 0,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 0.7365970747297695,
+        "peakAtMs": 3444,
+        "last": 3467
+      },
+      "RRtoe": {
+        "contactMs": 1631,
+        "episodes": 6,
+        "gt1ms": 54,
+        "gt2ms": 45,
+        "gt5ms": 17,
+        "gt5Intervals": [
+          [
+            4413,
+            4429
+          ]
+        ],
+        "peakMm": 5.895203883729391,
+        "peakAtMs": 4419,
+        "last": 6000
+      },
+      "FRtoe": {
+        "contactMs": 2305,
+        "episodes": 10,
+        "gt1ms": 576,
+        "gt2ms": 267,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 3.0522085196740387,
+        "peakAtMs": 3963,
+        "last": 6000
+      },
+      "FLtoe": {
+        "contactMs": 1750,
+        "episodes": 2,
+        "gt1ms": 217,
+        "gt2ms": 48,
+        "gt5ms": 0,
+        "gt5Intervals": [],
+        "peakMm": 2.6135201797779053,
+        "peakAtMs": 4574,
+        "last": 6000
+      },
+      "RLtoe": {
+        "contactMs": 1594,
+        "episodes": 2,
+        "gt1ms": 52,
+        "gt2ms": 43,
+        "gt5ms": 16,
+        "gt5Intervals": [
+          [
+            4413,
+            4428
+          ]
+        ],
+        "peakMm": 5.786392108226662,
+        "peakAtMs": 4419,
+        "last": 6000
+      }
+    },
+    "jointLimitTimeMs": 3926,
+    "jointLimitMotor": 4,
+    "untilManual": {
+      "atCapMs": 744,
+      "clipMs": 3227,
+      "clipBelowCapMs": 2483,
+      "ground": {
+        "contactMs": 4603,
+        "episodes": 26,
+        "gt1ms": 1247,
+        "gt2ms": 516,
+        "gt5ms": 17,
+        "gt5Intervals": [
+          [
+            4413,
+            4429
+          ]
+        ],
+        "peakMm": 5.895203883729391,
+        "peakAtMs": 4419,
+        "last": 4666
+      },
+      "geoms": {
+        "FLhip": {
+          "contactMs": 1820,
+          "episodes": 33,
+          "gt1ms": 117,
+          "gt2ms": 56,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.8939753557788266,
+          "peakAtMs": 1969,
+          "last": 2387
+        },
+        "FRhip": {
+          "contactMs": 2248,
+          "episodes": 58,
+          "gt1ms": 161,
+          "gt2ms": 84,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.820952155671771,
+          "peakAtMs": 1773,
+          "last": 3187
+        },
+        "RLhip": {
+          "contactMs": 1855,
+          "episodes": 43,
+          "gt1ms": 122,
+          "gt2ms": 63,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.1347924544967256,
+          "peakAtMs": 1970,
+          "last": 2387
+        },
+        "RRhip": {
+          "contactMs": 2242,
+          "episodes": 62,
+          "gt1ms": 153,
+          "gt2ms": 85,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 4.988933438693995,
+          "peakAtMs": 1769,
+          "last": 3189
+        },
+        "FRcase": {
+          "contactMs": 294,
+          "episodes": 2,
+          "gt1ms": 90,
+          "gt2ms": 24,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.5540035838957227,
+          "peakAtMs": 3205,
+          "last": 3400
+        },
+        "RRcase": {
+          "contactMs": 270,
+          "episodes": 3,
+          "gt1ms": 66,
+          "gt2ms": 27,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.4854229054511077,
+          "peakAtMs": 3206,
+          "last": 3392
+        },
+        "FRKReturn": {
+          "contactMs": 274,
+          "episodes": 8,
+          "gt1ms": 62,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 1.4673590300763422,
+          "peakAtMs": 3611,
+          "last": 3962
+        },
+        "RRKReturn": {
+          "contactMs": 20,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.3340011747565569,
+          "peakAtMs": 3387,
+          "last": 3397
+        },
+        "RRlower": {
+          "contactMs": 41,
+          "episodes": 4,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.10620042043162775,
+          "peakAtMs": 3391,
+          "last": 3449
+        },
+        "FRlower": {
+          "contactMs": 80,
+          "episodes": 1,
+          "gt1ms": 0,
+          "gt2ms": 0,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 0.7365970747297695,
+          "peakAtMs": 3444,
+          "last": 3467
+        },
+        "RRtoe": {
+          "contactMs": 305,
+          "episodes": 5,
+          "gt1ms": 54,
+          "gt2ms": 45,
+          "gt5ms": 17,
+          "gt5Intervals": [
+            [
+              4413,
+              4429
+            ]
+          ],
+          "peakMm": 5.895203883729391,
+          "peakAtMs": 4419,
+          "last": 4666
+        },
+        "FRtoe": {
+          "contactMs": 987,
+          "episodes": 9,
+          "gt1ms": 576,
+          "gt2ms": 267,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 3.0522085196740387,
+          "peakAtMs": 3963,
+          "last": 4666
+        },
+        "FLtoe": {
+          "contactMs": 416,
+          "episodes": 2,
+          "gt1ms": 217,
+          "gt2ms": 48,
+          "gt5ms": 0,
+          "gt5Intervals": [],
+          "peakMm": 2.6135201797779053,
+          "peakAtMs": 4574,
+          "last": 4666
+        },
+        "RLtoe": {
+          "contactMs": 260,
+          "episodes": 2,
+          "gt1ms": 52,
+          "gt2ms": 43,
+          "gt5ms": 16,
+          "gt5Intervals": [
+            [
+              4413,
+              4428
+            ]
+          ],
+          "peakMm": 5.786392108226662,
+          "peakAtMs": 4419,
+          "last": 4666
+        }
+      }
+    },
+    "tiltEnd": 0.21899153613874878,
+    "footContact": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "driveMm": 207.35784961104153
+  }
+]

@@ -1,4 +1,4 @@
-Item,Quantity,Reference USD each,Source,J4D2 prototype assumptions and open checks
+Item,Quantity,Reference USD each,Source,Rounded 1.1 prototype assumptions and open checks
 12 V STS3215 TTL (C018 model assumption),12,,https://ftservo.github.io/ftservo-wiki/en/products/models/st-3215-c018/main/,"55 g envelope. Verify markings, damping and speed. One bundled cable per servo assumed."
 Accu SSCF-M3-4-A2 candidate,32,,https://accu-components.com/us/metric-cap-head-screws/3815-SSCF-M3-4-A2,"M3 x 4, check thread engagement in hip and knee horns"
 Bolt Depot 6378 A2 M3 x 6,4,0.05,https://boltdepot.com/Product-Details?product=6378,Side tabs to clinch nuts. Check 2.5 mm hex drive and engagement.
@@ -10,8 +10,8 @@ Waveshare Bus Servo Adapter (A),2,,https://docs.waveshare.com/Bus_Servo_Adapter_
 Roll case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,Provisional 2 x 5 envelope. Confirm OEM thread and pilot. No verified SKU.
 Bolt Depot 6363 M2 x 6,4,,https://boltdepot.com/Product-Details?product=6363,Camera restraint. Check PCB edge and plastics.
 Bolt Depot 6364 M2 x 8,8,0.11,https://boltdepot.com/Product-Details?product=6364,Processor and adapter mounting.
-S8 Electronics pan,1,,https://sendcutsend.com/bending-calculator/,Form 5052 H32 0.090 in | see Sheet metal folder | Electronics pan
-S8 Service lid,1,,https://sendcutsend.com/bending-calculator/,Form 5052 H32 0.063 in | see Sheet metal folder | Service lid
+1.1 Electronics pan,1,,https://app.oshcut.com/catalog/sheet,R3 exposed corners. Form 5052 H32 0.090 in | see Sheet metal folder | Electronics pan
+1.1 Service lid,1,,https://app.oshcut.com/catalog/sheet,R3 exposed corners. Form 5052 H32 0.063 in | see Sheet metal folder | Service lid
 S8 Pi Zero 2 W spacer -1 -1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,Turn and face 6061 | Pi Zero 2 W spacer -1 -1
 S8 Pi Zero 2 W spacer -1 1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,Turn and face 6061 | Pi Zero 2 W spacer -1 1
 S8 Pi Zero 2 W spacer 1 -1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,Turn and face 6061 | Pi Zero 2 W spacer 1 -1
@@ -22,15 +22,15 @@ S8 Bus adapter spacer 1 -1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-a
 S8 Bus adapter spacer 1 1,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,Turn and face 6061 | Bus adapter spacer 1 1
 S8 Lens bezel,1,,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651/pid/1250,CNC 6061-T651 | Lens bezel
 S8 Camera insulator,1,,https://cshyde.com/viewitems/ecific-optically-clear-transparent-films-1/mylar-polyester-pet-film,"Die cut nonmetallic PET 0.50 mm, custom quote required | Camera insulator"
-J1 FL offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-J1 FR offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-J1 RL offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
-J1 RR offset yoke,1,,https://sendcutsend.com/bending-calculator/,"5052-H32 0.090 in, single bend, post-drill mounting patterns"
+1.1 FL offset yoke,1,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. 5052-H32 0.090 in, single bend, post-drill mounting patterns"
+1.1 FR offset yoke,1,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. 5052-H32 0.090 in, single bend, post-drill mounting patterns"
+1.1 RL offset yoke,1,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. 5052-H32 0.090 in, single bend, post-drill mounting patterns"
+1.1 RR offset yoke,1,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. 5052-H32 0.090 in, single bend, post-drill mounting patterns"
 Accu SSCF-M3-4-A2-R360 candidate,16,,https://accu-components.com/us/metric-cap-head-screws/250413-SSCF-M3-4-A2-R360,"Only if thread type, lock patch and seating confirmed on roll disk"
 Pitch case screw 2 x 5 candidate,16,,https://docs.waveshare.com/ST3215_Servo/FAQ,Unverified 2 x 5 envelope. FAQ describes 2 x 6 self-tapper. Check actual OEM stock and safe penetration.
-J4 hourglass Upper,4,,https://app.oshcut.com/catalog/sheet,"5052-H32 0.090 in sheet 120, form then finish holes separately"
-J4D2 shin,4,,https://app.oshcut.com/catalog/sheet,85 mm return. Two M3 holes replace the old bearing. Review termination with fabricator.
-Foot D,4,,https://now.formlabs.com/resources/tpu-90a-sls,One prototype first. Fused TPU 90A powder. Use Foot-D/Foot-D.3mf at 100%.
+1.1 hourglass Upper,4,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. Two left, two right. Finish per Leg-drilling.csv."
+1.1 shin,4,,https://app.oshcut.com/catalog/sheet,"R3 exposed corners. Two left, two right. Finish per Leg-drilling.csv."
+Ball foot 30 mm,4,,https://now.formlabs.com/resources/tpu-90a-sls,"SLS TPU 90A, Ball30.3mf. One sample before four. Check grip and fasteners."
 M3 x 22 ISO 7380-1 button head,8,,https://accu-components.com/us/socket-button-screws/8285-SSB-M3-22-A4,2 mm hex. Verify grip on printed part.
 M3 ISO 7089 flat washer,16,,https://accu-components.com/us/metric-flat-washers/415470-HPW-M3-V1-A2,"OD 7 mm, 0.5 mm thick. One under each head and nut."
 M3 x 0.5 ISO 4032 hex nut,8,,https://www.aspenfasteners.com/m3-0-5-din-934-iso-4032-metric-hex-finished-nuts-a2-stainless-steel/,5.5 mm wrench. Test retention after compression and creep.
@@ -38,3 +38,5 @@ M3 x 0.5 ISO 4032 hex nut,8,,https://www.aspenfasteners.com/m3-0-5-din-934-iso-4
 Gens ace iMars S100,1,,,"Off-board charger, excluded from robot mass."
 Extra 5264-3P leads,12,,,"9 x 300 mm and 3 x 900 mm additional to the 12 bundled leads. Check polarity, gauge and ratings."
 Power and control integration,1,,,"Independent distribution, fusing, switch, low voltage protection, compute regulation, IMU, guards, mounts and harness pending."
+PEM S-M3-2ZI,8,,https://catalog.pemnet.com/item/nuts-types-s-ss-cls-clss-cla-sp/self-clinching-nuts-types-s-ss-cls-clss-sp-metric/s-m3-2zi,Pan underside. Nominal hole 4.26 mm. Confirm supplier insertion.
+PEM S-M4-2ZI,8,,https://catalog.pemnet.com/item/nuts-types-s-ss-cls-clss-cla-sp/self-clinching-nuts-types-s-ss-cls-clss-sp-metric/s-m4-2zi,Lid underside. Nominal hole 5.45 mm. Confirm supplier insertion.

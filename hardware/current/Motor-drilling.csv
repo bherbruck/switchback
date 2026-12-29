@@ -1,0 +1,17 @@
+Face,Exterior X mm,Y mm from centerline,Z mm from pan bottom,Finished diameter mm,Direction
+Front,80.75,-45.7,10.036,2.6,Through toward tray interior
+Front,80.75,-45.7,30.536,2.6,Through toward tray interior
+Front,80.75,-21.25,10.036,2.6,Through toward tray interior
+Front,80.75,-21.25,30.536,2.6,Through toward tray interior
+Front,80.75,21.25,10.036,2.6,Through toward tray interior
+Front,80.75,21.25,30.536,2.6,Through toward tray interior
+Front,80.75,45.7,10.036,2.6,Through toward tray interior
+Front,80.75,45.7,30.536,2.6,Through toward tray interior
+Rear,-80.75,-45.7,10.036,2.6,Through toward tray interior
+Rear,-80.75,-45.7,30.536,2.6,Through toward tray interior
+Rear,-80.75,-21.25,10.036,2.6,Through toward tray interior
+Rear,-80.75,-21.25,30.536,2.6,Through toward tray interior
+Rear,-80.75,21.25,10.036,2.6,Through toward tray interior
+Rear,-80.75,21.25,30.536,2.6,Through toward tray interior
+Rear,-80.75,45.7,10.036,2.6,Through toward tray interior
+Rear,-80.75,45.7,30.536,2.6,Through toward tray interior

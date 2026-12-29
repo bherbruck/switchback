@@ -2,7 +2,8 @@ import down from './down.json' with {type:'json'}
 import k from './steer.json' with {type:'json'}
 const ease=v=>(v=Math.max(0,Math.min(1,v)),v*v*(3-2*v))
 import rigPolicy from './rig-hind.json' with {type:'json'}
-import terrain from './terrain.json' with {type:'json'};import policy from './after-hind.json' with {type:'json'}
+import terrain from './terrain.json' with {type:'json'}
+import policy from './after-hind.json' with {type:'json'}
 const clamp=(v,l,h)=>Math.max(l,Math.min(v,h))
 const {sin,cos,atan2}=Math
 import {servoStep} from './servo.mjs'
@@ -80,7 +81,7 @@ export class Hind {
     const {mj,M}=sim,d=sim.p.data
     const i=(this.count-240)/40
     if(this.best<1.1)return
-    const timings=[0,2,-2,4,-4,7,-7]
+    const timings=this.net===policy?[6,3,-3,0,-2,5,-5]:this.net===rigPolicy?[0,2,4,-2,-4,6,-6]:[0,2,-2,4,-4,7,-7]
     const p=timings[i]
     mj.mj_copyState(M,sim.d,d,mj.mjtState.mjSTATE_INTEGRATION.value)
     const virtual={mj,M,d,toes:sim.toes,steps:0,clipped:0,input:[1,0,0,0],target:sim.target}
@@ -143,5 +144,3 @@ export class Hind {
     this.z=com[5]
   }
 }
-
-

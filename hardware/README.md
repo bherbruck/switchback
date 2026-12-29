@@ -1,10 +1,12 @@
-# Switchback J4D2 hardware
+# Switchback 1.1 hardware
 
-[Open the SolidCraft assembly](Switchback.sc) · [STEP](Switchback.step) · [Bill of materials](BOM.csv) · [Drive it](https://bherbruck.github.io/switchback/)
+[Start with the current build guide](current/) · [SolidCraft model](Switchback.sc) · [STEP](Switchback.step) · [Bill of materials](BOM.csv) · [Drive it](https://bherbruck.github.io/switchback/)
 
-Use [Foot D](Foot-D/) with the [D2 shin](Legs/shin-drilled.step). The full model uses lightweight cosmetic threads. Open [Clamp.sc](Foot-D/Clamp.sc) for a single joint with modeled M3 hardware and the actual fastener profiles. The 3MF in Foot-D contains only the printed material. Preview.3mf shows the entire assembly.
+Use the [30 mm TPU foot](current/Ball30.3mf) with the handed shins in **current**. The [forming schedule](current/FORMING.md) and [bend table](current/OSH-Cut-Bends.csv) supersede all older blanks, bend rules and foot designs. Preview.3mf shows the complete robot in a simulated stance.
 
-## Build references
+## Historical design notes
+
+The following sections document earlier builds. Use the files above for fabrication review.
 
 * [Legs](Legs/) contains the hourglass femur and D2 shin. Form 0.090 inch 5052-H32 using the [bend schedules](Legs/shin-bends.csv). The reference is front left. Rotate the part 180° about Z for the other side and translate to its assembly position. Finish holes after forming per [Drilling.csv](Legs/Drilling.csv). Use the outline cut DXF with the drilling schedule. The drilled DXF is a separate reference and the form DXF contains annotations. Ask the fabricator to review the square termination of the shorter 85 mm flange before cutting.
 * [Enclosure](Enclosure/) covers the folded motor tray and vented lid. [Yokes](Yokes/) and the [drilling schedule](After-bending.csv) cover the single-bend motor brackets. [Parts](Parts/) holds the other custom parts. Files under Legacy-J1, J1 evidence, the J1 review and S8 baseline refer to earlier versions.

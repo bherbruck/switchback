@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test','K']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert stock chassis','I']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -185,6 +185,7 @@ async function connect(){
    if(data.error)return error(data.error)
    if(data.version){
     URL.revokeObjectURL(src);version=data.version;ready=true;if(location.hash==='#hind')send('hind')
+    if(location.hash==='#belly')send('bellyTest')
     if(location.hash==='#roll')send('rollTest')
     if(location.hash==='#hoops')send('rig')
     if(location.hash==='#slope')send('scene',1)
@@ -259,10 +260,11 @@ function action(a){
  if((state.upright||state.fallen)&&['policy','trim'].includes(a))return
  if((a==='hind'||a==='recover')&&state.fallen)a=state.recovering?'stop':'recover'
 
- if(['demo','pause','reset','stop','next','shuffle','rollTest','rig'].includes(a))clear()
+ if(['demo','pause','reset','stop','next','shuffle','bellyTest','rollTest','rig'].includes(a))clear()
  if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before kicking');return}
  send(a)
  if(a==='push')flash('Kick · 45 N · 50 ms',750)
+ if(a==='bellyTest')flash('Inverted · Stock chassis',1250)
  if(a==='rollTest')flash('Roll hoops · Tap Self-right',1250)
  if(a==='recover'||a==='reset')flash('')
  if(a==='rig')flash(state.rig?'Stock chassis':'Experimental roll hoops',1400)
@@ -290,6 +292,7 @@ canvas.onwheel=e=>{e.preventDefault();send('zoom',e.deltaY*.001)}
 canvas.ondblclick=()=>action('home')
 id('help').onclick=()=>{clear();id('shortcuts').showModal()}
 id('close').onclick=()=>id('shortcuts').close()
+id('invert').onclick=()=>{id('shortcuts').close();action('bellyTest')}
 id('full').onclick=async()=>{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}
 document.onfullscreenchange=()=>setIcon(id('full'),document.fullscreenElement?'minimize':'maximize',document.fullscreenElement?'Exit full screen':'Full screen')
 function key(e){return ({ARROWUP:'W',ARROWDOWN:'S',ARROWLEFT:'A',ARROWRIGHT:'D'})[e.key.toUpperCase()]||e.key.toUpperCase()}
@@ -303,7 +306,7 @@ window.onkeydown=e=>{
  if(k==='H')id('help').click()
  if(k==='ESCAPE')action('stop')
  if(/^[1-6]$/.test(k))$('[data-scene="'+(k-1)+'"]').click()
- let op={X:'recover',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
+ let op={X:'recover',I:'bellyTest',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
  if(op){e.preventDefault();action(op)}
 }
 window.onkeyup=e=>{keys.delete(key(e));inputs()}
