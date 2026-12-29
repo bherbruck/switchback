@@ -1,3 +1,6 @@
+import {adjust} from './catch.mjs'
+import balance from './balance.json' with {type:'json'}
+import {choose} from './launch.mjs'
 import rough from './rough.json' with {type:'json'}
 const hillTimes=[-18,12,0,-12,30,-6,21,-21,6,39,-15,15,48,-9,27,3,-24,36]
 import down from './down.json' with {type:'json'}
@@ -12,6 +15,7 @@ import {servoStep} from './servo.mjs'
 export class Hind {
   constructor(sim,config=sim.terrain?.rig?rigPolicy:[0,1].includes(sim.scene)?terrain:policy){
     this.toes=sim.toes
+    if(!sim.launchTrial&&sim.drives&&sim.scene===2&&!sim.terrain.rig)this.search=choose(sim,this,Hind)
     this.rough=!sim.terrain?.rig&&(sim.scene===3||sim.scene===4)
     this.hills=this.rough&&sim.scene===3
     this.entry=sim.steps?Array.from(sim.target):down.stance
@@ -68,6 +72,15 @@ export class Hind {
     let z2=ramp*(a[22]*cos(2*phase)+a[23]*sin(2*phase))+clamp(a[24]*p+a[25]*V,-.009,.009)
     let x2=slow*(k[4]+k[5]*cos(2*phase)+k[6]*sin(2*phase))+ramp*(a[26]*cos(2*phase)+a[27]*sin(2*phase))+clamp(a[28]*p+a[29]*V,-.009,.009)
     z2+=slow*(k[7]+k[8]*cos(2*phase)+k[9]*sin(2*phase))
+    // Trained on the flat course with varied drive dynamics. Distances in metres.
+    if(sim.drives && sim.scene===2 && !sim.terrain?.rig){
+      const w=balance
+      const dev=V-speed, cpErr=X+.184*V-.163*speed
+      x1+=clamp(w[0]*S+w[1]*C+w[2]*C*cpErr+w[3]*S*cpErr,-.011,.011)
+      z1+=clamp(w[4]*S+w[5]*C+w[6]*roll+w[7]*rr,-.007,.007)
+      x2+=clamp(w[8]*p+w[9]*spin+w[10]*dev+w[11]*cpErr+w[12]*sin(2*phase)+w[13]*cos(2*phase)+w[14],-.014,.014)
+      z2+=clamp(w[15]*p+w[16]*spin+w[17]*dev+w[18]*cpErr+w[19]*sin(2*phase)+w[20]*cos(2*phase)+w[21],-.009,.009)
+    }
     let lr=0
     if(this.rough){
       // Trained residuals use motion of the body and feet. No height field or obstacle lookup.
@@ -120,13 +133,18 @@ export class Hind {
   }
   step(sim){
     const {d,mj,M}=sim
+    if(this.search&&!this.searchDone){
+      for(let i=0;i<16;i++)if(this.search.next().done){this.searchDone=true;break}
+    }
     if(this.plant<525){
       const w=ease(++this.plant/240)
       for(let j=0;j<12;j++)this.u[j]=this.entry[j]*(1-w)+down.stance[j]*w
       if(!this.want&&this.plant>260)this.done=true
     }else if(this.count<1200){
-      if(!this.shadow&&this.count>=240&&(this.hills?this.count<528&&this.count%16===0:this.count<520&&this.count%40===0))this.predict(sim)
-      this.stage='Hop up';this.rise();this.count++
+      if(!this.shadow&&!this.search&&this.count>=240&&(this.hills?this.count<528&&this.count%16===0:this.count<520&&this.count%40===0))this.predict(sim)
+      this.stage='Hop up';this.rise()
+      if(this.feedback)adjust(this,sim,this.feedback)
+      this.count++
       this.lift=ease((this.count-280)/690)
     }else{
       const time=this.count-1200

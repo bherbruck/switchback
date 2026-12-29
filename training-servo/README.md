@@ -31,7 +31,9 @@ The [FEETECH ST-3215-C018 specifications](https://ftservo.github.io/ftservo-wiki
 - We vary motor speed, torque, gains, zero error, damping, friction and torque slew. The supply starts at 10.5–12.5 V and sags by up to 0.52 V as a function of simulated load. These ranges and the linear torque-speed approximation are engineering assumptions. Bus traffic, firmware acceleration, wiring losses and battery chemistry need measurements.
 - A 1.6 N·m peak command cap applies in both modes. The limited-time metric counts each millisecond once if any shaft request exceeds its speed-dependent cap during any substep. The highest sampled trailing one-second RMS was 0.663 N·m, with peaks of 1.6 N·m. Neither metric establishes thermal safety. Current, winding temperature, sustained duty and impact loads remain unvalidated.
 
-## Other maneuvers
+## Other maneuvers in the original servo release
+
+See [the newer standing results](../training-stand/) for the updated flat-ground controller.
 
 The [separate stress runs](evidence/stress.json) use one standard set and six varied sets. All seven slalom demos crossed 2.27 m without gate contact at the 1 ms checks. The standard flat hop, drive and landing, bare inverted recovery and hoop recovery passed. With varied drives the respective results were 0/6, 0/6 and 4/6. For the hop test, the robot must launch near the specified pitch, advance over 90 mm and return upright to four legs. For recovery the final posture must be upright and out of the recovery state. These are short, fixed scenarios.
 

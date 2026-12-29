@@ -183,7 +183,7 @@ footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}footer b{margin-r
 
 #trail{height:26px;padding:0 8px;font-size:12px;color:var(--blue)}
 #trail svg{width:14px}
-@media(max-width:620px){.terrainHead{gap:5px}#trail,#shuffle{padding:0 4px;gap:4px}.terrainHead h2:has(~ #trail:not([hidden])){display:none}}
+@media(max-width:620px){.terrainHead{gap:5px}#trail,#shuffle{padding:0 4px;gap:4px}.terrainHead h2:has(~ #shuffle:not([hidden])){display:none}}
 @media(max-width:370px){.terrainHead #detail{font-size:10px}}
 /* Servo profiles stay accessible even when the chassis rolls over. */
 #servoSwitch{gap:8px;padding-inline:11px;white-space:nowrap}

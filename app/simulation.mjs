@@ -22,6 +22,7 @@ export class Simulation {
     this.gyro=new Float64Array(3);this.reset(scene);
   }
   dispose(){
+    if(this.launchData){for(const d of this.launchData)d.delete();this.launchData=null}
     if(this.M){this.p.dispose();this.d.delete();if(this.M!==this.nominal)this.nominal.delete();this.M.delete();this.M=null}
   }
   reset(scene=this.scene,drop=0,rig=!!drop){
@@ -135,7 +136,7 @@ export class Simulation {
       case 'next':this.seed=427;this.reset((this.scene+1)%6,0,this.terrain.rig);break;
       case 'trail':
         if(this.trail){this.action('stop');break}
-        if(this.scene===3||this.scene===4){this.reset(this.scene,0,false);this.trail=true}
+        if([2,3,4].includes(this.scene)){this.reset(this.scene,0,false);this.trail=true}
         break;
       case 'shuffle':this.seed=(this.seed*1664525+1013904223)%100000;this.reset(this.scene===4?4:3,0,this.terrain.rig);break;
       case 'reset':this.reset();break;
@@ -219,7 +220,8 @@ export class Simulation {
         this.trail=false;this.action('hind');this.trail=true
         this.manual([1,0,0,0])
       }
-      if(this.steps===16175){
+      if(this.scene===2&&this.steps===5350)this.manual(neutral)
+      if(this.steps===(this.scene===2?7050:16175)){
         this.trail=false;this.manual(neutral)
         if(this.hind)this.hind.want=false
       }

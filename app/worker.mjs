@@ -17,7 +17,8 @@ function frame(now,events){
   carry-=count;
   // Keep cancel and pause responsive while the worker evaluates candidate rolls.
   // Let playback slow down on busy devices. Physics still advances in 1 ms steps.
-  sim.tick(sim.recovery?.search?Math.min(count,16):count);
+  const preview=sim.hind?.search&&!sim.hind.searchDone;
+  sim.tick(preview?Math.min(count,12):sim.recovery?.search?Math.min(count,16):count);
   const matrices=sim.matrices(),data={state:sim.state(),matrices,point:sim.center,rate,idle:sim.idle&&sim.steps>sim.pushUntil+750};
   if(lastScene!==sim.terrain)data.terrain=lastScene=sim.terrain;
   self.postMessage(data,[matrices.buffer]);

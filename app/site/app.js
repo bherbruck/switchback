@@ -107,7 +107,8 @@ function display(d){
  if(state.scene!==d.scene||state.seed!==d.seed){
   document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.scene===d.scene)))
   const rail=d.scene===4
-  id('trail').hidden=id('shuffle').hidden=!(rail||d.scene===3)
+  id('shuffle').hidden=!(rail||d.scene===3)
+  id('trail').hidden=d.scene!==2&&id('shuffle').hidden
   setIcon(id('shuffle'),'shuffle',rail?'New rails':'New hills',true)
   put('detail',['','12° bank','','Seed '+d.seed,d.seed===427?'5 and 6 mm':'Seed '+d.seed,'140 mm'][d.scene])
  }
@@ -222,7 +223,8 @@ async function connect(){
       send('bellyTest')
     }
     if(location.hash==='#roll')send('rollTest')
-    if(location.hash==='#motors')send('motors')
+    if(location.hash==='#motors'||location.hash==='#stand')send('motors')
+    if(location.hash==='#stand')send('trail')
     if(location.hash==='#hoops')send('rig')
     if(location.hash==='#hills'||location.hash==='#rails'){
       send('scene',location.hash==='#hills'?3:4)

@@ -1,10 +1,18 @@
 # Switchback
 
-[**Drive it in your browser →**](https://bherbruck.github.io/switchback/) · [Open the SolidCraft model](https://bherbruck.github.io/switchback/Switchback.sc) · [Parts and suppliers](hardware/BOM.csv) · [Watch the earlier J1 run](https://bherbruck.github.io/switchback/drive.mp4)
+[**Drive it in your browser →**](https://bherbruck.github.io/switchback/) · [Open the SolidCraft model](https://bherbruck.github.io/switchback/Switchback.sc) · [Parts and suppliers](hardware/BOM.csv) · [Watch the 10-second demo](https://bherbruck.github.io/switchback/stand.mp4)
 
 Switchback is a 12-servo inspection robot that can walk on four legs, hop onto its rear feet, steer upright and land again. The chassis folds from a single aluminum blank. The CAD is parametric, and the simulation runs locally in your browser.
 
 [![Switchback with 30 mm ball feet](docs/cover.png)](https://bherbruck.github.io/switchback/)
+
+## Watch it stand up
+
+[Run the two-leg demo](https://bherbruck.github.io/switchback/#stand) · [Launch, balance and validation](training-stand/)
+
+On Flat, try **Biped run** with servo variation enabled. Switchback plants its feet, previews several takeoffs using the current motor state, hops up, walks, pauses to balance and lands. Take over with the drive keys or press **U** to change stance.
+
+On 12 unseen simulated motor sets we tested a stationary start and a walking start. **19 of 24** runs finished without a fall or non-foot ground contact, up from **1 of 24**. Three runs lost balance. Two more ended on all fours after an upper leg touched the floor. The controller uses simulator state, and torque can exceed the rated load. This remains a simulation experiment.
 
 ## Drive with servo variation
 
@@ -14,7 +22,7 @@ Press **M** to switch between standard and varied servos. Open the voltage reado
 
 Both four-leg controllers stayed upright in all 72 varied-motor tests. The new planner and retrained policy together improved walking turn rate by 10% and strafe speed by 17%. RMS body roll and pitch rate fell 3%, while average peak tilt rose from 3.48° to 3.60°. Slalom demo steering uses simulated localization.
 
-The two-leg and recovery results below use standard servos from earlier releases. None of six varied sets completed the full flat hop, drive and landing test or the bare inverted recovery test.
+The terrain and recovery results below use standard servos from earlier releases. With varied drives the new two-leg controller applies only to the stock robot on Flat. The bare inverted recovery still fails on all six development sets.
 
 ## Try the two-leg courses
 

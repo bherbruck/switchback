@@ -1,0 +1,254 @@
+[
+  {
+    "task": "gate",
+    "seed": 0,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.281894223244894,
+    "peak": 0,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 0,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 0,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.23721446138158991,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 0,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 15141,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.2730935496665223,
+    "peak": 0.444085885426949,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 15141,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 15141,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.22642825165721803,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 15141,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 19427,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.2837688013067354,
+    "peak": 0.4718440006824492,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 19427,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 19427,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.19134643597715623,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 19427,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 32715,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.2825736871256463,
+    "peak": 0.49119029901546407,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 32715,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 32715,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.20174412517156154,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 32715,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 427,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.276933166783363,
+    "peak": 0.4595470840126679,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 427,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 427,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.23209812555187434,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 427,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 73645,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.2942216048800756,
+    "peak": 0.42922212300742973,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 73645,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 73645,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.2761449965527486,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 73645,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "gate",
+    "seed": 91450,
+    "ok": true,
+    "hits": 0,
+    "travel": 2.275716815511705,
+    "peak": 0.46760984453528254,
+    "elapsed": 38701
+  },
+  {
+    "task": "roll",
+    "seed": 91450,
+    "ok": false,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  },
+  {
+    "task": "hop",
+    "seed": 91450,
+    "ok": true,
+    "hits": 0,
+    "travel": 0.29866974934349655,
+    "peak": 0,
+    "elapsed": 7150
+  },
+  {
+    "task": "hoop",
+    "seed": 91450,
+    "ok": true,
+    "hits": 0,
+    "travel": 0,
+    "peak": 0,
+    "elapsed": 7800
+  }
+]

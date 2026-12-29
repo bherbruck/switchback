@@ -1,3 +1,7 @@
+# Flat biped launch and balance
+
+Run `node fork-test.mjs` in app/ to check the private motor snapshot and live pitch against its forecast. The [standing guide](training-stand/) includes the training scripts and raw results. The independent command tests use the real drive API. In a browser use **#stand** to start in Flat with motor variation enabled.
+
 # Four-leg training with servo variation
 
 See [training-servo](training-servo/) to repeat the search, compare both controllers on matched routes and inspect the hardware assumptions. From the app directory, run `node motors-test.mjs` to check torque accounting, profile switches, resets and cancellation. The standard model remains the default. Use **M** or the **#motors** link for the sensitivity model.

@@ -31,14 +31,16 @@ export function splitXML(xy,p,sub){
   return xy.replace('</worldbody>',bodies+'</worldbody><tendon>'+links+'</tendon>')
 }
 
-export function createDrives(sim,p,sub){
+export function createDrives(sim,p,sub,copy){
  const {mj,M,d}=sim
- M.opt.timestep=.001/sub
- for(let k=0;k<12;k++){
-  M.dof_damping[k+6]=p.drives[k].drag
-  M.dof_frictionloss[k+6]=p.drives[k].friction
+ if(!copy){
+  M.opt.timestep=.001/sub
+  for(let k=0;k<12;k++){
+   M.dof_damping[k+6]=p.drives[k].drag
+   M.dof_frictionloss[k+6]=p.drives[k].friction
+  }
+  d.qpos.set(d.qpos.slice(7,19),19)
  }
- d.qpos.set(d.qpos.slice(7,19),19)
  const state={seed:p.seed,voltage:p.voltage,load:p.voltage,period:p.period,latency:p.latency,
    rms:0,gap:p.drives.reduce((a,m)=>a+m.gap,0)/12,peak:0}
  const held=d.qpos.slice(7,19),queue=[],prev=new Float64Array(12)
@@ -46,6 +48,16 @@ export function createDrives(sim,p,sub){
  // Track each shaft separately. This is a load proxy, not temperature.
  const sum=new Float64Array(12),history=new Float64Array(12000)
  let n=0,load=0,peak=0,sat=0
+ if(copy){
+   n=copy.n;load=copy.load;peak=copy.peak;sat=copy.sat
+   held.set(copy.held);prev.set(copy.prev);observed.set(copy.observed)
+   queue.push(...copy.queue);readings.push(...copy.readings)
+   sum.set(copy.sum);history.set(copy.history);Object.assign(state,copy.state)
+ }
+ function fork(target){
+   mj.mj_copyState(M,d,target,mj.mjtState.mjSTATE_INTEGRATION.value)
+   return createDrives({mj,M,d:target},p,sub,{n,load,peak,sat,held,prev,observed,queue,readings,sum,history,state})
+ }
  function feedback(v){
    if(n%p.period===0){
     const w=v.qvel.slice(0,18)
@@ -97,5 +109,5 @@ export function createDrives(sim,p,sub){
    state.load=volts*12
    return limited
  }
- return {feedback,step,state,stats:()=>({peak,sat})}
+ return {feedback,step,state,fork,stats:()=>({peak,sat})}
 }

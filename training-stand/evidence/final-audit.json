@@ -1,0 +1,3136 @@
+[
+  {
+    "seed": 0,
+    "drive": false,
+    "profile": {},
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 0.632,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -0.304,
+        "dy": -0.554,
+        "yaw": -0.013,
+        "clip": 0
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 145.8,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -121.394,
+        "dy": 0.882,
+        "yaw": -0.51,
+        "clip": 837
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.788,
+        "peakDrift": 50.217,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 50.082,
+        "dy": -3.679,
+        "yaw": -6.759,
+        "clip": 110
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.942,
+        "peakDrift": 21.102,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 15.05,
+        "dy": -0.081,
+        "yaw": -12.636,
+        "clip": 15
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.194,
+        "peakDrift": 15.229,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 6.854,
+        "dy": -1.15,
+        "yaw": -2.739,
+        "clip": 3
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.704,
+        "peakDrift": 25.917,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 25.823,
+        "dy": -2.205,
+        "yaw": -10.119,
+        "clip": 46
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 126.911,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 118.953,
+        "dy": -11.425,
+        "yaw": -0.819,
+        "clip": 27
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.274,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -0.779,
+        "dy": -3.18,
+        "yaw": 0.158,
+        "clip": 0
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 99,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.585,
+      "height": 257.032
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.056,
+      "height": 145.877
+    },
+    "finalTilt": 0.222,
+    "pass": true
+  },
+  {
+    "seed": 0,
+    "drive": true,
+    "profile": {},
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 120.307,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 120.296,
+        "dy": -1.657,
+        "yaw": -0.253,
+        "clip": 0
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 152.254,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -127.025,
+        "dy": -2.112,
+        "yaw": 0.193,
+        "clip": 839
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 1.57,
+        "peakDrift": 76.234,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 76.055,
+        "dy": 5.223,
+        "yaw": 9.359,
+        "clip": 85
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.404,
+        "peakDrift": 339.668,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 338.102,
+        "dy": -32.574,
+        "yaw": -4.708,
+        "clip": 41
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.949,
+        "peakDrift": 44.153,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 44.112,
+        "dy": 0.895,
+        "yaw": 9.037,
+        "clip": 37
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.491,
+        "peakDrift": 25.778,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 25.576,
+        "dy": -3.226,
+        "yaw": -12.007,
+        "clip": 51
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 121.046,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 109.5,
+        "dy": -9.69,
+        "yaw": 2.182,
+        "clip": 37
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.161,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -0.146,
+        "dy": -3.157,
+        "yaw": 0.14,
+        "clip": 0
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 98,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.316,
+      "height": 257.117
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.091,
+      "height": 145.792
+    },
+    "finalTilt": 0.222,
+    "pass": true
+  },
+  {
+    "seed": 817371,
+    "drive": false,
+    "profile": {
+      "seed": 817371,
+      "voltage": 10.520365773700178,
+      "load": 10.520365773700178,
+      "period": 13,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.4135278833238408,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 2.798,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -2.783,
+        "dy": -0.286,
+        "yaw": -0.081,
+        "clip": 3
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 149.792,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -145.051,
+        "dy": 8.519,
+        "yaw": 5.206,
+        "clip": 1109
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.593,
+        "peakDrift": 44.676,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 40.173,
+        "dy": -6.761,
+        "yaw": -9.16,
+        "clip": 681
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.459,
+        "peakDrift": 16.238,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": -2.603,
+        "dy": 2.893,
+        "yaw": -2.382,
+        "clip": 2866
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.495,
+        "peakDrift": 13.881,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": -2.218,
+        "dy": -3.183,
+        "yaw": -1.026,
+        "clip": 1514
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.667,
+        "peakDrift": 23.656,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 20.57,
+        "dy": 0.066,
+        "yaw": -6.207,
+        "clip": 529
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 187.824,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 184.896,
+        "dy": -31.592,
+        "yaw": -7.655,
+        "clip": 671
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.732,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.483,
+        "dy": -3.417,
+        "yaw": 0.046,
+        "clip": 25
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 2,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.733,
+      "height": 261.381
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.323,
+      "height": 145.215
+    },
+    "finalTilt": 0.233,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 817371,
+    "drive": true,
+    "profile": {
+      "seed": 817371,
+      "voltage": 10.520365773700178,
+      "load": 10.520365773700178,
+      "period": 13,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.4135278833238408,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 112.106,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 112.106,
+        "dy": 0.361,
+        "yaw": -0.009,
+        "clip": 611
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 144.36,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -143.402,
+        "dy": 1.517,
+        "yaw": 6.255,
+        "clip": 1194
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.701,
+        "peakDrift": 49.91,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 43.535,
+        "dy": -24.407,
+        "yaw": -15.688,
+        "clip": 688
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.358,
+        "peakDrift": 344.667,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 343.934,
+        "dy": -22.475,
+        "yaw": -15.772,
+        "clip": 2866
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.382,
+        "peakDrift": 43.695,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 39.119,
+        "dy": -0.461,
+        "yaw": -2.042,
+        "clip": 1534
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.465,
+        "peakDrift": 24.202,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 21.257,
+        "dy": 1.043,
+        "yaw": -5.163,
+        "clip": 531
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 178.82,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 167.713,
+        "dy": -27.124,
+        "yaw": -7.303,
+        "clip": 620
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.705,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": 0.2,
+        "dy": -3.383,
+        "yaw": -0.072,
+        "clip": 29
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 7,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 62.089,
+      "height": 261.516
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.374,
+      "height": 145.654
+    },
+    "finalTilt": 0.229,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 901447,
+    "drive": false,
+    "profile": {
+      "seed": 901447,
+      "voltage": 11.688081500120461,
+      "load": 11.688081500120461,
+      "period": 13,
+      "latency": 1,
+      "rms": 0,
+      "gap": 0.47033096012290726,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 3.124,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -3.064,
+        "dy": -0.608,
+        "yaw": 0.044,
+        "clip": 1
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 145.331,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -138.025,
+        "dy": 7.273,
+        "yaw": 0.005,
+        "clip": 1051
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.564,
+        "peakDrift": 51.404,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 50.994,
+        "dy": 6.481,
+        "yaw": 4.639,
+        "clip": 658
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.827,
+        "peakDrift": 16.656,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 0.983,
+        "dy": 3.437,
+        "yaw": -5.212,
+        "clip": 2846
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.443,
+        "peakDrift": 13.528,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 1.381,
+        "dy": -1.075,
+        "yaw": -5.38,
+        "clip": 1504
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.199,
+        "peakDrift": 20.644,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 20.558,
+        "dy": -1.875,
+        "yaw": -5.903,
+        "clip": 523
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 148.051,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 143.54,
+        "dy": -15.107,
+        "yaw": -5.217,
+        "clip": 498
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.527,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.362,
+        "dy": -3.253,
+        "yaw": 0.077,
+        "clip": 10
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 17,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.304,
+      "height": 258.472
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.171,
+      "height": 145.749
+    },
+    "finalTilt": 0.218,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 901447,
+    "drive": true,
+    "profile": {
+      "seed": 901447,
+      "voltage": 11.688081500120461,
+      "load": 11.688081500120461,
+      "period": 13,
+      "latency": 1,
+      "rms": 0,
+      "gap": 0.47033096012290726,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 112.237,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 112.237,
+        "dy": 0.041,
+        "yaw": -0.023,
+        "clip": 571
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 150.759,
+        "nonFootMs": 25,
+        "ms": 1725,
+        "dx": -143.729,
+        "dy": 14.434,
+        "yaw": -0.243,
+        "clip": 1133
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.271,
+        "peakDrift": 55.63,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 54.667,
+        "dy": -10.304,
+        "yaw": -8.1,
+        "clip": 679
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.409,
+        "peakDrift": 341.841,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 331.976,
+        "dy": 81.528,
+        "yaw": 42.944,
+        "clip": 2822
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.707,
+        "peakDrift": 44.689,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 41.982,
+        "dy": -0.606,
+        "yaw": -1.282,
+        "clip": 1521
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.042,
+        "peakDrift": 22.381,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.141,
+        "dy": -3.273,
+        "yaw": -10.112,
+        "clip": 517
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 130.549,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 123.499,
+        "dy": -12.419,
+        "yaw": -2.66,
+        "clip": 583
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.72,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.522,
+        "dy": -3.395,
+        "yaw": 0.022,
+        "clip": 16
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": {
+      "stage": "rise",
+      "ms": 1348,
+      "phaseMs": 1348,
+      "pitch": 46.468,
+      "height": 166.655,
+      "geom": 17
+    },
+    "flightMs": 32,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.486,
+      "height": 258.034
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.171,
+      "height": 145.902
+    },
+    "finalTilt": 0.242,
+    "peak": 1.6,
+    "pass": false
+  },
+  {
+    "seed": 214852,
+    "drive": false,
+    "profile": {
+      "seed": 214852,
+      "voltage": 11.504964092280716,
+      "load": 11.504964092280716,
+      "period": 6,
+      "latency": 5,
+      "rms": 0,
+      "gap": 0.3935511357826182,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 2.966,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -2.947,
+        "dy": -0.339,
+        "yaw": -0.077,
+        "clip": 4
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 143.955,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -132.146,
+        "dy": 21.81,
+        "yaw": 8.239,
+        "clip": 1064
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.409,
+        "peakDrift": 30.64,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 29.124,
+        "dy": -9.363,
+        "yaw": -8.801,
+        "clip": 662
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.836,
+        "peakDrift": 34.067,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 8.944,
+        "dy": 20.868,
+        "yaw": -8.652,
+        "clip": 2754
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.599,
+        "peakDrift": 19.986,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 3.4,
+        "dy": 5.598,
+        "yaw": -2.934,
+        "clip": 1439
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.095,
+        "peakDrift": 24.179,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.971,
+        "dy": 0.013,
+        "yaw": -6.13,
+        "clip": 513
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 174.849,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 167.525,
+        "dy": -16.816,
+        "yaw": -3.279,
+        "clip": 546
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.599,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.547,
+        "dy": -3.242,
+        "yaw": 0.098,
+        "clip": 23
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 41,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 62.618,
+      "height": 258.804
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.207,
+      "height": 146.036
+    },
+    "finalTilt": 0.212,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 214852,
+    "drive": true,
+    "profile": {
+      "seed": 214852,
+      "voltage": 11.504964092280716,
+      "load": 11.504964092280716,
+      "period": 6,
+      "latency": 5,
+      "rms": 0,
+      "gap": 0.3935511357826182,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 112.546,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 112.518,
+        "dy": 2.527,
+        "yaw": 1.174,
+        "clip": 625
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 134.214,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -119.006,
+        "dy": 19.565,
+        "yaw": 9.5,
+        "clip": 1137
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.135,
+        "peakDrift": 76.479,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 75.562,
+        "dy": 11.811,
+        "yaw": 8.825,
+        "clip": 652
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.203,
+        "peakDrift": 361.234,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 360.639,
+        "dy": -20.732,
+        "yaw": -0.457,
+        "clip": 2712
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.676,
+        "peakDrift": 47.606,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 43.923,
+        "dy": 2.961,
+        "yaw": -2.477,
+        "clip": 1452
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.379,
+        "peakDrift": 24.112,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 21.339,
+        "dy": -0.108,
+        "yaw": -9.834,
+        "clip": 514
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 147.435,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 145.64,
+        "dy": -15.246,
+        "yaw": -5.008,
+        "clip": 516
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 4.239,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -2.942,
+        "dy": -3.051,
+        "yaw": 0.019,
+        "clip": 23
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 44,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.185,
+      "height": 259.006
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.019,
+      "height": 145.879
+    },
+    "finalTilt": 0.217,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 327679,
+    "drive": false,
+    "profile": {
+      "seed": 327679,
+      "voltage": 10.957719483412802,
+      "load": 10.957719483412802,
+      "period": 13,
+      "latency": 3,
+      "rms": 0,
+      "gap": 0.15359038183931262,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 0.536,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -0.259,
+        "dy": -0.445,
+        "yaw": -0.06,
+        "clip": 0
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 148.228,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -142.347,
+        "dy": -25.714,
+        "yaw": 0.363,
+        "clip": 1045
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.291,
+        "peakDrift": 45.398,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 43.418,
+        "dy": 5.488,
+        "yaw": -1.862,
+        "clip": 560
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.831,
+        "peakDrift": 23.248,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 0.016,
+        "dy": 9.765,
+        "yaw": -2.702,
+        "clip": 2232
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.43,
+        "peakDrift": 17.858,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 0.153,
+        "dy": 3.264,
+        "yaw": -0.06,
+        "clip": 1111
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.364,
+        "peakDrift": 20.766,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 20.497,
+        "dy": -3.327,
+        "yaw": -7.181,
+        "clip": 424
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 144.667,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 143.027,
+        "dy": -14.388,
+        "yaw": -5.702,
+        "clip": 302
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.847,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.613,
+        "dy": -3.492,
+        "yaw": -0.045,
+        "clip": 10
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 2,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.647,
+      "height": 259.079
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.012,
+      "height": 145.835
+    },
+    "finalTilt": 0.243,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 327679,
+    "drive": true,
+    "profile": {
+      "seed": 327679,
+      "voltage": 10.957719483412802,
+      "load": 10.957719483412802,
+      "period": 13,
+      "latency": 3,
+      "rms": 0,
+      "gap": 0.15359038183931262,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 111.305,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 111.286,
+        "dy": 2.096,
+        "yaw": 1.044,
+        "clip": 389
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 132.929,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -119.081,
+        "dy": -23.099,
+        "yaw": 0.604,
+        "clip": 1084
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 16.191,
+        "peakDrift": 206.891,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 203.498,
+        "dy": 37.315,
+        "yaw": 8.504,
+        "clip": 669
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 66.543,
+        "peakDrift": 156.912,
+        "nonFootMs": 0,
+        "ms": 201,
+        "dx": 156.883,
+        "dy": 3.057,
+        "yaw": -3.358,
+        "clip": 201
+      }
+    },
+    "loss": {
+      "stage": "walk",
+      "ms": 2488,
+      "phaseMs": 63,
+      "pitch": 38.233,
+      "height": 194.901,
+      "reason": "outside biped envelope"
+    },
+    "fall": {
+      "stage": "walk",
+      "ms": 2626,
+      "phaseMs": 201,
+      "pitch": -3.632,
+      "height": 75.199
+    },
+    "firstStrike": null,
+    "flightMs": 3,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 57.732,
+      "height": 258.817
+    },
+    "peak": 1.6,
+    "pass": false
+  },
+  {
+    "seed": 654283,
+    "drive": false,
+    "profile": {
+      "seed": 654283,
+      "voltage": 12.110065302811563,
+      "load": 12.110065302811563,
+      "period": 6,
+      "latency": 5,
+      "rms": 0,
+      "gap": 0.4487827095715329,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 3.156,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -3.134,
+        "dy": -0.364,
+        "yaw": -0.12,
+        "clip": 9
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 151.852,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -146.225,
+        "dy": -23.354,
+        "yaw": -1.873,
+        "clip": 1026
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.946,
+        "peakDrift": 58.659,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 58.493,
+        "dy": -2.02,
+        "yaw": 5.74,
+        "clip": 681
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 2,
+        "peakDrift": 17.571,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 10.618,
+        "dy": -11.17,
+        "yaw": -8.162,
+        "clip": 2827
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.693,
+        "peakDrift": 10.608,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 4.784,
+        "dy": -8.81,
+        "yaw": -10.334,
+        "clip": 1491
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.359,
+        "peakDrift": 25.799,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 25.147,
+        "dy": -5.762,
+        "yaw": -8.438,
+        "clip": 513
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 182.401,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 177.424,
+        "dy": -27.254,
+        "yaw": -8.218,
+        "clip": 669
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.377,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.244,
+        "dy": -3.136,
+        "yaw": -0.122,
+        "clip": 20
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 7,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.329,
+      "height": 257.82
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.278,
+      "height": 145.715
+    },
+    "finalTilt": 0.23,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 654283,
+    "drive": true,
+    "profile": {
+      "seed": 654283,
+      "voltage": 12.110065302811563,
+      "load": 12.110065302811563,
+      "period": 6,
+      "latency": 5,
+      "rms": 0,
+      "gap": 0.4487827095715329,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 119.103,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 119.102,
+        "dy": -0.419,
+        "yaw": -0.057,
+        "clip": 571
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 149.81,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -141.551,
+        "dy": -22.366,
+        "yaw": -2.099,
+        "clip": 1105
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.698,
+        "peakDrift": 81.66,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 81.604,
+        "dy": 3.008,
+        "yaw": 3.442,
+        "clip": 671
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.232,
+        "peakDrift": 356.147,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 336.846,
+        "dy": -115.651,
+        "yaw": -23.762,
+        "clip": 2793
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.672,
+        "peakDrift": 48.155,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 46.835,
+        "dy": -2.29,
+        "yaw": 1.773,
+        "clip": 1492
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.244,
+        "peakDrift": 26.517,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 26.055,
+        "dy": -4.926,
+        "yaw": -6.96,
+        "clip": 517
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 182.187,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 177.486,
+        "dy": -26.162,
+        "yaw": -6.255,
+        "clip": 616
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.471,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.641,
+        "dy": -3.019,
+        "yaw": -0.083,
+        "clip": 26
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 7,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 59.164,
+      "height": 257.958
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.219,
+      "height": 145.755
+    },
+    "finalTilt": 0.201,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 779810,
+    "drive": false,
+    "profile": {
+      "seed": 779810,
+      "voltage": 11.406652342993766,
+      "load": 11.406652342993766,
+      "period": 13,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.25729179514339195,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 1.188,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -0.942,
+        "dy": -0.722,
+        "yaw": -0.019,
+        "clip": 2
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 151.505,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -151.454,
+        "dy": 2.995,
+        "yaw": 2.408,
+        "clip": 1063
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.532,
+        "peakDrift": 30.18,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 28.475,
+        "dy": -9.429,
+        "yaw": -3.583,
+        "clip": 666
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.665,
+        "peakDrift": 16.996,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 1.2,
+        "dy": 3.486,
+        "yaw": -8.393,
+        "clip": 2642
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.452,
+        "peakDrift": 12.548,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 2.929,
+        "dy": -2.988,
+        "yaw": 3.205,
+        "clip": 1412
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.981,
+        "peakDrift": 24.238,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 24.233,
+        "dy": 0.481,
+        "yaw": -3.126,
+        "clip": 490
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 173.956,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 157.949,
+        "dy": -19.52,
+        "yaw": -5.485,
+        "clip": 481
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.62,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": 0.733,
+        "dy": -3.481,
+        "yaw": -0.016,
+        "clip": 26
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 1,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.609,
+      "height": 259.639
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.291,
+      "height": 145.881
+    },
+    "finalTilt": 0.21,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 779810,
+    "drive": true,
+    "profile": {
+      "seed": 779810,
+      "voltage": 11.406652342993766,
+      "load": 11.406652342993766,
+      "period": 13,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.25729179514339195,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 117.142,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 117.134,
+        "dy": -1.424,
+        "yaw": -0.205,
+        "clip": 457
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 156.543,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -156.522,
+        "dy": -2.571,
+        "yaw": 2.951,
+        "clip": 1115
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 4.381,
+        "peakDrift": 53.437,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 37.377,
+        "dy": -38.19,
+        "yaw": -16.098,
+        "clip": 631
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.94,
+        "peakDrift": 342.157,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 324.878,
+        "dy": -107.358,
+        "yaw": -9.442,
+        "clip": 2582
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.555,
+        "peakDrift": 42.156,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 39.989,
+        "dy": -1.381,
+        "yaw": 3.807,
+        "clip": 1405
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.128,
+        "peakDrift": 22.912,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.854,
+        "dy": -1.626,
+        "yaw": -7.409,
+        "clip": 482
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 143.421,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 138.295,
+        "dy": -15.209,
+        "yaw": -5.108,
+        "clip": 402
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.63,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -0.784,
+        "dy": -3.527,
+        "yaw": -0.083,
+        "clip": 8
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 3,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 62.073,
+      "height": 259.649
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.155,
+      "height": 145.862
+    },
+    "finalTilt": 0.217,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 551820,
+    "drive": false,
+    "profile": {
+      "seed": 551820,
+      "voltage": 10.690496621187776,
+      "load": 10.690496621187776,
+      "period": 8,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.10062182511435823,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 0.564,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -0.34,
+        "dy": -0.445,
+        "yaw": -0.024,
+        "clip": 0
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 146.309,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -134.557,
+        "dy": 22.716,
+        "yaw": -1.707,
+        "clip": 1041
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 4.935,
+        "peakDrift": 149.513,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 149.17,
+        "dy": 10.11,
+        "yaw": 1.9,
+        "clip": 643
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 65.475,
+        "peakDrift": 229.939,
+        "nonFootMs": 0,
+        "ms": 437,
+        "dx": 227.5,
+        "dy": 33.4,
+        "yaw": 13.011,
+        "clip": 437
+      }
+    },
+    "loss": {
+      "stage": "hold",
+      "ms": 2721,
+      "phaseMs": 296,
+      "pitch": 38.144,
+      "height": 197.592,
+      "reason": "outside biped envelope"
+    },
+    "fall": {
+      "stage": "hold",
+      "ms": 2862,
+      "phaseMs": 437,
+      "pitch": -2.564,
+      "height": 75.744
+    },
+    "firstStrike": null,
+    "flightMs": 3,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 58.037,
+      "height": 259.948
+    },
+    "peak": 1.6,
+    "pass": false
+  },
+  {
+    "seed": 551820,
+    "drive": true,
+    "profile": {
+      "seed": 551820,
+      "voltage": 10.690496621187776,
+      "load": 10.690496621187776,
+      "period": 8,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.10062182511435823,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 114.187,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 114.181,
+        "dy": 1.191,
+        "yaw": 0.055,
+        "clip": 168
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 147.476,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -138.492,
+        "dy": 15.442,
+        "yaw": -0.712,
+        "clip": 1055
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 4.245,
+        "peakDrift": 95.413,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 95.41,
+        "dy": -0.762,
+        "yaw": -14.521,
+        "clip": 596
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.775,
+        "peakDrift": 355.832,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 336.85,
+        "dy": 114.668,
+        "yaw": 21.146,
+        "clip": 1238
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.623,
+        "peakDrift": 43.525,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 39.689,
+        "dy": 2.043,
+        "yaw": 0.173,
+        "clip": 812
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.047,
+        "peakDrift": 21.739,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 21.653,
+        "dy": -1.933,
+        "yaw": -4.75,
+        "clip": 313
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 172.158,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 155.658,
+        "dy": -12.307,
+        "yaw": -4.641,
+        "clip": 265
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.801,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": 1.507,
+        "dy": -3.445,
+        "yaw": 0.075,
+        "clip": 1
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 4,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 58.699,
+      "height": 260.145
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.306,
+      "height": 145.706
+    },
+    "finalTilt": 0.249,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 271648,
+    "drive": false,
+    "profile": {
+      "seed": 271648,
+      "voltage": 11.527819394599646,
+      "load": 11.527819394599646,
+      "period": 11,
+      "latency": 3,
+      "rms": 0,
+      "gap": 0.15726242846110836,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 0.99,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -0.685,
+        "dy": -0.715,
+        "yaw": -0.015,
+        "clip": 0
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 144.828,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -127.238,
+        "dy": 0.581,
+        "yaw": 2.858,
+        "clip": 1021
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.083,
+        "peakDrift": 65.127,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 64.333,
+        "dy": 6.672,
+        "yaw": 0.083,
+        "clip": 521
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.871,
+        "peakDrift": 22.681,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 6.636,
+        "dy": 8.746,
+        "yaw": -10.414,
+        "clip": 1973
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.583,
+        "peakDrift": 18.075,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 2.775,
+        "dy": 4.334,
+        "yaw": -3.186,
+        "clip": 1043
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.691,
+        "peakDrift": 23.382,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 23.285,
+        "dy": -2.131,
+        "yaw": -7.871,
+        "clip": 399
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 141.722,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 138.599,
+        "dy": -12.392,
+        "yaw": -4.551,
+        "clip": 309
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.443,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.188,
+        "dy": -3.232,
+        "yaw": 0.048,
+        "clip": 8
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 68,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 59.798,
+      "height": 258.088
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.11,
+      "height": 145.874
+    },
+    "finalTilt": 0.21,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 271648,
+    "drive": true,
+    "profile": {
+      "seed": 271648,
+      "voltage": 11.527819394599646,
+      "load": 11.527819394599646,
+      "period": 11,
+      "latency": 3,
+      "rms": 0,
+      "gap": 0.15726242846110836,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 110.229,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 110.222,
+        "dy": 1.301,
+        "yaw": 0.293,
+        "clip": 280
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 143.491,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -130.14,
+        "dy": -1.885,
+        "yaw": 3.11,
+        "clip": 1020
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 1.818,
+        "peakDrift": 69.774,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 69.666,
+        "dy": 3.883,
+        "yaw": 2.649,
+        "clip": 469
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.067,
+        "peakDrift": 346.901,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 340.83,
+        "dy": -64.612,
+        "yaw": -18.995,
+        "clip": 1948
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.966,
+        "peakDrift": 44.164,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 41.261,
+        "dy": 7.925,
+        "yaw": 11.37,
+        "clip": 1085
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.738,
+        "peakDrift": 22.527,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.403,
+        "dy": -2.365,
+        "yaw": -9.5,
+        "clip": 409
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 135.983,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 132.172,
+        "dy": -11.358,
+        "yaw": -3.922,
+        "clip": 324
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.648,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -0.966,
+        "dy": -3.465,
+        "yaw": 0.125,
+        "clip": 7
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 67,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.06,
+      "height": 258.229
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.11,
+      "height": 145.816
+    },
+    "finalTilt": 0.195,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 409718,
+    "drive": false,
+    "profile": {
+      "seed": 409718,
+      "voltage": 10.546546621713787,
+      "load": 10.546546621713787,
+      "period": 7,
+      "latency": 1,
+      "rms": 0,
+      "gap": 0.4448853213953164,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 3.551,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -3.514,
+        "dy": -0.514,
+        "yaw": -0.037,
+        "clip": 9
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 151.465,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -145.98,
+        "dy": -30.089,
+        "yaw": -2.386,
+        "clip": 1116
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.431,
+        "peakDrift": 55.226,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 51.615,
+        "dy": 19.038,
+        "yaw": 18.02,
+        "clip": 664
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.571,
+        "peakDrift": 14.182,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 8.921,
+        "dy": -8.775,
+        "yaw": -4.897,
+        "clip": 2872
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.356,
+        "peakDrift": 11.97,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 6.317,
+        "dy": -7.696,
+        "yaw": -3.765,
+        "clip": 1532
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.184,
+        "peakDrift": 25.899,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 25.737,
+        "dy": -2.898,
+        "yaw": -4.293,
+        "clip": 521
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 175.869,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 157.742,
+        "dy": -12.56,
+        "yaw": -4.587,
+        "clip": 671
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 4.248,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": 0.399,
+        "dy": -3.642,
+        "yaw": 0.018,
+        "clip": 24
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 1,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.432,
+      "height": 260.658
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.327,
+      "height": 145.716
+    },
+    "finalTilt": 0.217,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 409718,
+    "drive": true,
+    "profile": {
+      "seed": 409718,
+      "voltage": 10.546546621713787,
+      "load": 10.546546621713787,
+      "period": 7,
+      "latency": 1,
+      "rms": 0,
+      "gap": 0.4448853213953164,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 118.034,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 118.025,
+        "dy": -1.404,
+        "yaw": 0.184,
+        "clip": 590
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 154.975,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -151.191,
+        "dy": -29.168,
+        "yaw": -0.473,
+        "clip": 1189
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.656,
+        "peakDrift": 52.184,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 52.016,
+        "dy": -4.186,
+        "yaw": -1.237,
+        "clip": 686
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 0.94,
+        "peakDrift": 358.107,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 358.084,
+        "dy": -3.991,
+        "yaw": 3.707,
+        "clip": 2804
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.452,
+        "peakDrift": 43.322,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 42.442,
+        "dy": -4.599,
+        "yaw": 0.037,
+        "clip": 1536
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.065,
+        "peakDrift": 26.793,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 26.633,
+        "dy": -2.925,
+        "yaw": -4.257,
+        "clip": 528
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 175.958,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 157.719,
+        "dy": -14.479,
+        "yaw": -4.132,
+        "clip": 671
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 4.061,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": 0.47,
+        "dy": -3.832,
+        "yaw": 0.102,
+        "clip": 24
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 7,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.295,
+      "height": 260.677
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.372,
+      "height": 145.846
+    },
+    "finalTilt": 0.234,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 140827,
+    "drive": false,
+    "profile": {
+      "seed": 140827,
+      "voltage": 12.127827255986631,
+      "load": 12.127827255986631,
+      "period": 12,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.33028095054905865,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 3.066,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -2.992,
+        "dy": -0.67,
+        "yaw": -0.037,
+        "clip": 2
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 141.384,
+        "nonFootMs": 33,
+        "ms": 1725,
+        "dx": -126.686,
+        "dy": -9.005,
+        "yaw": -1.653,
+        "clip": 1043
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.182,
+        "peakDrift": 48.48,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 42.7,
+        "dy": -20.259,
+        "yaw": -3.859,
+        "clip": 679
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.661,
+        "peakDrift": 18.291,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 7.731,
+        "dy": 2.936,
+        "yaw": -6.643,
+        "clip": 2766
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.611,
+        "peakDrift": 13.857,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 6.763,
+        "dy": -3.769,
+        "yaw": -3.197,
+        "clip": 1431
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.71,
+        "peakDrift": 23.645,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.638,
+        "dy": -2.276,
+        "yaw": -9.313,
+        "clip": 500
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 172.49,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 162.636,
+        "dy": -21.821,
+        "yaw": -6.129,
+        "clip": 505
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.966,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.387,
+        "dy": -3.716,
+        "yaw": 0.115,
+        "clip": 22
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": {
+      "stage": "rise",
+      "ms": 1331,
+      "phaseMs": 1331,
+      "pitch": 44.757,
+      "height": 162.249,
+      "geom": 24
+    },
+    "flightMs": 60,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 61.553,
+      "height": 257.359
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.185,
+      "height": 146.078
+    },
+    "finalTilt": 0.195,
+    "peak": 1.6,
+    "pass": false
+  },
+  {
+    "seed": 140827,
+    "drive": true,
+    "profile": {
+      "seed": 140827,
+      "voltage": 12.127827255986631,
+      "load": 12.127827255986631,
+      "period": 12,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.33028095054905865,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 113.037,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 113.033,
+        "dy": 0.954,
+        "yaw": 0.244,
+        "clip": 536
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 148.591,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -146.362,
+        "dy": -8.92,
+        "yaw": -0.527,
+        "clip": 1088
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 20.211,
+        "peakDrift": 108.593,
+        "nonFootMs": 54,
+        "ms": 700,
+        "dx": -106.138,
+        "dy": -22.962,
+        "yaw": -17.271,
+        "clip": 696
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 57.01,
+        "peakDrift": 122.453,
+        "nonFootMs": 136,
+        "ms": 201,
+        "dx": -119.804,
+        "dy": -25.33,
+        "yaw": 2.159,
+        "clip": 201
+      }
+    },
+    "loss": {
+      "stage": "walk",
+      "ms": 2460,
+      "phaseMs": 35,
+      "pitch": 87.683,
+      "height": 229.731,
+      "reason": "outside biped envelope"
+    },
+    "fall": {
+      "stage": "walk",
+      "ms": 2626,
+      "phaseMs": 201,
+      "pitch": 119.92,
+      "height": 204.867
+    },
+    "firstStrike": {
+      "stage": "catch",
+      "ms": 2351,
+      "phaseMs": 626,
+      "pitch": 73.911,
+      "height": 234.748,
+      "geom": 27
+    },
+    "flightMs": 28,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 62.105,
+      "height": 256.195
+    },
+    "peak": 1.6,
+    "pass": false
+  },
+  {
+    "seed": 854106,
+    "drive": false,
+    "profile": {
+      "seed": 854106,
+      "voltage": 10.993842594791204,
+      "load": 10.993842594791204,
+      "period": 13,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.3365043136454187,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 2.752,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -2.678,
+        "dy": -0.631,
+        "yaw": 0.004,
+        "clip": 4
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 143.904,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -134.851,
+        "dy": 1.146,
+        "yaw": 0.655,
+        "clip": 1102
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.815,
+        "peakDrift": 57.339,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 56.712,
+        "dy": 8.389,
+        "yaw": 10.211,
+        "clip": 633
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.744,
+        "peakDrift": 14.467,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": -0.02,
+        "dy": -6.801,
+        "yaw": -16.919,
+        "clip": 2724
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.427,
+        "peakDrift": 13.576,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": -0.509,
+        "dy": -2.742,
+        "yaw": -5.949,
+        "clip": 1465
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.135,
+        "peakDrift": 24.378,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 24.259,
+        "dy": -2.406,
+        "yaw": -8.117,
+        "clip": 515
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 144.46,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 142.321,
+        "dy": -15.557,
+        "yaw": -5.576,
+        "clip": 500
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 4.198,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -2.366,
+        "dy": -3.467,
+        "yaw": 0.034,
+        "clip": 20
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 37,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 60.063,
+      "height": 259.021
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.068,
+      "height": 145.744
+    },
+    "finalTilt": 0.201,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 854106,
+    "drive": true,
+    "profile": {
+      "seed": 854106,
+      "voltage": 10.993842594791204,
+      "load": 10.993842594791204,
+      "period": 13,
+      "latency": 2,
+      "rms": 0,
+      "gap": 0.3365043136454187,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 108.996,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 108.974,
+        "dy": 2.186,
+        "yaw": 0.586,
+        "clip": 595
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 144.429,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -140.177,
+        "dy": -7.688,
+        "yaw": 1.048,
+        "clip": 1163
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.802,
+        "peakDrift": 72.711,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 70.818,
+        "dy": 16.482,
+        "yaw": 21.734,
+        "clip": 658
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.159,
+        "peakDrift": 349.587,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 342.925,
+        "dy": -67.927,
+        "yaw": -19.524,
+        "clip": 2783
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.658,
+        "peakDrift": 43.649,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 42.573,
+        "dy": 0.704,
+        "yaw": 9.918,
+        "clip": 1472
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 2.317,
+        "peakDrift": 23.229,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 22.873,
+        "dy": -4.05,
+        "yaw": -10.456,
+        "clip": 518
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 135.901,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 131.043,
+        "dy": -13.4,
+        "yaw": -5.254,
+        "clip": 452
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 3.998,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -2.014,
+        "dy": -3.447,
+        "yaw": -0.053,
+        "clip": 11
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 2,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 59.071,
+      "height": 257.18
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.149,
+      "height": 145.774
+    },
+    "finalTilt": 0.198,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 401803,
+    "drive": false,
+    "profile": {
+      "seed": 401803,
+      "voltage": 12.411591700278223,
+      "load": 12.411591700278223,
+      "period": 7,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.4645293161203154,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 3.016,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": -2.867,
+        "dy": -0.934,
+        "yaw": 0.191,
+        "clip": 4
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 148.116,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -135.257,
+        "dy": 8.445,
+        "yaw": 1.34,
+        "clip": 1003
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 2.961,
+        "peakDrift": 58.442,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 57.782,
+        "dy": 8.761,
+        "yaw": 6.712,
+        "clip": 658
+      },
+      "hold": {
+        "begin": 2425,
+        "peakPitchErr": 1.819,
+        "peakDrift": 23.538,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 7.325,
+        "dy": 8.426,
+        "yaw": -26.203,
+        "clip": 2814
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 1.513,
+        "peakDrift": 19.932,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 3.709,
+        "dy": 4.524,
+        "yaw": -6.691,
+        "clip": 1501
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.793,
+        "peakDrift": 26.869,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 26.798,
+        "dy": -1.951,
+        "yaw": -4.814,
+        "clip": 514
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 146.655,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 145.894,
+        "dy": -8.624,
+        "yaw": -3.269,
+        "clip": 624
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 5.071,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -3.384,
+        "dy": -3.777,
+        "yaw": 0.262,
+        "clip": 25
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 56,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 59.904,
+      "height": 257.419
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.03,
+      "height": 145.816
+    },
+    "finalTilt": 0.22,
+    "peak": 1.6,
+    "pass": true
+  },
+  {
+    "seed": 401803,
+    "drive": true,
+    "profile": {
+      "seed": 401803,
+      "voltage": 12.411591700278223,
+      "load": 12.411591700278223,
+      "period": 7,
+      "latency": 4,
+      "rms": 0,
+      "gap": 0.4645293161203154,
+      "peak": 0
+    },
+    "phases": {
+      "approach": {
+        "begin": -1250,
+        "peakPitchErr": 0,
+        "peakDrift": 116.26,
+        "nonFootMs": 0,
+        "ms": 1250,
+        "dx": 116.259,
+        "dy": 0.568,
+        "yaw": 0.399,
+        "clip": 624
+      },
+      "rise": {
+        "begin": 0,
+        "peakPitchErr": 0,
+        "peakDrift": 145.144,
+        "nonFootMs": 0,
+        "ms": 1725,
+        "dx": -127.68,
+        "dy": -0.727,
+        "yaw": 2.415,
+        "clip": 1099
+      },
+      "catch": {
+        "begin": 1725,
+        "peakPitchErr": 3.821,
+        "peakDrift": 101.843,
+        "nonFootMs": 0,
+        "ms": 700,
+        "dx": 101.639,
+        "dy": 6.45,
+        "yaw": 3.451,
+        "clip": 674
+      },
+      "walk": {
+        "begin": 2425,
+        "peakPitchErr": 1.134,
+        "peakDrift": 358.745,
+        "nonFootMs": 0,
+        "ms": 3000,
+        "dx": 357.216,
+        "dy": -33.083,
+        "yaw": -0.673,
+        "clip": 2758
+      },
+      "stop": {
+        "begin": 5425,
+        "peakPitchErr": 2.595,
+        "peakDrift": 47.275,
+        "nonFootMs": 0,
+        "ms": 1600,
+        "dx": 42.553,
+        "dy": 3.633,
+        "yaw": -0.874,
+        "clip": 1517
+      },
+      "setDown": {
+        "begin": 7025,
+        "peakPitchErr": 1.845,
+        "peakDrift": 24.939,
+        "nonFootMs": 0,
+        "ms": 538,
+        "dx": 24.829,
+        "dy": -2.336,
+        "yaw": -7.658,
+        "clip": 509
+      },
+      "landing": {
+        "begin": 7563,
+        "peakPitchErr": 0,
+        "peakDrift": 136.271,
+        "nonFootMs": 0,
+        "ms": 899,
+        "dx": 130.668,
+        "dy": -8.67,
+        "yaw": -3.08,
+        "clip": 553
+      },
+      "settle": {
+        "begin": 8462,
+        "peakPitchErr": 0,
+        "peakDrift": 4.112,
+        "nonFootMs": 0,
+        "ms": 1000,
+        "dx": -1.957,
+        "dy": -3.616,
+        "yaw": 0.083,
+        "clip": 9
+      }
+    },
+    "loss": null,
+    "fall": null,
+    "firstStrike": null,
+    "flightMs": 63,
+    "rise": {
+      "stage": "rise",
+      "ms": 1725,
+      "phaseMs": 1725,
+      "pitch": 59.049,
+      "height": 257.446
+    },
+    "touchdown": {
+      "stage": "landing",
+      "ms": 8462,
+      "phaseMs": 899,
+      "pitch": 0.05,
+      "height": 145.715
+    },
+    "finalTilt": 0.195,
+    "peak": 1.6,
+    "pass": true
+  }
+]
