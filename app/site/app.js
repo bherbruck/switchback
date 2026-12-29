@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills / rails','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert stock chassis','I']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills / rails','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert on current terrain','I']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -102,7 +102,7 @@ function display(d){
   document.body.classList.toggle('fallen',d.fallen)
   put('rigName',d.rig?'Experimental roll hoops':'Stock chassis')
   put('recoveryTip',d.recovering?'Tap Stop or press Esc to cancel recovery.':d.stage==='Try again'?
-    (d.rig?'Try X again or press R to reset.':'Fully inverted? Press K for a new test with hoops, then X.'):
+    (d.rig?'Try X again or press R to reset.':'Press X to try again here or R to reset.'):
     'Press X or tap Self-right to try to stand up here.')
  }
  if(d.upright!==state.upright||d.fallen!==state.fallen){
@@ -189,6 +189,10 @@ async function connect(){
    if(data.version){
     URL.revokeObjectURL(src);version=data.version;ready=true;if(location.hash==='#hind')send('hind')
     if(location.hash==='#belly')send('bellyTest')
+    if(['#hill-roll','#rail-roll'].includes(location.hash)){
+      send('scene',location.hash==='#hill-roll'?3:4)
+      send('bellyTest')
+    }
     if(location.hash==='#roll')send('rollTest')
     if(location.hash==='#hoops')send('rig')
     if(location.hash==='#hills'||location.hash==='#rails'){

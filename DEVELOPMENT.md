@@ -1,3 +1,7 @@
+# Uneven-ground recovery
+
+See the [recovery guide](training-recovery/) for trajectory optimization, online previews and paired drop tests. From the app directory run `node terrain-recovery-test.mjs` to check every stock inversion fixture and interrupt the search, shift and retry. The original flat recovery and optional hoop experiment still use their separate controllers.
+
 # Terrain controller
 
 Use [the terrain training guide](training-terrain/) for the 1.589 kg robot, revised rim, terrain gait and inversion recovery. From app/, run node trail-test.mjs for the new demos. All earlier notes refer to prior revisions.

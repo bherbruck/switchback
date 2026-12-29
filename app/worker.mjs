@@ -15,7 +15,9 @@ function frame(now,events){
   carry+=rate*elapsed;
   const count=Math.floor(carry);
   carry-=count;
-  sim.tick(count);
+  // Keep cancel and pause responsive while the worker evaluates candidate rolls.
+  // Let playback slow down on busy devices. Physics still advances in 1 ms steps.
+  sim.tick(sim.recovery?.search?Math.min(count,16):count);
   const matrices=sim.matrices(),data={state:sim.state(),matrices,point:sim.center,rate,idle:sim.idle&&sim.steps>sim.pushUntil+750};
   if(lastScene!==sim.terrain)data.terrain=lastScene=sim.terrain;
   self.postMessage(data,[matrices.buffer]);
@@ -29,4 +31,3 @@ self.onmessage=async({data})=>{
     }else frame(data.now,data.events);
   }catch(e){self.postMessage({error:String(e?.stack||e)})}
 };
-

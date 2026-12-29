@@ -12,6 +12,12 @@ Switchback is a 12-servo inspection robot that can walk on four legs, hop onto i
 
 Both links start a two-leg run. Tap **Take over** or steer with the drive keys. Press **N** for a new layout and **Biped run** to replay it. Select the terrain again for the original course. The 1.589 kg model completed 30 of 32 hill trials and 31 of 32 random rail trials. Contact outside the rear feet occurred in 19 successful rail runs. Physical tests are still pending.
 
+## Try self-righting
+
+[Start upside down on hills](https://bherbruck.github.io/switchback/#hill-roll) · [Start on rails](https://bherbruck.github.io/switchback/#rail-roll) · [Training and drop tests](training-recovery/)
+
+Press **X** after the drop. On uneven ground, Switchback previews swings in a second MuJoCo state and can shuffle away from an obstacle before rolling. **X** also cancels. In a fresh set of 60 drops it recovered and stayed upright through a short drive 51 times, up from 2 on the earlier controller. Slalom gates still trap it. These are simulation results with full terrain information and compliant contacts.
+
 ## Manual driving
 
 Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn. Release the keys to balance, then tap **U** to land. The clock and robot keep moving through the transition.
@@ -25,7 +31,7 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | J | Kick sideways with 45 N for 50 ms |
 | X | Start or cancel self-righting |
 | Esc / Space | Stop recovery and return to manual control |
-| I | Drop the bare robot upside down |
+| I | Drop the bare robot upside down on this course |
 | K | Start a new inverted roll test with experimental hoops |
 | Shift | Precision drive |
 | T / Enter | Change terrain or run the four-leg demo |
@@ -67,7 +73,7 @@ The [24 randomized flat-ground trials](app/trial.json) completed the rise and la
 
 ## Build status
 
-**Simulation-tested prototype.** Both CAD and MuJoCo use a base mass of 1.589 kg. See the [22 bends](hardware/current/OSH-Cut-Bends.csv), [forming sequence](hardware/current/FORMING.md) and [optional scanner bridge](hardware/current/). The scanner is excluded from the browser tests. Confirm die support near rounded flange ends, screw engagement, power distribution, cable routing and thermal limits before building. Compliant contacts allow several millimeters of overlap in the recovery test. This controller uses simulator state and has never driven physical servos.
+**Simulation-tested prototype.** Both CAD and MuJoCo use a base mass of 1.589 kg. See the [22 bends](hardware/current/OSH-Cut-Bends.csv), [forming sequence](hardware/current/FORMING.md) and [optional scanner bridge](hardware/current/). The scanner is excluded from the browser tests. Confirm die support near rounded flange ends, screw engagement, power distribution, cable routing and thermal limits before building. The uneven-ground tests recorded up to 16.04 mm of overlap between collision shapes. This controller uses simulator state and has never driven physical servos.
 
 ## Tools and license
 

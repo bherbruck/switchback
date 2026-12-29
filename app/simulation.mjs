@@ -42,6 +42,10 @@ export class Simulation {
       // Explicit new test fixture only. Recovery never writes the free joint.
       const a=drop*(Math.PI-.2);
       d.qpos.set(rig?[0,.193*Math.sin(a),.184-.193*Math.cos(a),Math.cos(a/2),Math.sin(a/2),0,0]:[0,0,.377,0,1,0,0]);
+      if(!rig&&scene!==2){
+        // Release above the actual obstacles, outside the smooth launch patch.
+        d.qpos.set([[.52,0,.48],[0,0,.48],null,[.52,0,.48],[.43,0,.48],[.14,0,.62]][scene])
+      }
       this.recovery=new Recovery(this,true);
     }
     mj.mj_forward(M,d);
@@ -49,7 +53,7 @@ export class Simulation {
     this.idle=this.edge=this.paused=this.demo=false;
     this.turnWeight=this.turnspeed=this.speed=this.clipped=this.phase=this.steps=this.idleSince=this.pushUntil=0;
     this.stationary=10000;this.last=this.pending=null;this.input=this.request=neutral;
-    this.center=[.012,0,.095];this.peakTilt=0;
+    this.center=[.012+(drop?d.qpos[0]:0),0,.095];this.peakTilt=0;
     this.captureViews();
   }
   captureViews(){
@@ -80,7 +84,7 @@ export class Simulation {
 
     switch(op){
       case 'rig':this.reset(this.scene,0,!this.terrain.rig);break;
-      case 'bellyTest':this.reset(2,1,false);break;
+      case 'bellyTest':this.reset(this.scene,1,false);break;
       case 'rollTest':
         this.dropSide=value||-(this.dropSide||-1);
         this.reset(2,this.dropSide);break;
