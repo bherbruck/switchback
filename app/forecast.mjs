@@ -25,9 +25,8 @@ function restore(d,[t,q,v,w]){
   d.time=t;d.qpos.set(q);d.qvel.set(v);d.qacc_warmstart.set(w)
 }
 export function* predict(s,rec){
-  const {mj,M}=s,d=s.p.data,test={mj,M,d,clipped:0,steps:0}
+  const {mj,M,d}=s.preview(),test={mj,M,d,clipped:0,steps:0}
   const u=new Float64Array(12)
-  mj.mj_copyState(M,s.d,d,mj.mjtState.mjSTATE_INTEGRATION.value)
   for(let t=1;t<rec.settle;t++){
     rec.gather(t,u)
     d.xfrc_applied[7]=s.steps+t-1<s.pushUntil?45:0

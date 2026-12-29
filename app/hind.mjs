@@ -98,12 +98,11 @@ export class Hind {
   predict(sim){
     // Compare short launch continuations in the planner's private MuJoCo data.
     // The live state only receives the winning joint-target adjustment.
-    const {mj,M}=sim,d=sim.p.data
+    const {mj,M,d}=sim.preview()
     const i=(this.count-240)/(this.hills?16:40)
     if(this.best<(this.hills?.65:1.1))return
     const timings=this.hills?hillTimes:this.net===policy?[6,3,-3,0,-2,5,-5]:this.net===rigPolicy?[0,2,4,-2,-4,6,-6]:[0,2,-2,4,-4,7,-7]
     const p=timings[i]
-    mj.mj_copyState(M,sim.d,d,mj.mjtState.mjSTATE_INTEGRATION.value)
     const virtual={mj,M,d,toes:sim.toes,steps:0,clipped:0,input:[1,0,0,0],target:sim.target}
     const alt=new Hind(virtual,this.net)
     alt.rough=this.rough;alt.hills=this.hills;alt.plant=1000;alt.count=this.count;alt.pulse=p;alt.shadow=true

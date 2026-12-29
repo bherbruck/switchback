@@ -6,7 +6,17 @@ Switchback is a 12-servo inspection robot that can walk on four legs, hop onto i
 
 [![Switchback with 30 mm ball feet](docs/cover.png)](https://bherbruck.github.io/switchback/)
 
-## Try the new two-leg courses
+## Drive with servo variation
+
+[Try a simulated set of 12 motors](https://bherbruck.github.io/switchback/#motors) · [Training code, assumptions and paired tests](training-servo/)
+
+Press **M** to switch between standard and varied servos. Open the voltage readout to change sets. Each motor has its own play, friction and speed. The model also varies bus timing and supply voltage. The torque display shows load, and heating still needs bench measurements.
+
+Both four-leg controllers stayed upright in all 72 varied-motor tests. The new planner and retrained policy together improved walking turn rate by 10% and strafe speed by 17%. RMS body roll and pitch rate fell 3%, while average peak tilt rose from 3.48° to 3.60°. Slalom demo steering uses simulated localization.
+
+The two-leg and recovery results below use standard servos from earlier releases. None of six varied sets completed the full flat hop, drive and landing test or the bare inverted recovery test.
+
+## Try the two-leg courses
 
 [Random hills](https://bherbruck.github.io/switchback/#hills) · [Step rails](https://bherbruck.github.io/switchback/#rails) · [Training and test logs](training-terrain/)
 
@@ -16,7 +26,7 @@ Both links start a two-leg run. Tap **Take over** or steer with the drive keys. 
 
 [Start upside down on hills](https://bherbruck.github.io/switchback/#hill-roll) · [Start on rails](https://bherbruck.github.io/switchback/#rail-roll) · [Training and drop tests](training-recovery/)
 
-Press **X** after the drop. On uneven ground, Switchback previews swings in a second MuJoCo state and can shuffle away from an obstacle before rolling. **X** also cancels. In a fresh set of 60 drops it recovered and stayed upright through a short drive 51 times, up from 2 on the earlier controller. Slalom gates still trap it. These are simulation results with full terrain information and compliant contacts.
+Press **X** after the drop. On uneven ground, Switchback previews swings in a second MuJoCo state and can shuffle away from an obstacle before rolling. **X** also cancels. In a set of 60 drops it recovered and stayed upright through a short drive 51 times, up from 2 on the earlier controller. Slalom gates still trap it. These are simulation results with full terrain information and compliant contacts.
 
 ## Manual driving
 
@@ -33,6 +43,7 @@ Select **Flat**, hold **W**, then tap **U**. Keep walking and add **Q** to turn.
 | Esc / Space | Stop recovery and return to manual control |
 | I | Drop the bare robot upside down on this course |
 | K | Start a new inverted roll test with experimental hoops |
+| M | Toggle simulated servo variation and restart the course |
 | Shift | Precision drive |
 | T / Enter | Change terrain or run the four-leg demo |
 | P / R | Pause or reset |

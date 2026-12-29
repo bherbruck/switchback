@@ -1,3 +1,4 @@
+import {sample,createDrives} from './motors.mjs';
 import {Recovery} from './recovery.mjs';
 import {Hind} from './hind.mjs';
 import {world,clip} from './world.mjs';
@@ -14,21 +15,24 @@ function vec(){return new Float64Array(12)}
 function heading(q){return rad*Math.atan2(2*(q[3]*q[6]+q[4]*q[5]),1-2*(q[5]**2+q[6]**2))}
 function snapshot(p){return {delta:p.delta,poses:p.poses,k:p.k,prev:p.prev,height:p.height}}
 export class Simulation {
-  constructor(mj,scene=2,seed=427){
+  constructor(mj,scene=2,seed=427,{planner=Planner,motorSeed=0,substeps=4}={}){
+    this.Planner=planner;this.motorSeed=motorSeed;this.substeps=substeps;
     this.mj=mj;this.seed=seed;this.policy=this.trim=true;this.revision=0;
     this.target=vec();this.angle=vec();this.velocity=vec();this.adjusted=vec();
     this.gyro=new Float64Array(3);this.reset(scene);
   }
   dispose(){
-    if(this.M){this.p.dispose();this.d.delete();this.M.delete();this.M=null}
+    if(this.M){this.p.dispose();this.d.delete();if(this.M!==this.nominal)this.nominal.delete();this.M.delete();this.M=null}
   }
   reset(scene=this.scene,drop=0,rig=!!drop){
     this.trail=false;this.dispose();this.override=false;this.recovery=null;this.upright=false;this.hind=null;
-    Object.assign(this,world(this.mj,scene,this.seed,rig));
+    const profile=this.motorSeed?sample(this.motorSeed):null;
+    Object.assign(this,world(this.mj,scene,this.seed,rig,profile,this.substeps));
     const {M,d,mj}=this;this.scene=scene;this.revision++;
-    const p=this.p=new Planner(mj,M,scene);
+    const p=this.p=new this.Planner(mj,this.nominal,scene);
     this.toes=p.toes.map(t=>t.id);
     this.balance=new Balance(nets,scene);this.balance.on=this.policy;
+    this.filter=null;this.shaping=nets.shaping?.[this.scene===2?0:1];
     this.support=new Support(nets);this.support.trim=this.trim;
     d.qpos.set(p.initial);
     // The 30 mm feet retain their old centers. Raise the chassis 2 mm to clear the larger tread.
@@ -48,6 +52,7 @@ export class Simulation {
       }
       this.recovery=new Recovery(this,true);
     }
+    this.drives=profile?createDrives(this,profile,this.substeps):null;
     mj.mj_forward(M,d);
     this.size=Math.round(p.period*1000);this.recheck=p.quick?95:-1;
     this.idle=this.edge=this.paused=this.demo=false;
@@ -55,6 +60,19 @@ export class Simulation {
     this.stationary=10000;this.last=this.pending=null;this.input=this.request=neutral;
     this.center=[.012+(drop?d.qpos[0]:0),0,.095];this.peakTilt=0;
     this.captureViews();
+  }
+  // Forecast with nominal motors. The auxiliary shafts and delayed
+  // command queues remain in the live plant.
+  preview(){
+    const {mj,nominal:M,d:src}=this,d=this.p.data;
+    if(M===this.M)mj.mj_copyState(M,src,d,mj.mjtState.mjSTATE_INTEGRATION.value);
+    else{
+      mj.mj_resetData(M,d);d.time=src.time;
+      for(const field of ['qpos','qvel','qacc_warmstart','ctrl','xfrc_applied','qfrc_applied']){
+        d[field].set(src[field].subarray(0,d[field].length));
+      }
+    }
+    return {mj,M,d};
   }
   captureViews(){
     const d=this.d;
@@ -83,6 +101,15 @@ export class Simulation {
     if((this.upright||this.recovery)&&['policy','trim'].includes(op))return;
 
     switch(op){
+      case 'motors':
+        this.motorSeed=this.motorSeed?0:427;
+        this.reset(this.scene,0,this.terrain.rig);break;
+      case 'resample':
+        if(this.motorSeed){
+          this.motorSeed=1+((Math.imul(this.motorSeed,1664525)+1013904223)>>>0)%99999;
+          this.reset(this.scene,0,this.terrain.rig);
+        }
+        break;
       case 'rig':this.reset(this.scene,0,!this.terrain.rig);break;
       case 'bellyTest':this.reset(this.scene,1,false);break;
       case 'rollTest':
@@ -154,6 +181,20 @@ export class Simulation {
     }
     if(p.quick)this.turnWeight=Math.max(smooth(p.delta[2]/p.period/.45),smooth((p.delta[0]/p.period-110)/85));
   }
+  // Only the slalom demo uses simulated localization. Steer toward the
+  // center of each corridor with normal commands, preserving actuator limits.
+  slalom(row){
+    const leg=this.route.indexOf(row),[x,y]=row.cmd;
+    if(!x&&!y)return neutral;
+    const center=this.d.subtree_com,h=heading(this.d.qpos)/rad;
+    const turn=clip(-2.1*h,-.22,.22);
+    if(x){
+      const lane=leg===4?-.232:.232;
+      return [x,clip((lane-center[4])*10-2*h,-.26,.26),turn,0];
+    }
+    const lane=leg===1?0:leg===3?.71:1.43;
+    return [clip((lane-center[3])*4+.45*h*y,-.14,.14),y,turn,0];
+  }
   fallen(){
     this.trail=false;
     this.recovery=new Recovery(this);
@@ -162,8 +203,9 @@ export class Simulation {
   }
   resume(g){
     // Restart the gait planner only. Keep the body, contacts, clock and momentum.
-    this.p.dispose();this.p=new Planner(this.mj,this.M,this.scene);this.captureViews();
+    this.p.dispose();this.p=new this.Planner(this.mj,this.nominal,this.scene);this.captureViews();
     this.balance=new Balance(nets,this.scene);this.balance.on=this.policy;
+    this.filter=null;this.shaping=nets.shaping?.[this.scene===2?0:1];
     this.support=new Support(nets);this.support.trim=this.trim;
     this.phase=this.idleSince=this.turnWeight=this.stationary=0;
     this.pending=this.last=this.hind=this.recovery=null;this.upright=false;
@@ -212,7 +254,8 @@ export class Simulation {
     if(this.demo){
       if(this.steps>=this.end){this.demo=false;this.input=neutral;this.setInput(neutral)}
       else if(this.steps%10===0){
-        this.input=this.route.find(k=>this.steps<k.until).cmd;
+        const row=this.route.find(k=>this.steps<k.until);
+        this.input=this.scene===5?this.slalom(row):row.cmd;
         this.setInput(this.input);
       }
     }else if(i===0||i===this.recheck&&this.pending?.[2]){
@@ -229,7 +272,7 @@ export class Simulation {
     if((i===0||revised)&&!this.idle)this.plan(i,revised);
     const ix=Math.floor(i/5),t=(i%5)/5,row=this.cmd[ix],next=this.cmd[ix+1];
     const {views:v,target,adjusted,angle,velocity,gyro,support}=this;
-    const b=this.balance.step(v,this.steps,row,Math.abs(c[3])>.01||this.stationary>this.size*5.5,this.turnWeight);
+    const b=this.balance.step(this.drives?this.drives.feedback(v):v,this.steps,row,Math.abs(c[3])>.01||this.stationary>this.size*5.5,this.turnWeight);
     this.stationary=nonzero(c)||Math.abs(p.height-p.request_height)>.01?0:this.stationary+1;
     for(let k=0;k<12;k++){
       target[k]=(1-t)*row[k]+t*next[k]+b[k];
@@ -237,16 +280,23 @@ export class Simulation {
     }
     for(let k=0;k<3;k++)gyro[k]=v.sensordata[k+3];
     const trim=support.step(adjusted,angle,gyro,this.stationary>this.size*5.5);
+    // The fitted command filters smooth changes at support transfers.
+    if(!this.filter)this.filter=Float64Array.from(target)
     let clipped=false;
     for(let k=0;k<12;k++){
       target[k]+=trim[k];
+      const a=this.shaping?.[k%3]||0;
+      this.filter[k]+=(target[k]-this.filter[k])/(1+a)
+      if(this.policy&&a>0)target[k]=this.filter[k]
+      if(this.drives)continue;
       const rate=v.qvel[joint[k]-1],torque=30*(target[k]-angle[k])-.5*rate;
       const limit=clip(2.94*(1-Math.abs(rate)/4.712389),0,1.6);
       v.ctrl[k]=clip(torque,rate<0?-limit:-1.6,rate>0?limit:1.6);
       if(Math.abs(torque-v.ctrl[k])>1e-6)clipped=true;
     }
+    if(this.drives)clipped=this.drives.step(target);
+    else this.mj.mj_step(this.M,this.d);
     if(clipped)this.clipped++;
-    this.mj.mj_step(this.M,this.d);
     if(this.steps%10===0){
       for(let k=0;k<12;k++){angle[k]=v.qpos[joint[k]];velocity[k]=v.qvel[joint[k]-1]}
       for(let k=0;k<3;k++)gyro[k]=v.sensordata[k+3];
@@ -301,7 +351,7 @@ export class Simulation {
     const q=this.views.qpos;
     const g=this.hind,ct=this.upright||this.recovery?this.footContacts():null;
     const stage=this.recovery?.stage||g?.stage||'Manual';
-    return {trail:this.trail,rig:this.terrain.rig,fallen:!!this.recovery,recovering:!!this.recovery?.active,want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
+    return {motors:this.drives?.state||null,trail:this.trail,rig:this.terrain.rig,fallen:!!this.recovery,recovering:!!this.recovery?.active,want:!!g?.want,upright:this.upright,lift:this.upright?this.hind.lift:0,stage,travel:g?.travel||0,scene:this.scene,seed:this.seed,revision:this.revision,t:this.steps*.001,demo:this.demo,end:this.end*.001,
       paused:this.paused,edge:this.edge,cmd:this.input,policy:this.policy,trim:this.trim,contact:ct||Array.from(this.support.prob),
       loaded:ct||Array.from(this.support.loaded),heading:g?g.heading*rad:heading(q),height:this.d.site_xpos[2]*1000,
       tilt:2*rad*Math.asin(Math.min(1,Math.hypot(q[4],q[5]))),yaw:this.turnspeed,speed:this.speed,clip:this.clipped};

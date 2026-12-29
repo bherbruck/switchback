@@ -35,7 +35,7 @@ const keyNames=['Q','W','E','A','S','D'], hints=['Turn left','Forward','Turn rig
 keyNames.forEach((k,i)=>id('drive').insertAdjacentHTML('beforeend','<button data-key="'+k+'" title="'+hints[i]+'" aria-label="'+hints[i]+'">'+icon(['undo-2','arrow-up','redo-2','arrow-left','arrow-down','arrow-right'][i])+k+'</button>'))
 const feet=['FL','FR','RL','RR']
 for(let f of feet)id('feet').insertAdjacentHTML('beforeend','<div class="foot" id="'+f+'">'+f+'<span><i></i></span></div>')
-for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills / rails','T N'],['Learned policy or trim','B G'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert on current terrain','I']])
+for(let [name,keys] of [['Drive and strafe','W A S D'],['Turn','Q E'],['Lower or raise','C F'],['Precision speed','Shift'],['Stop','Space'],['Hop up or down','U'],['Play or exit demo','Enter'],['Pause or reset','P R'],['Cycle view or recenter','V Home'],['Cycle terrain or shuffle hills / rails','T N'],['Learned policy or trim','B G'],['Servo variation','M'],['Kick sideways','J'],['Self-right or cancel','X'],['Stop recovery','Esc'],['Roll test with hoops','K'],['Invert on current terrain','I']])
  id('bindings').insertAdjacentHTML('beforeend','<div>'+name+'<span class="space"></span>'+keys.split(' ').map(k=>'<kbd>'+k+'</kbd>').join('')+'</div>')
 const canvas=id('scene'),chart=id('chart'),plot=chart.getContext('2d')
 let state={},samples=[],lastTime=-1,msgTimer,keys=new Set(),pointers=new Map(),oldCommand=''
@@ -75,7 +75,35 @@ function setIcon(el,ic,label,show=false){
  el.innerHTML=icon(ic)+(show?'<span>'+label+'</span>':'')
  el.setAttribute('aria-label',label);el.title=label
 }
+const servoProfile=id('servoProfile')
+function showServos(m){
+ const active=!!m
+ const visible=!servoProfile.hidden
+ if(visible!==active){
+  servoProfile.hidden=!active
+  id('servoSwitch').setAttribute('aria-checked',String(active))
+  if(!active){
+   servoProfile.open=false
+   for(const k of ['sampleId','supplyRest','meanPlay','period','latency','supply','torque','rms'])put(k,'')
+  }
+ }
+ if(!m)return
+ const fmt=(value,unit,n=2)=>Number.isFinite(value)?value.toFixed(n)+unit:'—'
+ put('sampleId','#'+m.seed)
+ put('supplyRest',fmt(m.voltage,' V'))
+ put('meanPlay',fmt(m.gap,'°'))
+ put('period',fmt(m.period,' ms',0))
+ put('latency',fmt(m.latency,' ms',0))
+ put('supply',fmt(m.load,' V'))
+ put('torque',fmt(m.peak,' N·m'))
+ put('rms',fmt(m.rms,' N·m RMS'))
+ id('rms').classList.toggle('high',m.rms>.98)
+}
+document.addEventListener('pointerdown',e=>{
+ if(servoProfile.open&&!servoProfile.contains(e.target))servoProfile.open=false
+})
 function display(d){
+ showServos(d.motors)
  if(state.scene!==d.scene||state.seed!==d.seed){
   document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.scene===d.scene)))
   const rail=d.scene===4
@@ -172,7 +200,7 @@ function unpack(idName){
  return data
 }
 function error(e){
- failed=true;worker?.terminate();id('splash').hidden=false
+ failed=true;showServos(null);worker?.terminate();id('splash').hidden=false
  $('#splash div').hidden=true
  $('#splash span').textContent='Unable to run the simulator. '+String(e?.message||e).split('\n')[0].slice(0,220)
  put('health','Stopped');id('connection').classList.remove('ok')
@@ -194,6 +222,7 @@ async function connect(){
       send('bellyTest')
     }
     if(location.hash==='#roll')send('rollTest')
+    if(location.hash==='#motors')send('motors')
     if(location.hash==='#hoops')send('rig')
     if(location.hash==='#hills'||location.hash==='#rails'){
       send('scene',location.hash==='#hills'?3:4)
@@ -271,13 +300,14 @@ function action(a){
  if((state.upright||state.fallen)&&['policy','trim'].includes(a))return
  if((a==='hind'||a==='recover')&&state.fallen)a=state.recovering?'stop':'recover'
 
- if(['trail','demo','pause','reset','stop','next','shuffle','bellyTest','rollTest','rig'].includes(a))clear()
+ if(['trail','demo','pause','reset','stop','next','shuffle','bellyTest','rollTest','rig','motors','resample'].includes(a))clear()
  if(a==='push'&&(state.paused||state.edge)){flash('Resume motion before kicking');return}
  send(a)
  if(a==='push')flash('Kick · 45 N · 50 ms',750)
  if(a==='bellyTest')flash('Inverted · Stock chassis',1250)
  if(a==='rollTest')flash('Roll hoops · Tap Self-right',1250)
  if(a==='recover'||a==='reset')flash('')
+ if(a==='motors')flash(state.motors?'Standard servos':'Servo simulation · Hops and recovery can fail',2200)
  if(a==='rig')flash(state.rig?'Stock chassis':'Experimental roll hoops',1400)
  if(a==='stop')flash(state.fallen?'Manual control':'Stopping',800)
 }
@@ -315,9 +345,10 @@ window.onkeydown=e=>{
  if(e.repeat){if(k===' '||e.key.startsWith('Arrow'))e.preventDefault();return}
  if([...keyNames,'SHIFT','C','F'].includes(k)){e.preventDefault();keys.add(k);inputs();return}
  if(k==='H')id('help').click()
- if(k==='ESCAPE')action('stop')
+ if(k==='ESCAPE'){servoProfile.open=false;action('stop')}
+ if((k==='ENTER'||k===' ')&&(e.target.id==='servoSwitch'||servoProfile.contains(e.target))&&e.target.matches(':focus-visible'))return
  if(/^[1-6]$/.test(k))$('[data-scene="'+(k-1)+'"]').click()
- let op={X:'recover',I:'bellyTest',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
+ let op={M:'motors',X:'recover',I:'bellyTest',K:'rollTest',U:'hind',T:'next',P:'pause',R:'reset',B:'policy',G:'trim',J:'push',N:'shuffle',ENTER:'demo',' ':'stop',HOME:'home',V:'view'}[k]
  if(op){e.preventDefault();action(op)}
 }
 window.onkeyup=e=>{keys.delete(key(e));inputs()}

@@ -2,6 +2,11 @@ import {clip} from './world.mjs'
 export const joint=[7,8,9,10,11,12,13,14,15,16,17,18]
 
 export function servoStep(sim,u){
+  if(sim.drives){
+    if(sim.drives.step(u))sim.clipped++
+    sim.steps++
+    return
+  }
   const {d,mj,M}=sim
   const q=d.qpos,v=d.qvel,ctrl=d.ctrl
   let clipped=false

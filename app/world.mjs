@@ -1,5 +1,6 @@
 // The six original MJCFs include the exact initial height fields.
 // New seeds use the same multiscale Gaussian surface and smooth centre patch.
+import {splitXML} from './motors.mjs'
 import hoops from './hoops.json' with {type:'json'};
 import worlds from './worlds.json' with {type:'json'};
 export const clip=(x,a,b)=>Math.min(b,Math.max(a,x));
@@ -56,18 +57,20 @@ export function course(scene,seed){
   }
   return {xml,blocks}
 }
-export function world(mj,scene,seed,rig=false){
+export function world(mj,scene,seed,rig=false,variation=null,sub=4){
   const def=worlds[scene];
   let {xml,blocks}=course(scene,seed);
   if(rig){
     const tubes=hoops.map(line=>'<geom type="capsule" fromto="'+line.join(' ')+'" size=".004" density="1150"/>').join('');
     xml=xml.replace('<geom name="hull"','<body name="RollHoops">'+tubes+'</body><geom name="hull"');
   }
-  const M=mj.MjModel.from_xml_string(xml),d=new mj.MjData(M);
+  const nominal=mj.MjModel.from_xml_string(xml)
+  const M=variation?mj.MjModel.from_xml_string(splitXML(xml,variation,sub)):nominal
+  const d=new mj.MjData(M),extra=variation?12:0
   // A fixed foot still has a CAD mesh and a collision body but no passive joint.
   // 7 floating base coordinates + 12 motor angles, no ankle state.
-  if(M.nq!==19||M.nv!==18||M.nu!==12||M.nbody!==(rig?19:18)){
-    d.delete();M.delete();
+  if(M.nq!==19+extra||M.nv!==18+extra||M.nu!==12||M.nbody!==(rig?19:18)+extra){
+    d.delete();M.delete();if(nominal!==M)nominal.delete();
     throw Error("Unexpected Switchback fixed-foot model layout.");
   }
   const side=M.nhfield?M.hfield_nrow[0]:0, grade=scene===1?-Math.tan(Math.PI/15):0;
@@ -95,5 +98,5 @@ export function world(mj,scene,seed,rig=false){
   }
   let end=0;
   const route=def.route.map(([seconds,...cmd])=>({until:end+=Math.round(seconds*1000),cmd}));
-  return {M,d,terrain,matrices,end,route};
+  return {M,nominal,d,terrain,matrices,end,route};
 }

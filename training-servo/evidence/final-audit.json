@@ -1,0 +1,7086 @@
+{
+  "runtime": {
+    "node": "v22.18.0",
+    "mujoco": "4.2.0"
+  },
+  "hashes": {
+    "planner.mjs": "d887ad505752ce3b0db0c1090b001fb112b2f37080c7eddab15dd0622672aec0",
+    "simulation.mjs": "624c2c93a31dd47644b8dae5f024ed48a60c53676cdc0dc81ca1f5b7bcb353ca",
+    "servo.mjs": "e2596c48b6f593be6b0d99f179b6baa34e7b84aae993eb331de1026fc84d1046",
+    "world.mjs": "f121a22e4f46cf294840c7b7a596fec9065cb7cb331ee10723468c23f75df9f7",
+    "worlds.json": "395cab88c0e34e98d1cb3852e2d6400bfc594e7dbdaa0730ee7a66f53a04fd17",
+    "policies.mjs": "01fa413edf4a1b97417f22ba146265bfc27bfdccb854b4c5ed3dd340077434eb",
+    "nets.json": "2aad48285a2a2859b2705685893ee52255e1a3f1092bc73a2e75160e0469ed4a"
+  },
+  "baselineHashes": {
+    "planner.mjs": "4440006c22fb07b41d1884cbf5b3d0af141efac45cae9943de064d7a66988800",
+    "simulation.mjs": "638ad55eae816f0d79dcf468389efdc680458c1fd7755aacd1f09470f0c4a360",
+    "servo.mjs": "997c7b681ca78b90b4b821aa5d5f3bf4e6a1a4587937b404ff674674bf8e6ee7",
+    "world.mjs": "c9f5382933386b0c402f8b4de5be78c2c82fc641a140ce4cb49618f5bca581e2",
+    "worlds.json": "395cab88c0e34e98d1cb3852e2d6400bfc594e7dbdaa0730ee7a66f53a04fd17",
+    "policies.mjs": "01fa413edf4a1b97417f22ba146265bfc27bfdccb854b4c5ed3dd340077434eb",
+    "nets.json": "230f0a43744625027ad34f79e0e9e7aab672835fc3a000ef1da7111a0990c2af"
+  },
+  "routes": [
+    [
+      "straight",
+      2,
+      427,
+      [
+        [
+          6000,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "steer",
+      2,
+      427,
+      [
+        [
+          1100,
+          1,
+          0,
+          0
+        ],
+        [
+          2300,
+          1,
+          0,
+          1
+        ],
+        [
+          2500,
+          1,
+          0,
+          -1
+        ],
+        [
+          1300,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "lateral",
+      2,
+      427,
+      [
+        [
+          2500,
+          0,
+          1,
+          0
+        ],
+        [
+          2500,
+          0,
+          -1,
+          0
+        ],
+        [
+          1800,
+          -1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "mixed",
+      2,
+      427,
+      [
+        [
+          1800,
+          1,
+          1,
+          0
+        ],
+        [
+          1900,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1750,
+          0,
+          1,
+          1
+        ],
+        [
+          2100,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    ],
+    [
+      "ripples",
+      0,
+      427,
+      [
+        [
+          5800,
+          1,
+          0,
+          0
+        ],
+        [
+          1700,
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    [
+      "bank",
+      1,
+      427,
+      [
+        [
+          3400,
+          1,
+          0,
+          0
+        ],
+        [
+          1800,
+          0,
+          1,
+          0
+        ],
+        [
+          1700,
+          1,
+          0,
+          -1
+        ]
+      ]
+    ],
+    [
+      "hills",
+      3,
+      427,
+      [
+        [
+          3600,
+          1,
+          0,
+          0
+        ],
+        [
+          1850,
+          1,
+          0,
+          1
+        ],
+        [
+          1800,
+          1,
+          0,
+          -1
+        ]
+      ]
+    ],
+    [
+      "hills2",
+      3,
+      51193,
+      [
+        [
+          5800,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    [
+      "rails",
+      4,
+      427,
+      [
+        [
+          7400,
+          1,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "overview": [
+    {
+      "name": "straight",
+      "fail": null,
+      "now": {
+        "forwardMmS": 168.4123125,
+        "lateralMmS": -0.7104511,
+        "yawDegS": -0.4751713,
+        "verticalRmsMmS": 10.6803671,
+        "tiltPeakDeg": 0.8774982,
+        "pitchRollRmsRadS": 0.1069349,
+        "gyroDeltaRmsRadS": 0.0088106,
+        "slipMeanMmS": 4.572394,
+        "slipRmsMmS": 15.6690566,
+        "pathMeanMm": 1.5794842,
+        "driftMeanMm": 5.7828487,
+        "stanceMeanMs": 346.8974359,
+        "peakNm": 0.6114065,
+        "maxRmsNm": 0.3185538,
+        "maxOverMs": 0,
+        "kneePeakNm": 0.6114065,
+        "kneeMaxRmsNm": 0.2714399,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": 0.0083328,
+        "maxRmsAngleErrorDeg": 1.7392408,
+        "peakMotorRadS": 4.3541955,
+        "peakPoweredRadS": 4.3541955,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9638747
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 1.6173167,
+        "lateralMmS": -0.5959074,
+        "yawDegS": 0.012228,
+        "verticalRmsMmS": -0.1995418,
+        "tiltPeakDeg": -0.1047369,
+        "pitchRollRmsRadS": 0.0019733,
+        "gyroDeltaRmsRadS": -0.0003925,
+        "slipMeanMmS": -0.7958332,
+        "slipRmsMmS": -2.9977166,
+        "pathMeanMm": -0.034785,
+        "driftMeanMm": -0.1992663,
+        "stanceMeanMs": -21.7136752,
+        "peakNm": -0.0666816,
+        "maxRmsNm": 0.0043043,
+        "maxOverMs": 0,
+        "kneePeakNm": -0.0666816,
+        "kneeMaxRmsNm": -0.0017267,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": -0.0017706,
+        "maxRmsAngleErrorDeg": 0.0109287,
+        "peakMotorRadS": -0.0465749,
+        "peakPoweredRadS": -0.0465749,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.0138104
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 1.8468094,
+          "forwardStdMmS": 0.5305313,
+          "lateralMmS": -0.6945084,
+          "yawDegS": 0.0062664
+        }
+      ]
+    },
+    {
+      "name": "steer",
+      "fail": null,
+      "now": {
+        "forwardMmS": 106.3675134,
+        "lateralMmS": -0.0234159,
+        "yawDegS": -2.0097729,
+        "verticalRmsMmS": 9.3129208,
+        "tiltPeakDeg": 0.9867056,
+        "pitchRollRmsRadS": 0.1163084,
+        "gyroDeltaRmsRadS": 0.0105881,
+        "slipMeanMmS": 6.5435586,
+        "slipRmsMmS": 23.2496835,
+        "pathMeanMm": 1.6142145,
+        "driftMeanMm": 4.5953103,
+        "stanceMeanMs": 349.7659574,
+        "peakNm": 1.0823342,
+        "maxRmsNm": 0.3241628,
+        "maxOverMs": 12,
+        "kneePeakNm": 0.6324378,
+        "kneeMaxRmsNm": 0.2568135,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 12,
+        "maxRmsTorqueDeltaNm": 0.0193283,
+        "maxRmsAngleErrorDeg": 1.5128946,
+        "peakMotorRadS": 4.3384134,
+        "peakPoweredRadS": 4.3384134,
+        "clippedMs": 0,
+        "anyOverMs": 12,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9611676
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 1.1928671,
+        "lateralMmS": -0.2968821,
+        "yawDegS": -0.1542204,
+        "verticalRmsMmS": 0.235058,
+        "tiltPeakDeg": -0.1474575,
+        "pitchRollRmsRadS": -0.0088252,
+        "gyroDeltaRmsRadS": -0.0008315,
+        "slipMeanMmS": -1.4374033,
+        "slipRmsMmS": -2.9814925,
+        "pathMeanMm": -0.1591515,
+        "driftMeanMm": 0.2940154,
+        "stanceMeanMs": 22.6459574,
+        "peakNm": 0.2046676,
+        "maxRmsNm": 0.0053072,
+        "maxOverMs": 12,
+        "kneePeakNm": -0.0201428,
+        "kneeMaxRmsNm": -0.001793,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 12,
+        "maxRmsTorqueDeltaNm": 0.0040687,
+        "maxRmsAngleErrorDeg": 0.0717643,
+        "peakMotorRadS": -0.0443434,
+        "peakPoweredRadS": -0.0443434,
+        "clippedMs": 0,
+        "anyOverMs": 12,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.0036103
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": -0.0854211,
+          "forwardStdMmS": -1.7590212,
+          "lateralMmS": -0.9964641,
+          "yawDegS": 0.1630006
+        },
+        {
+          "forwardMmS": 1.1182673,
+          "forwardStdMmS": 0.3152992,
+          "lateralMmS": 0.7782023,
+          "yawDegS": 3.0948561
+        },
+        {
+          "forwardMmS": 1.2386859,
+          "forwardStdMmS": 1.4870338,
+          "lateralMmS": -1.1967654,
+          "yawDegS": -3.2802871
+        },
+        {
+          "forwardMmS": 1.9552928,
+          "forwardStdMmS": -0.8942314,
+          "lateralMmS": -1.0731974,
+          "yawDegS": 0.1633511
+        }
+      ]
+    },
+    {
+      "name": "lateral",
+      "fail": null,
+      "now": {
+        "forwardMmS": -17.404836,
+        "lateralMmS": 3.9825733,
+        "yawDegS": -0.0854226,
+        "verticalRmsMmS": 7.7103313,
+        "tiltPeakDeg": 1.2237378,
+        "pitchRollRmsRadS": 0.1298703,
+        "gyroDeltaRmsRadS": 0.0102641,
+        "slipMeanMmS": 6.4938062,
+        "slipRmsMmS": 28.8281309,
+        "pathMeanMm": 1.4477746,
+        "driftMeanMm": 2.5258444,
+        "stanceMeanMs": 316.7083333,
+        "peakNm": 1.0274206,
+        "maxRmsNm": 0.3199094,
+        "maxOverMs": 13,
+        "kneePeakNm": 1.0274206,
+        "kneeMaxRmsNm": 0.2501914,
+        "kneeMaxOverMs": 13,
+        "maxContinuousOverMs": 13,
+        "maxRmsTorqueDeltaNm": 0.0435125,
+        "maxRmsAngleErrorDeg": 1.1059935,
+        "peakMotorRadS": 3.938326,
+        "peakPoweredRadS": 2.9309003,
+        "clippedMs": 0,
+        "anyOverMs": 13,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9681024
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 1.1752589,
+        "lateralMmS": 1.2878792,
+        "yawDegS": -0.0159709,
+        "verticalRmsMmS": 1.3414775,
+        "tiltPeakDeg": 0.302208,
+        "pitchRollRmsRadS": 0.0317666,
+        "gyroDeltaRmsRadS": 0.0019151,
+        "slipMeanMmS": 2.160799,
+        "slipRmsMmS": 14.4712483,
+        "pathMeanMm": 0.2353694,
+        "driftMeanMm": 0.3409146,
+        "stanceMeanMs": 16.9683333,
+        "peakNm": 0.2254052,
+        "maxRmsNm": -0.0029118,
+        "maxOverMs": 13,
+        "kneePeakNm": 0.4889596,
+        "kneeMaxRmsNm": 0.0084422,
+        "kneeMaxOverMs": 13,
+        "maxContinuousOverMs": 13,
+        "maxRmsTorqueDeltaNm": 0.0279389,
+        "maxRmsAngleErrorDeg": 0.073352,
+        "peakMotorRadS": 1.0642749,
+        "peakPoweredRadS": 0.0568492,
+        "clippedMs": 0,
+        "anyOverMs": 13,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": -0.0023388
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 0.087513,
+          "forwardStdMmS": 0.8714859,
+          "lateralMmS": 11.3346933,
+          "yawDegS": -0.1955586
+        },
+        {
+          "forwardMmS": -0.1691474,
+          "forwardStdMmS": -2.5391164,
+          "lateralMmS": -4.2444719,
+          "yawDegS": 0.1476909
+        },
+        {
+          "forwardMmS": 5.1496536,
+          "forwardStdMmS": 11.8225511,
+          "lateralMmS": -4.0013677,
+          "yawDegS": 0.0172613
+        }
+      ]
+    },
+    {
+      "name": "mixed",
+      "fail": null,
+      "now": {
+        "forwardMmS": 23.8757443,
+        "lateralMmS": 5.4904715,
+        "yawDegS": -2.8394333,
+        "verticalRmsMmS": 8.3235709,
+        "tiltPeakDeg": 1.1098481,
+        "pitchRollRmsRadS": 0.1388374,
+        "gyroDeltaRmsRadS": 0.0101677,
+        "slipMeanMmS": 5.8468029,
+        "slipRmsMmS": 19.4373059,
+        "pathMeanMm": 1.5406428,
+        "driftMeanMm": 2.9979738,
+        "stanceMeanMs": 326.8627451,
+        "peakNm": 0.9325422,
+        "maxRmsNm": 0.3183284,
+        "maxOverMs": 0,
+        "kneePeakNm": 0.9197752,
+        "kneeMaxRmsNm": 0.2517244,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": 0.0192796,
+        "maxRmsAngleErrorDeg": 1.3992463,
+        "peakMotorRadS": 3.9388892,
+        "peakPoweredRadS": 3.9388892,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9642479
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 0.14879,
+        "lateralMmS": 1.7749641,
+        "yawDegS": -0.1019134,
+        "verticalRmsMmS": -0.207171,
+        "tiltPeakDeg": -0.1006685,
+        "pitchRollRmsRadS": -0.0055004,
+        "gyroDeltaRmsRadS": -0.0006273,
+        "slipMeanMmS": 0.0410568,
+        "slipRmsMmS": 0.9713002,
+        "pathMeanMm": -0.0903794,
+        "driftMeanMm": 0.0822571,
+        "stanceMeanMs": 22.3091737,
+        "peakNm": -0.0448413,
+        "maxRmsNm": 0.0026468,
+        "maxOverMs": 0,
+        "kneePeakNm": -0.0576083,
+        "kneeMaxRmsNm": 0.0042071,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": -0.0072755,
+        "maxRmsAngleErrorDeg": -0.019171,
+        "peakMotorRadS": 0.0314083,
+        "peakPoweredRadS": 0.0314083,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.0017075
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": -0.5121183,
+          "forwardStdMmS": 0.9294068,
+          "lateralMmS": 7.2524692,
+          "yawDegS": -0.0219888
+        },
+        {
+          "forwardMmS": 0.656074,
+          "forwardStdMmS": 1.5520225,
+          "lateralMmS": 0.2657481,
+          "yawDegS": 0.1957365
+        },
+        {
+          "forwardMmS": 0.107563,
+          "forwardStdMmS": -4.5817091,
+          "lateralMmS": 0.8651494,
+          "yawDegS": -0.3838852
+        },
+        {
+          "forwardMmS": 0.8081575,
+          "forwardStdMmS": -1.2501279,
+          "lateralMmS": -1.0185894,
+          "yawDegS": -0.206513
+        }
+      ]
+    },
+    {
+      "name": "ripples",
+      "fail": null,
+      "now": {
+        "forwardMmS": 101.7133129,
+        "lateralMmS": 0.1703612,
+        "yawDegS": 2.5053677,
+        "verticalRmsMmS": 21.1009943,
+        "tiltPeakDeg": 3.1349825,
+        "pitchRollRmsRadS": 0.274294,
+        "gyroDeltaRmsRadS": 0.0253732,
+        "slipMeanMmS": 26.214688,
+        "slipRmsMmS": 71.1032705,
+        "pathMeanMm": 3.2496482,
+        "driftMeanMm": 3.4795965,
+        "stanceMeanMs": 232.4109589,
+        "peakNm": 1.4791999,
+        "maxRmsNm": 0.2957605,
+        "maxOverMs": 66,
+        "kneePeakNm": 0.9913558,
+        "kneeMaxRmsNm": 0.2957605,
+        "kneeMaxOverMs": 9,
+        "maxContinuousOverMs": 34,
+        "maxRmsTorqueDeltaNm": 0.0352963,
+        "maxRmsAngleErrorDeg": 1.4105503,
+        "peakMotorRadS": 3.8831661,
+        "peakPoweredRadS": 3.8831661,
+        "clippedMs": 0,
+        "anyOverMs": 175,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9314528
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 2.7859441,
+        "lateralMmS": 0.0579876,
+        "yawDegS": 0.2067811,
+        "verticalRmsMmS": -1.2250523,
+        "tiltPeakDeg": 0.1565447,
+        "pitchRollRmsRadS": -0.0125179,
+        "gyroDeltaRmsRadS": -0.0005972,
+        "slipMeanMmS": -1.0345358,
+        "slipRmsMmS": 2.9197895,
+        "pathMeanMm": -0.1979927,
+        "driftMeanMm": 0.0978013,
+        "stanceMeanMs": 10.6346431,
+        "peakNm": -0.1208001,
+        "maxRmsNm": -0.0058591,
+        "maxOverMs": -39,
+        "kneePeakNm": -0.2233145,
+        "kneeMaxRmsNm": -0.0058591,
+        "kneeMaxOverMs": -34,
+        "maxContinuousOverMs": -11,
+        "maxRmsTorqueDeltaNm": -0.0069593,
+        "maxRmsAngleErrorDeg": -0.0240875,
+        "peakMotorRadS": 0.1080942,
+        "peakPoweredRadS": 0.1080942,
+        "clippedMs": -36,
+        "anyOverMs": -56,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.002477
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 2.526842,
+          "forwardStdMmS": -6.5225008,
+          "lateralMmS": 0.0350817,
+          "yawDegS": 0.0532349
+        },
+        {
+          "forwardMmS": 5.266111,
+          "forwardStdMmS": -12.2407225,
+          "lateralMmS": 2.1151886,
+          "yawDegS": 1.267947
+        }
+      ]
+    },
+    {
+      "name": "bank",
+      "fail": null,
+      "now": {
+        "forwardMmS": 52.4287681,
+        "lateralMmS": 22.595462,
+        "yawDegS": -0.8859108,
+        "verticalRmsMmS": 15.0633225,
+        "tiltPeakDeg": 12.6328593,
+        "pitchRollRmsRadS": 0.3666225,
+        "gyroDeltaRmsRadS": 0.0208079,
+        "slipMeanMmS": 29.4128919,
+        "slipRmsMmS": 70.6467703,
+        "pathMeanMm": 4.7639098,
+        "driftMeanMm": 4.1055481,
+        "stanceMeanMs": 246.9571429,
+        "peakNm": 1.5410996,
+        "maxRmsNm": 0.4206578,
+        "maxOverMs": 310,
+        "kneePeakNm": 0.7923998,
+        "kneeMaxRmsNm": 0.309098,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 39,
+        "maxRmsTorqueDeltaNm": 0.0523631,
+        "maxRmsAngleErrorDeg": 1.4125744,
+        "peakMotorRadS": 3.932238,
+        "peakPoweredRadS": 3.932238,
+        "clippedMs": 0,
+        "anyOverMs": 412,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.932231
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 0.7514187,
+        "lateralMmS": -0.0463954,
+        "yawDegS": -0.0863696,
+        "verticalRmsMmS": -1.454616,
+        "tiltPeakDeg": -0.0832994,
+        "pitchRollRmsRadS": -0.0248344,
+        "gyroDeltaRmsRadS": -0.0007197,
+        "slipMeanMmS": 2.2133239,
+        "slipRmsMmS": 10.0827609,
+        "pathMeanMm": -0.2261005,
+        "driftMeanMm": -0.0792121,
+        "stanceMeanMs": 14.7438096,
+        "peakNm": -0.0589004,
+        "maxRmsNm": -0.0157285,
+        "maxOverMs": -25,
+        "kneePeakNm": -0.0160993,
+        "kneeMaxRmsNm": 0.0053859,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": -10,
+        "maxRmsTorqueDeltaNm": 0.0112366,
+        "maxRmsAngleErrorDeg": -0.0198674,
+        "peakMotorRadS": -0.3263867,
+        "peakPoweredRadS": -0.3263867,
+        "clippedMs": -63,
+        "anyOverMs": -18,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": -0.0010249
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 1.4048499,
+          "forwardStdMmS": -4.7282834,
+          "lateralMmS": -1.1866093,
+          "yawDegS": -0.2740354
+        },
+        {
+          "forwardMmS": 0.4843632,
+          "forwardStdMmS": -3.1304867,
+          "lateralMmS": 0.3099634,
+          "yawDegS": 0.147184
+        },
+        {
+          "forwardMmS": 0.8389234,
+          "forwardStdMmS": -1.398081,
+          "lateralMmS": -0.4741996,
+          "yawDegS": 0.3465093
+        }
+      ]
+    },
+    {
+      "name": "hills",
+      "fail": null,
+      "now": {
+        "forwardMmS": 65.9218424,
+        "lateralMmS": -0.8331476,
+        "yawDegS": 1.08708,
+        "verticalRmsMmS": 12.4122467,
+        "tiltPeakDeg": 2.6943516,
+        "pitchRollRmsRadS": 0.1869198,
+        "gyroDeltaRmsRadS": 0.0129155,
+        "slipMeanMmS": 6.1432977,
+        "slipRmsMmS": 19.3967336,
+        "pathMeanMm": 1.8827809,
+        "driftMeanMm": 2.7100821,
+        "stanceMeanMs": 335.4901961,
+        "peakNm": 1.0260218,
+        "maxRmsNm": 0.3041755,
+        "maxOverMs": 11,
+        "kneePeakNm": 0.7268579,
+        "kneeMaxRmsNm": 0.2634155,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 11,
+        "maxRmsTorqueDeltaNm": 0.0179064,
+        "maxRmsAngleErrorDeg": 1.1850476,
+        "peakMotorRadS": 3.1402147,
+        "peakPoweredRadS": 3.1402147,
+        "clippedMs": 0,
+        "anyOverMs": 11,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9653628
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 1.8914443,
+        "lateralMmS": 0.3412288,
+        "yawDegS": 0.153994,
+        "verticalRmsMmS": -0.5175867,
+        "tiltPeakDeg": -0.3541675,
+        "pitchRollRmsRadS": -0.0490317,
+        "gyroDeltaRmsRadS": -0.0026468,
+        "slipMeanMmS": -2.3996527,
+        "slipRmsMmS": -5.6711785,
+        "pathMeanMm": -0.376264,
+        "driftMeanMm": 0.0834759,
+        "stanceMeanMs": 33.379085,
+        "peakNm": -0.5739782,
+        "maxRmsNm": 0.0100508,
+        "maxOverMs": -20,
+        "kneePeakNm": -0.0159399,
+        "kneeMaxRmsNm": -0.0095865,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": -20,
+        "maxRmsTorqueDeltaNm": -0.0050999,
+        "maxRmsAngleErrorDeg": -0.0653534,
+        "peakMotorRadS": -0.9217424,
+        "peakPoweredRadS": -0.9217424,
+        "clippedMs": -3,
+        "anyOverMs": -20,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": -0.0015366
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 1.6867681,
+          "forwardStdMmS": -2.8654118,
+          "lateralMmS": 0.4970867,
+          "yawDegS": 0.3775738
+        },
+        {
+          "forwardMmS": 4.3553808,
+          "forwardStdMmS": -19.4542274,
+          "lateralMmS": 0.167805,
+          "yawDegS": 0.0714385
+        },
+        {
+          "forwardMmS": 1.233675,
+          "forwardStdMmS": 2.9758743,
+          "lateralMmS": -0.673635,
+          "yawDegS": 0.1260268
+        }
+      ]
+    },
+    {
+      "name": "hills2",
+      "fail": null,
+      "now": {
+        "forwardMmS": 89.168046,
+        "lateralMmS": -0.7481496,
+        "yawDegS": 0.0371222,
+        "verticalRmsMmS": 12.9307217,
+        "tiltPeakDeg": 3.2907446,
+        "pitchRollRmsRadS": 0.2097823,
+        "gyroDeltaRmsRadS": 0.0140616,
+        "slipMeanMmS": 7.689384,
+        "slipRmsMmS": 24.8458316,
+        "pathMeanMm": 1.942149,
+        "driftMeanMm": 3.2529407,
+        "stanceMeanMs": 329.7435897,
+        "peakNm": 0.8351442,
+        "maxRmsNm": 0.2988639,
+        "maxOverMs": 0,
+        "kneePeakNm": 0.7440002,
+        "kneeMaxRmsNm": 0.276045,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": 0.0163326,
+        "maxRmsAngleErrorDeg": 1.2237312,
+        "peakMotorRadS": 3.613063,
+        "peakPoweredRadS": 3.613063,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9694253
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 2.3311428,
+        "lateralMmS": 1.2002832,
+        "yawDegS": 0.3045552,
+        "verticalRmsMmS": -0.5689577,
+        "tiltPeakDeg": 1.0873157,
+        "pitchRollRmsRadS": -0.0296825,
+        "gyroDeltaRmsRadS": -0.0036572,
+        "slipMeanMmS": -2.4695454,
+        "slipRmsMmS": -4.3824392,
+        "pathMeanMm": -0.8690685,
+        "driftMeanMm": -0.2593055,
+        "stanceMeanMs": 18.0324786,
+        "peakNm": -0.1829955,
+        "maxRmsNm": 0.0026375,
+        "maxOverMs": -9,
+        "kneePeakNm": -0.1400086,
+        "kneeMaxRmsNm": -0.0042022,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": -9,
+        "maxRmsTorqueDeltaNm": -0.0077426,
+        "maxRmsAngleErrorDeg": -0.0568686,
+        "peakMotorRadS": 0.0222553,
+        "peakPoweredRadS": 0.0222553,
+        "clippedMs": 0,
+        "anyOverMs": -9,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.0016543
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 2.5738,
+          "forwardStdMmS": -1.8083081,
+          "lateralMmS": 1.2264827,
+          "yawDegS": 0.3424321
+        }
+      ]
+    },
+    {
+      "name": "rails",
+      "fail": null,
+      "now": {
+        "forwardMmS": 76.701784,
+        "lateralMmS": 0.4095247,
+        "yawDegS": -0.0650722,
+        "verticalRmsMmS": 10.8520155,
+        "tiltPeakDeg": 1.8764634,
+        "pitchRollRmsRadS": 0.2003742,
+        "gyroDeltaRmsRadS": 0.0123943,
+        "slipMeanMmS": 5.8831,
+        "slipRmsMmS": 16.7355065,
+        "pathMeanMm": 2.218845,
+        "driftMeanMm": 3.458826,
+        "stanceMeanMs": 381.6304348,
+        "peakNm": 0.7210016,
+        "maxRmsNm": 0.3012833,
+        "maxOverMs": 0,
+        "kneePeakNm": 0.7131141,
+        "kneeMaxRmsNm": 0.2656684,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": 0,
+        "maxRmsTorqueDeltaNm": 0.007116,
+        "maxRmsAngleErrorDeg": 1.3634223,
+        "peakMotorRadS": 3.417336,
+        "peakPoweredRadS": 3.417336,
+        "clippedMs": 0,
+        "anyOverMs": 0,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.9781655
+      },
+      "baselineFail": null,
+      "delta": {
+        "forwardMmS": 4.4965154,
+        "lateralMmS": 0.6311419,
+        "yawDegS": -0.2272457,
+        "verticalRmsMmS": -9.3616651,
+        "tiltPeakDeg": -1.1159505,
+        "pitchRollRmsRadS": -0.2013223,
+        "gyroDeltaRmsRadS": -0.0096995,
+        "slipMeanMmS": -8.0968655,
+        "slipRmsMmS": -15.7347941,
+        "pathMeanMm": -1.9199613,
+        "driftMeanMm": 0.5156371,
+        "stanceMeanMs": 80.8804348,
+        "peakNm": -0.8789984,
+        "maxRmsNm": 0.0060871,
+        "maxOverMs": -195,
+        "kneePeakNm": -0.2107794,
+        "kneeMaxRmsNm": -0.022584,
+        "kneeMaxOverMs": 0,
+        "maxContinuousOverMs": -48,
+        "maxRmsTorqueDeltaNm": -0.0199726,
+        "maxRmsAngleErrorDeg": -0.1140278,
+        "peakMotorRadS": -1.0334366,
+        "peakPoweredRadS": -1.0334366,
+        "clippedMs": -147,
+        "anyOverMs": -387,
+        "otherGroundMs": 0,
+        "airMs": 0,
+        "supportF1": 0.005016
+      },
+      "steadyDelta": [
+        {
+          "forwardMmS": 5.0225652,
+          "forwardStdMmS": -30.0857918,
+          "lateralMmS": 0.718049,
+          "yawDegS": -0.2532238
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "straight",
+      "scene": 2,
+      "seed": 427,
+      "elapsed": 6000,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 0,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 14178,
+      "stanceCount": 39,
+      "stanceMs": {
+        "mean": 346.8974359,
+        "rms": 383.5606795,
+        "std": 163.6489042,
+        "peak": 706
+      },
+      "slip": {
+        "mean": 4.572394,
+        "rms": 15.6690566,
+        "std": 14.9870794,
+        "peak": 370.7635084
+      },
+      "path": {
+        "mean": 1.5794842,
+        "rms": 1.6922712,
+        "std": 0.6074631,
+        "peak": 2.8644842
+      },
+      "drift": {
+        "mean": 5.7828487,
+        "rms": 6.366422,
+        "std": 2.6627037,
+        "peak": 8.4426755
+      },
+      "tilt": {
+        "mean": 0.2984667,
+        "rms": 0.3425783,
+        "std": 0.1681593,
+        "peak": 0.8774982
+      },
+      "pitchRollRate": {
+        "mean": 0.057214,
+        "rms": 0.1069349,
+        "std": 0.0903418,
+        "peak": 0.5861224
+      },
+      "rate": {
+        "mean": 0.0643912,
+        "rms": 0.1208843,
+        "std": 0.1023073,
+        "peak": 0.69931
+      },
+      "gyroDelta": {
+        "mean": 0.0035143,
+        "rms": 0.0088106,
+        "std": 0.0080794,
+        "peak": 0.0894677
+      },
+      "forward": {
+        "mean": 168.4123125,
+        "rms": 181.1496796,
+        "std": 66.7270518,
+        "peak": 285.5069503
+      },
+      "lateral": {
+        "mean": -0.7104511,
+        "rms": 10.3809412,
+        "std": 10.3566017,
+        "peak": 46.3687089
+      },
+      "yaw": {
+        "mean": -0.4751713,
+        "rms": 3.2119744,
+        "std": 3.1766322,
+        "peak": 21.7736439
+      },
+      "vertical": {
+        "mean": -0.460895,
+        "rms": 10.6803671,
+        "std": 10.6704178,
+        "peak": 22.2166726
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 6000,
+          "all": {
+            "forward": {
+              "mean": 168.4123125,
+              "rms": 181.1496796,
+              "std": 66.7270518,
+              "peak": 285.5069503
+            },
+            "lateral": {
+              "mean": -0.7104511,
+              "rms": 10.3809412,
+              "std": 10.3566017,
+              "peak": 46.3687089
+            },
+            "yaw": {
+              "mean": -0.4751713,
+              "rms": 3.2119744,
+              "std": 3.1766322,
+              "peak": 21.7736439
+            },
+            "vertical": {
+              "mean": -0.460895,
+              "rms": 10.6803671,
+              "std": 10.6704178,
+              "peak": 22.2166726
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 188.5395853,
+              "rms": 192.9923008,
+              "std": 41.2171439,
+              "peak": 285.5069503
+            },
+            "lateral": {
+              "mean": -0.7597618,
+              "rms": 11.0496827,
+              "std": 11.0235317,
+              "peak": 46.3687089
+            },
+            "yaw": {
+              "mean": -0.5470548,
+              "rms": 3.4066442,
+              "std": 3.362433,
+              "peak": 21.7736439
+            },
+            "vertical": {
+              "mean": -0.6499623,
+              "rms": 11.3195163,
+              "std": 11.3008406,
+              "peak": 22.2166726
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.2007636,
+            "rms": 0.3185538,
+            "std": 0.2473266,
+            "peak": 0.5295182
+          },
+          "velocity": {
+            "mean": 0.0000267,
+            "rms": 0.0288608,
+            "std": 0.0288608,
+            "peak": 0.1470843
+          },
+          "powered": {
+            "mean": -0.0015648,
+            "rms": 0.0283494,
+            "std": 0.0283062,
+            "peak": 0.1462388
+          },
+          "error": {
+            "mean": -0.3834048,
+            "rms": 0.6083424,
+            "std": 0.4723148,
+            "peak": 0.977139
+          },
+          "slew": {
+            "mean": 0.0000453,
+            "rms": 0.0040031,
+            "std": 0.0040029,
+            "peak": 0.0393244
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0067884,
+            "rms": 0.0599386,
+            "std": 0.059553,
+            "peak": 0.1622172
+          },
+          "velocity": {
+            "mean": -0.0320577,
+            "rms": 1.6072092,
+            "std": 1.6068894,
+            "peak": 4.1052634
+          },
+          "powered": {
+            "mean": -0.1453355,
+            "rms": 1.7719762,
+            "std": 1.766006,
+            "peak": 4.1052634
+          },
+          "error": {
+            "mean": -0.0176479,
+            "rms": 1.6213967,
+            "std": 1.6213007,
+            "peak": 4.1556409
+          },
+          "slew": {
+            "mean": -0.000012,
+            "rms": 0.0047203,
+            "std": 0.0047203,
+            "peak": 0.0746151
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1708362,
+            "rms": 0.2565398,
+            "std": 0.1913836,
+            "peak": 0.4099982
+          },
+          "velocity": {
+            "mean": -0.0247406,
+            "rms": 1.3773063,
+            "std": 1.377084,
+            "peak": 3.479168
+          },
+          "powered": {
+            "mean": -0.0047501,
+            "rms": 1.5011756,
+            "std": 1.5011681,
+            "peak": 3.479168
+          },
+          "error": {
+            "mean": 0.3026475,
+            "rms": 1.5493193,
+            "std": 1.5194719,
+            "peak": 3.6133105
+          },
+          "slew": {
+            "mean": -0.0000083,
+            "rms": 0.0064656,
+            "std": 0.0064656,
+            "peak": 0.1570475
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1545863,
+            "rms": 0.2670526,
+            "std": 0.2177618,
+            "peak": 0.4615297
+          },
+          "velocity": {
+            "mean": -0.0000631,
+            "rms": 0.0707525,
+            "std": 0.0707524,
+            "peak": 0.4543317
+          },
+          "powered": {
+            "mean": 0.0136597,
+            "rms": 0.0892335,
+            "std": 0.0881818,
+            "peak": 0.4543317
+          },
+          "error": {
+            "mean": 0.2951778,
+            "rms": 0.5196376,
+            "std": 0.4276602,
+            "peak": 0.9212233
+          },
+          "slew": {
+            "mean": 0.0000409,
+            "rms": 0.004547,
+            "std": 0.0045468,
+            "peak": 0.0397077
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0393966,
+            "rms": 0.116978,
+            "std": 0.1101443,
+            "peak": 0.5095846
+          },
+          "velocity": {
+            "mean": 0.0148801,
+            "rms": 1.6455375,
+            "std": 1.6454702,
+            "peak": 4.1795508
+          },
+          "powered": {
+            "mean": -0.0749678,
+            "rms": 1.8290383,
+            "std": 1.8275013,
+            "peak": 4.1795508
+          },
+          "error": {
+            "mean": 0.0894513,
+            "rms": 1.7075048,
+            "std": 1.7051602,
+            "peak": 4.2342345
+          },
+          "slew": {
+            "mean": -0.0000027,
+            "rms": 0.005356,
+            "std": 0.005356,
+            "peak": 0.0894285
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1822646,
+            "rms": 0.2714399,
+            "std": 0.2011448,
+            "peak": 0.6114065
+          },
+          "velocity": {
+            "mean": -0.0037407,
+            "rms": 1.3359268,
+            "std": 1.3359216,
+            "peak": 3.3333526
+          },
+          "powered": {
+            "mean": 0.0525033,
+            "rms": 1.4745914,
+            "std": 1.4736564,
+            "peak": 3.3333526
+          },
+          "error": {
+            "mean": 0.3445277,
+            "rms": 1.5189369,
+            "std": 1.4793478,
+            "peak": 3.4650443
+          },
+          "slew": {
+            "mean": 0.0000358,
+            "rms": 0.005264,
+            "std": 0.0052638,
+            "peak": 0.0931981
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.185173,
+            "rms": 0.3013804,
+            "std": 0.2377838,
+            "peak": 0.497126
+          },
+          "velocity": {
+            "mean": -0.0001003,
+            "rms": 0.0366361,
+            "std": 0.036636,
+            "peak": 0.1873807
+          },
+          "powered": {
+            "mean": -0.0063751,
+            "rms": 0.0482898,
+            "std": 0.0478671,
+            "peak": 0.1873807
+          },
+          "error": {
+            "mean": -0.3537502,
+            "rms": 0.5845162,
+            "std": 0.4653172,
+            "peak": 0.9778204
+          },
+          "slew": {
+            "mean": -0.0000435,
+            "rms": 0.0036401,
+            "std": 0.0036398,
+            "peak": 0.0178183
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0343682,
+            "rms": 0.0961774,
+            "std": 0.0898272,
+            "peak": 0.3193152
+          },
+          "velocity": {
+            "mean": 0.0148916,
+            "rms": 1.6731382,
+            "std": 1.673072,
+            "peak": 4.2879504
+          },
+          "powered": {
+            "mean": 0.0206821,
+            "rms": 1.7822062,
+            "std": 1.7820862,
+            "peak": 4.2879504
+          },
+          "error": {
+            "mean": 0.0798589,
+            "rms": 1.7384171,
+            "std": 1.7365819,
+            "peak": 4.3455159
+          },
+          "slew": {
+            "mean": -0.0000014,
+            "rms": 0.0045955,
+            "std": 0.0045955,
+            "peak": 0.0657704
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1752654,
+            "rms": 0.2575204,
+            "std": 0.1886765,
+            "peak": 0.469248
+          },
+          "velocity": {
+            "mean": -0.004003,
+            "rms": 1.3860536,
+            "std": 1.3860478,
+            "peak": 3.4272535
+          },
+          "powered": {
+            "mean": 0.0604084,
+            "rms": 1.5409636,
+            "std": 1.5397791,
+            "peak": 3.4272535
+          },
+          "error": {
+            "mean": 0.3309097,
+            "rms": 1.539755,
+            "std": 1.5037766,
+            "peak": 3.5582528
+          },
+          "slew": {
+            "mean": 0.0000374,
+            "rms": 0.0048006,
+            "std": 0.0048004,
+            "peak": 0.0765757
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.2002127,
+            "rms": 0.303353,
+            "std": 0.2278989,
+            "peak": 0.4874621
+          },
+          "velocity": {
+            "mean": 0.0000649,
+            "rms": 0.0273126,
+            "std": 0.0273125,
+            "peak": 0.1191383
+          },
+          "powered": {
+            "mean": 0.0072339,
+            "rms": 0.0321369,
+            "std": 0.0313121,
+            "peak": 0.111885
+          },
+          "error": {
+            "mean": 0.3824401,
+            "rms": 0.5857714,
+            "std": 0.4436977,
+            "peak": 0.9684503
+          },
+          "slew": {
+            "mean": -0.000045,
+            "rms": 0.003334,
+            "std": 0.0033337,
+            "peak": 0.0200725
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.0188685,
+            "rms": 0.0713469,
+            "std": 0.0688067,
+            "peak": 0.4401994
+          },
+          "velocity": {
+            "mean": -0.0386062,
+            "rms": 1.7270321,
+            "std": 1.7266005,
+            "peak": 4.3541955
+          },
+          "powered": {
+            "mean": -0.4393144,
+            "rms": 2.0752911,
+            "std": 2.0282593,
+            "peak": 4.3541955
+          },
+          "error": {
+            "mean": -0.0729024,
+            "rms": 1.7392408,
+            "std": 1.7377123,
+            "peak": 4.4107659
+          },
+          "slew": {
+            "mean": -0.0000142,
+            "rms": 0.0083328,
+            "std": 0.0083328,
+            "peak": 0.1984757
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1647067,
+            "rms": 0.2463411,
+            "std": 0.183182,
+            "peak": 0.3866018
+          },
+          "velocity": {
+            "mean": -0.0138069,
+            "rms": 1.402137,
+            "std": 1.402069,
+            "peak": 3.3974672
+          },
+          "powered": {
+            "mean": 0.053617,
+            "rms": 1.5915129,
+            "std": 1.5906095,
+            "peak": 3.3974672
+          },
+          "error": {
+            "mean": 0.3013821,
+            "rms": 1.5443156,
+            "std": 1.5146219,
+            "peak": 3.4821983
+          },
+          "slew": {
+            "mean": -0.0000073,
+            "rms": 0.0055501,
+            "std": 0.0055501,
+            "peak": 0.1268497
+          }
+        }
+      ],
+      "worstOver": "FLR",
+      "worstRms": "FLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "FRK",
+      "support": {
+        "tp": 13821,
+        "fp": 679,
+        "tn": 9143,
+        "fn": 357,
+        "precision": 0.9531724,
+        "recall": 0.9748201,
+        "f1": 0.9638747
+      }
+    },
+    {
+      "name": "steer",
+      "scene": 2,
+      "seed": 427,
+      "elapsed": 7200,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 12,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 16831,
+      "stanceCount": 47,
+      "stanceMs": {
+        "mean": 349.7659574,
+        "rms": 379.9214084,
+        "std": 148.3376271,
+        "peak": 706
+      },
+      "slip": {
+        "mean": 6.5435586,
+        "rms": 23.2496835,
+        "std": 22.3098549,
+        "peak": 505.3735275
+      },
+      "path": {
+        "mean": 1.6142145,
+        "rms": 1.7513815,
+        "std": 0.6794474,
+        "peak": 3.1700591
+      },
+      "drift": {
+        "mean": 4.5953103,
+        "rms": 5.1372384,
+        "std": 2.2965936,
+        "peak": 8.5458608
+      },
+      "tilt": {
+        "mean": 0.3026721,
+        "rms": 0.3468472,
+        "std": 0.1693889,
+        "peak": 0.9867056
+      },
+      "pitchRollRate": {
+        "mean": 0.0669011,
+        "rms": 0.1163084,
+        "std": 0.0951415,
+        "peak": 0.6859625
+      },
+      "rate": {
+        "mean": 0.4082863,
+        "rms": 0.4888854,
+        "std": 0.2689074,
+        "peak": 0.960711
+      },
+      "gyroDelta": {
+        "mean": 0.0056231,
+        "rms": 0.0105881,
+        "std": 0.0089715,
+        "peak": 0.1000075
+      },
+      "forward": {
+        "mean": 106.3675134,
+        "rms": 119.0336762,
+        "std": 53.4319021,
+        "peak": 282.0745752
+      },
+      "lateral": {
+        "mean": -0.0234159,
+        "rms": 13.350095,
+        "std": 13.3500745,
+        "peak": 66.7134664
+      },
+      "yaw": {
+        "mean": -2.0097729,
+        "rms": 27.2061643,
+        "std": 27.1318299,
+        "peak": 49.9263114
+      },
+      "vertical": {
+        "mean": -0.1340938,
+        "rms": 9.3129208,
+        "std": 9.3119554,
+        "peak": 38.1553667
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 1100,
+          "all": {
+            "forward": {
+              "mean": 58.0425568,
+              "rms": 82.4704504,
+              "std": 58.5870018,
+              "peak": 228.2125131
+            },
+            "lateral": {
+              "mean": 0.3457306,
+              "rms": 9.5280952,
+              "std": 9.5218207,
+              "peak": 41.7776748
+            },
+            "yaw": {
+              "mean": -0.3635128,
+              "rms": 2.6330597,
+              "std": 2.6078462,
+              "peak": 16.4261052
+            },
+            "vertical": {
+              "mean": 0.5348555,
+              "rms": 6.2546157,
+              "std": 6.231705,
+              "peak": 21.7634403
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 123.4450303,
+              "rms": 132.3622959,
+              "std": 47.7608823,
+              "peak": 228.2125131
+            },
+            "lateral": {
+              "mean": 1.8693168,
+              "rms": 16.4126022,
+              "std": 16.3058016,
+              "peak": 41.7776748
+            },
+            "yaw": {
+              "mean": -1.2024979,
+              "rms": 4.3599,
+              "std": 4.1907908,
+              "peak": 16.4261052
+            },
+            "vertical": {
+              "mean": -0.1674025,
+              "rms": 9.4568042,
+              "std": 9.4553224,
+              "peak": 21.7634403
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            1
+          ],
+          "ms": 2300,
+          "all": {
+            "forward": {
+              "mean": 109.5210539,
+              "rms": 117.1948519,
+              "std": 41.710575,
+              "peak": 243.0004949
+            },
+            "lateral": {
+              "mean": 0.6548155,
+              "rms": 16.2993169,
+              "std": 16.2861582,
+              "peak": 66.7134664
+            },
+            "yaw": {
+              "mean": 27.3633882,
+              "rms": 30.6390869,
+              "std": 13.7839992,
+              "peak": 49.9263114
+            },
+            "vertical": {
+              "mean": -0.7569778,
+              "rms": 9.7289039,
+              "std": 9.6994101,
+              "peak": 30.3129178
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 89.5992036,
+              "rms": 92.9384995,
+              "std": 24.6890138,
+              "peak": 161.6029751
+            },
+            "lateral": {
+              "mean": 1.3493662,
+              "rms": 17.4765296,
+              "std": 17.4243593,
+              "peak": 66.7134664
+            },
+            "yaw": {
+              "mean": 34.9304968,
+              "rms": 35.2252829,
+              "std": 4.5476309,
+              "peak": 49.9263114
+            },
+            "vertical": {
+              "mean": -0.931311,
+              "rms": 9.393131,
+              "std": 9.3468481,
+              "peak": 30.3129178
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            -1
+          ],
+          "ms": 2500,
+          "all": {
+            "forward": {
+              "mean": 92.3754844,
+              "rms": 94.5633572,
+              "std": 20.2237089,
+              "peak": 154.5171596
+            },
+            "lateral": {
+              "mean": -0.5087667,
+              "rms": 13.2913821,
+              "std": 13.2816413,
+              "peak": 57.8635156
+            },
+            "yaw": {
+              "mean": -25.3932593,
+              "rms": 33.3196653,
+              "std": 21.5727253,
+              "peak": 46.1335141
+            },
+            "vertical": {
+              "mean": 0.6428752,
+              "rms": 9.3725243,
+              "std": 9.3504504,
+              "peak": 38.1553667
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 92.7220073,
+              "rms": 95.0376002,
+              "std": 20.8512544,
+              "peak": 154.5171596
+            },
+            "lateral": {
+              "mean": 0.453156,
+              "rms": 13.6084884,
+              "std": 13.6009414,
+              "peak": 57.8635156
+            },
+            "yaw": {
+              "mean": -35.2375833,
+              "rms": 35.3739226,
+              "std": 3.10276,
+              "peak": 46.1335141
+            },
+            "vertical": {
+              "mean": 0.7241512,
+              "rms": 9.4056231,
+              "std": 9.377705,
+              "peak": 38.1553667
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 1300,
+          "all": {
+            "forward": {
+              "mean": 168.5862682,
+              "rms": 176.7009099,
+              "std": 52.9328037,
+              "peak": 282.0745752
+            },
+            "lateral": {
+              "mean": -0.6023513,
+              "rms": 10.02571,
+              "std": 10.0075988,
+              "peak": 40.8367128
+            },
+            "yaw": {
+              "mean": -10.4024194,
+              "rms": 17.2538246,
+              "std": 13.7653236,
+              "peak": 37.3575249
+            },
+            "vertical": {
+              "mean": -1.0922733,
+              "rms": 10.5290139,
+              "std": 10.4722047,
+              "peak": 19.5066361
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 200.8806753,
+              "rms": 204.2242218,
+              "std": 36.8033568,
+              "peak": 282.0745752
+            },
+            "lateral": {
+              "mean": 0.0310232,
+              "rms": 12.0212763,
+              "std": 12.0212362,
+              "peak": 40.8367128
+            },
+            "yaw": {
+              "mean": -0.4384181,
+              "rms": 3.8637864,
+              "std": 3.8388325,
+              "peak": 19.4353781
+            },
+            "vertical": {
+              "mean": -1.9556479,
+              "rms": 12.0412486,
+              "std": 11.8813765,
+              "peak": 19.5066361
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.2038219,
+            "rms": 0.3241628,
+            "std": 0.2520678,
+            "peak": 0.899751
+          },
+          "velocity": {
+            "mean": -0.000298,
+            "rms": 0.5270806,
+            "std": 0.5270805,
+            "peak": 1.2845945
+          },
+          "powered": {
+            "mean": -0.0671263,
+            "rms": 0.592049,
+            "std": 0.5882313,
+            "peak": 1.2845945
+          },
+          "error": {
+            "mean": -0.3895557,
+            "rms": 0.8203031,
+            "std": 0.7219027,
+            "peak": 1.9240298
+          },
+          "slew": {
+            "mean": 0.0000372,
+            "rms": 0.0057831,
+            "std": 0.0057829,
+            "peak": 0.073972
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0124202,
+            "rms": 0.0856633,
+            "std": 0.0847581,
+            "peak": 0.8411379
+          },
+          "velocity": {
+            "mean": 0.0261526,
+            "rms": 1.0385841,
+            "std": 1.0382548,
+            "peak": 4.0827947
+          },
+          "powered": {
+            "mean": -0.077694,
+            "rms": 1.2056074,
+            "std": 1.2031013,
+            "peak": 4.0827947
+          },
+          "error": {
+            "mean": 0.0486949,
+            "rms": 1.0664821,
+            "std": 1.0653699,
+            "peak": 4.1428776
+          },
+          "slew": {
+            "mean": 0.0000098,
+            "rms": 0.0087237,
+            "std": 0.0087237,
+            "peak": 0.3259713
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1754423,
+            "rms": 0.2568135,
+            "std": 0.1875451,
+            "peak": 0.4906971
+          },
+          "velocity": {
+            "mean": 0.0155987,
+            "rms": 1.2441687,
+            "std": 1.2440709,
+            "peak": 4.3158086
+          },
+          "powered": {
+            "mean": 0.151789,
+            "rms": 1.3725012,
+            "std": 1.364082,
+            "peak": 4.3158086
+          },
+          "error": {
+            "mean": 0.3499657,
+            "rms": 1.4303432,
+            "std": 1.386869,
+            "peak": 4.3986378
+          },
+          "slew": {
+            "mean": -0.0000161,
+            "rms": 0.0159239,
+            "std": 0.0159239,
+            "peak": 0.1982277
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1480961,
+            "rms": 0.269164,
+            "std": 0.2247595,
+            "peak": 0.7852289
+          },
+          "velocity": {
+            "mean": -0.0002551,
+            "rms": 0.5514683,
+            "std": 0.5514683,
+            "peak": 1.3082664
+          },
+          "powered": {
+            "mean": 0.0553963,
+            "rms": 0.6323428,
+            "std": 0.6299116,
+            "peak": 1.3082664
+          },
+          "error": {
+            "mean": 0.282599,
+            "rms": 0.7841457,
+            "std": 0.7314522,
+            "peak": 1.7029717
+          },
+          "slew": {
+            "mean": 0.0000322,
+            "rms": 0.006364,
+            "std": 0.006364,
+            "peak": 0.0911605
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 12,
+          "longestMs": 12,
+          "torque": {
+            "mean": 0.0192964,
+            "rms": 0.1143665,
+            "std": 0.1127269,
+            "peak": 1.0823342
+          },
+          "velocity": {
+            "mean": -0.022744,
+            "rms": 1.1602184,
+            "std": 1.1599955,
+            "peak": 4.1744455
+          },
+          "powered": {
+            "mean": -0.13992,
+            "rms": 1.3438654,
+            "std": 1.3365615,
+            "peak": 4.1744455
+          },
+          "error": {
+            "mean": 0.0151345,
+            "rms": 1.2109305,
+            "std": 1.2108359,
+            "peak": 4.2236307
+          },
+          "slew": {
+            "mean": 0.0000099,
+            "rms": 0.0113264,
+            "std": 0.0113264,
+            "peak": 0.4501554
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1637938,
+            "rms": 0.2520591,
+            "std": 0.1915864,
+            "peak": 0.6324378
+          },
+          "velocity": {
+            "mean": -0.0023298,
+            "rms": 1.2356869,
+            "std": 1.2356847,
+            "peak": 4.157641
+          },
+          "powered": {
+            "mean": 0.1430163,
+            "rms": 1.3981114,
+            "std": 1.3907774,
+            "peak": 4.157641
+          },
+          "error": {
+            "mean": 0.3105983,
+            "rms": 1.3938721,
+            "std": 1.358826,
+            "peak": 4.2011778
+          },
+          "slew": {
+            "mean": 0.000022,
+            "rms": 0.0183931,
+            "std": 0.0183931,
+            "peak": 0.2154803
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1829184,
+            "rms": 0.3025163,
+            "std": 0.2409502,
+            "peak": 0.7431159
+          },
+          "velocity": {
+            "mean": 0.0002461,
+            "rms": 0.5469912,
+            "std": 0.5469911,
+            "peak": 1.3040283
+          },
+          "powered": {
+            "mean": -0.0019064,
+            "rms": 0.5961142,
+            "std": 0.5961112,
+            "peak": 1.3040283
+          },
+          "error": {
+            "mean": -0.3491134,
+            "rms": 0.8356989,
+            "std": 0.7592842,
+            "peak": 1.8251521
+          },
+          "slew": {
+            "mean": -0.0000355,
+            "rms": 0.007107,
+            "std": 0.0071069,
+            "peak": 0.1702486
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0247781,
+            "rms": 0.0932942,
+            "std": 0.0899437,
+            "peak": 0.4678505
+          },
+          "velocity": {
+            "mean": -0.0240595,
+            "rms": 1.4521452,
+            "std": 1.4519459,
+            "peak": 4.2782059
+          },
+          "powered": {
+            "mean": -0.049866,
+            "rms": 1.6625105,
+            "std": 1.6617624,
+            "peak": 4.2782059
+          },
+          "error": {
+            "mean": 0.0243475,
+            "rms": 1.5128946,
+            "std": 1.5126987,
+            "peak": 4.334993
+          },
+          "slew": {
+            "mean": 0.000024,
+            "rms": 0.0088171,
+            "std": 0.008817,
+            "peak": 0.0763438
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1647487,
+            "rms": 0.2464553,
+            "std": 0.1832978,
+            "peak": 0.4927267
+          },
+          "velocity": {
+            "mean": -0.0004482,
+            "rms": 1.2310647,
+            "std": 1.2310646,
+            "peak": 3.6909315
+          },
+          "powered": {
+            "mean": 0.1403678,
+            "rms": 1.3752023,
+            "std": 1.3680198,
+            "peak": 3.6909315
+          },
+          "error": {
+            "mean": 0.3142188,
+            "rms": 1.3663712,
+            "std": 1.3297507,
+            "peak": 3.7800274
+          },
+          "slew": {
+            "mean": 0.000032,
+            "rms": 0.0193283,
+            "std": 0.0193282,
+            "peak": 0.1399048
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.2055666,
+            "rms": 0.3094348,
+            "std": 0.231284,
+            "peak": 0.7368029
+          },
+          "velocity": {
+            "mean": 0.0001815,
+            "rms": 0.5282505,
+            "std": 0.5282505,
+            "peak": 1.314123
+          },
+          "powered": {
+            "mean": 0.0832509,
+            "rms": 0.573241,
+            "std": 0.5671635,
+            "peak": 1.314123
+          },
+          "error": {
+            "mean": 0.3927766,
+            "rms": 0.8012901,
+            "std": 0.6984213,
+            "peak": 1.809258
+          },
+          "slew": {
+            "mean": -0.0000329,
+            "rms": 0.0071445,
+            "std": 0.0071444,
+            "peak": 0.1641118
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.0084166,
+            "rms": 0.0810462,
+            "std": 0.080608,
+            "peak": 0.5655432
+          },
+          "velocity": {
+            "mean": 0.0259706,
+            "rms": 1.3166697,
+            "std": 1.3164135,
+            "peak": 4.3384134
+          },
+          "powered": {
+            "mean": -0.127549,
+            "rms": 1.5653454,
+            "std": 1.5601402,
+            "peak": 4.3384134
+          },
+          "error": {
+            "mean": 0.0087256,
+            "rms": 1.3546001,
+            "std": 1.354572,
+            "peak": 4.4024851
+          },
+          "slew": {
+            "mean": 0.0000017,
+            "rms": 0.0093021,
+            "std": 0.0093021,
+            "peak": 0.2373891
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1749406,
+            "rms": 0.2522459,
+            "std": 0.1817244,
+            "peak": 0.4887056
+          },
+          "velocity": {
+            "mean": 0.0174199,
+            "rms": 1.140505,
+            "std": 1.1403719,
+            "peak": 3.702905
+          },
+          "powered": {
+            "mean": 0.1471822,
+            "rms": 1.2658641,
+            "std": 1.2572786,
+            "peak": 3.702905
+          },
+          "error": {
+            "mean": 0.3507468,
+            "rms": 1.3062777,
+            "std": 1.2583077,
+            "peak": 3.8413526
+          },
+          "slew": {
+            "mean": -0.000022,
+            "rms": 0.0144859,
+            "std": 0.0144858,
+            "peak": 0.1953435
+          }
+        }
+      ],
+      "worstOver": "FRH",
+      "worstRms": "FLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "FLK",
+      "support": {
+        "tp": 16398,
+        "fp": 892,
+        "tn": 11077,
+        "fn": 433,
+        "precision": 0.9484095,
+        "recall": 0.9742737,
+        "f1": 0.9611676
+      }
+    },
+    {
+      "name": "lateral",
+      "scene": 2,
+      "seed": 427,
+      "elapsed": 6800,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 13,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 16123,
+      "stanceCount": 48,
+      "stanceMs": {
+        "mean": 316.7083333,
+        "rms": 361.782278,
+        "std": 174.8778095,
+        "peak": 708
+      },
+      "slip": {
+        "mean": 6.4938062,
+        "rms": 28.8281309,
+        "std": 28.0872143,
+        "peak": 521.553221
+      },
+      "path": {
+        "mean": 1.4477746,
+        "rms": 1.7502956,
+        "std": 0.9836074,
+        "peak": 5.3456776
+      },
+      "drift": {
+        "mean": 2.5258444,
+        "rms": 2.7654985,
+        "std": 1.1260958,
+        "peak": 4.9793175
+      },
+      "tilt": {
+        "mean": 0.3437313,
+        "rms": 0.3998598,
+        "std": 0.2042955,
+        "peak": 1.2237378
+      },
+      "pitchRollRate": {
+        "mean": 0.0802159,
+        "rms": 0.1298703,
+        "std": 0.1021357,
+        "peak": 0.6752481
+      },
+      "rate": {
+        "mean": 0.0898846,
+        "rms": 0.1389453,
+        "std": 0.1059554,
+        "peak": 0.6752927
+      },
+      "gyroDelta": {
+        "mean": 0.0051803,
+        "rms": 0.0102641,
+        "std": 0.0088609,
+        "peak": 0.112017
+      },
+      "forward": {
+        "mean": -17.404836,
+        "rms": 46.0276902,
+        "std": 42.6100921,
+        "peak": 248.2763644
+      },
+      "lateral": {
+        "mean": 3.9825733,
+        "rms": 68.5373376,
+        "std": 68.4215299,
+        "peak": 144.0632345
+      },
+      "yaw": {
+        "mean": -0.0854226,
+        "rms": 2.8244486,
+        "std": 2.8231566,
+        "peak": 16.0902534
+      },
+      "vertical": {
+        "mean": 0.2052154,
+        "rms": 7.7103313,
+        "std": 7.7075999,
+        "peak": 73.5156161
+      },
+      "phases": [
+        {
+          "cmd": [
+            0,
+            1,
+            0
+          ],
+          "ms": 2500,
+          "all": {
+            "forward": {
+              "mean": 0.152528,
+              "rms": 6.6342915,
+              "std": 6.6325379,
+              "peak": 21.5687931
+            },
+            "lateral": {
+              "mean": 64.5423005,
+              "rms": 73.4383578,
+              "std": 35.0354656,
+              "peak": 136.2941731
+            },
+            "yaw": {
+              "mean": -0.1678756,
+              "rms": 1.7696955,
+              "std": 1.7617151,
+              "peak": 6.1850308
+            },
+            "vertical": {
+              "mean": 0.0969238,
+              "rms": 4.8642657,
+              "std": 4.8633,
+              "peak": 20.7467807
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 0.2134604,
+              "rms": 7.0608846,
+              "std": 7.0576572,
+              "peak": 21.5687931
+            },
+            "lateral": {
+              "mean": 81.6573323,
+              "rms": 83.7694253,
+              "std": 18.6921562,
+              "peak": 136.2941731
+            },
+            "yaw": {
+              "mean": -0.2161005,
+              "rms": 1.9418488,
+              "std": 1.9297869,
+              "peak": 6.1850308
+            },
+            "vertical": {
+              "mean": -0.0235901,
+              "rms": 5.125957,
+              "std": 5.1259027,
+              "peak": 14.3375247
+            }
+          }
+        },
+        {
+          "cmd": [
+            0,
+            -1,
+            0
+          ],
+          "ms": 2500,
+          "all": {
+            "forward": {
+              "mean": 0.6020138,
+              "rms": 10.2614777,
+              "std": 10.2438032,
+              "peak": 43.0419
+            },
+            "lateral": {
+              "mean": -24.2528714,
+              "rms": 70.22406,
+              "std": 65.9030866,
+              "peak": 144.0632345
+            },
+            "yaw": {
+              "mean": -0.1295862,
+              "rms": 2.5014746,
+              "std": 2.4981158,
+              "peak": 15.062862
+            },
+            "vertical": {
+              "mean": 0.1681143,
+              "rms": 5.5349164,
+              "std": 5.5323627,
+              "peak": 22.4067875
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 0.4672477,
+              "rms": 10.4369876,
+              "std": 10.4265234,
+              "peak": 43.0419
+            },
+            "lateral": {
+              "mean": -61.8707703,
+              "rms": 70.1458123,
+              "std": 33.0521219,
+              "peak": 144.0632345
+            },
+            "yaw": {
+              "mean": -0.1578598,
+              "rms": 2.6550332,
+              "std": 2.6503361,
+              "peak": 15.062862
+            },
+            "vertical": {
+              "mean": 0.107926,
+              "rms": 5.5904053,
+              "std": 5.5893634,
+              "peak": 22.4067875
+            }
+          }
+        },
+        {
+          "cmd": [
+            -1,
+            0,
+            0
+          ],
+          "ms": 1800,
+          "all": {
+            "forward": {
+              "mean": -66.7995776,
+              "rms": 88.2951139,
+              "std": 57.7394455,
+              "peak": 248.2763644
+            },
+            "lateral": {
+              "mean": -40.9122636,
+              "rms": 58.3598307,
+              "std": 41.6179832,
+              "peak": 122.3832943
+            },
+            "yaw": {
+              "mean": 0.0904338,
+              "rms": 4.1348166,
+              "std": 4.1338275,
+              "peak": 16.0902534
+            },
+            "vertical": {
+              "mean": 0.4071496,
+              "rms": 12.2136916,
+              "std": 12.2069035,
+              "peak": 73.5156161
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": -105.0296191,
+              "rms": 113.7525524,
+              "std": 43.6854929,
+              "peak": 248.2763644
+            },
+            "lateral": {
+              "mean": -17.3386632,
+              "rms": 37.9026063,
+              "std": 33.7042776,
+              "peak": 97.2492802
+            },
+            "yaw": {
+              "mean": 0.0738921,
+              "rms": 4.3588577,
+              "std": 4.3582314,
+              "peak": 16.0902534
+            },
+            "vertical": {
+              "mean": 0.8162982,
+              "rms": 13.9988123,
+              "std": 13.9749921,
+              "peak": 73.5156161
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1942209,
+            "rms": 0.3131799,
+            "std": 0.2456825,
+            "peak": 0.6945212
+          },
+          "velocity": {
+            "mean": -0.0004259,
+            "rms": 0.601769,
+            "std": 0.6017688,
+            "peak": 1.5139556
+          },
+          "powered": {
+            "mean": -0.0170176,
+            "rms": 0.6994198,
+            "std": 0.6992128,
+            "peak": 1.5139556
+          },
+          "error": {
+            "mean": -0.3713412,
+            "rms": 0.897986,
+            "std": 0.817609,
+            "peak": 1.8284318
+          },
+          "slew": {
+            "mean": -0.0000095,
+            "rms": 0.0054318,
+            "std": 0.0054318,
+            "peak": 0.0492529
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.0097708,
+            "rms": 0.0872367,
+            "std": 0.0866878,
+            "peak": 0.3649938
+          },
+          "velocity": {
+            "mean": -0.0218398,
+            "rms": 0.7254687,
+            "std": 0.7251398,
+            "peak": 2.5870297
+          },
+          "powered": {
+            "mean": -0.0101029,
+            "rms": 0.8148463,
+            "std": 0.8147837,
+            "peak": 2.5870297
+          },
+          "error": {
+            "mean": -0.0395164,
+            "rms": 0.8043724,
+            "std": 0.8034011,
+            "peak": 2.7532723
+          },
+          "slew": {
+            "mean": -0.0000153,
+            "rms": 0.0048982,
+            "std": 0.0048982,
+            "peak": 0.0710803
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1531116,
+            "rms": 0.217555,
+            "std": 0.1545543,
+            "peak": 0.4170356
+          },
+          "velocity": {
+            "mean": 0.0033751,
+            "rms": 0.9717765,
+            "std": 0.9717707,
+            "peak": 2.7793436
+          },
+          "powered": {
+            "mean": 0.2220115,
+            "rms": 1.1139779,
+            "std": 1.0916307,
+            "peak": 2.7793436
+          },
+          "error": {
+            "mean": 0.2956445,
+            "rms": 1.0832188,
+            "std": 1.0420927,
+            "peak": 2.8847179
+          },
+          "slew": {
+            "mean": -0.0000027,
+            "rms": 0.0067797,
+            "std": 0.0067797,
+            "peak": 0.199435
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1720486,
+            "rms": 0.2790806,
+            "std": 0.2197391,
+            "peak": 0.5415157
+          },
+          "velocity": {
+            "mean": -0.0002967,
+            "rms": 0.6159204,
+            "std": 0.6159203,
+            "peak": 1.5178494
+          },
+          "powered": {
+            "mean": 0.0623934,
+            "rms": 0.7179967,
+            "std": 0.7152805,
+            "peak": 1.5178494
+          },
+          "error": {
+            "mean": 0.3283052,
+            "rms": 0.827937,
+            "std": 0.7600627,
+            "peak": 1.6965459
+          },
+          "slew": {
+            "mean": -0.0000126,
+            "rms": 0.0057856,
+            "std": 0.0057856,
+            "peak": 0.065656
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.0047984,
+            "rms": 0.0823547,
+            "std": 0.0822148,
+            "peak": 0.3268411
+          },
+          "velocity": {
+            "mean": 0.0175161,
+            "rms": 0.7104468,
+            "std": 0.7102308,
+            "peak": 2.9309003
+          },
+          "powered": {
+            "mean": 0.0579901,
+            "rms": 0.8007811,
+            "std": 0.7986786,
+            "peak": 2.9309003
+          },
+          "error": {
+            "mean": 0.0075623,
+            "rms": 0.7863135,
+            "std": 0.7862772,
+            "peak": 3.110381
+          },
+          "slew": {
+            "mean": -0.0000274,
+            "rms": 0.0048017,
+            "std": 0.0048016,
+            "peak": 0.0758675
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1601881,
+            "rms": 0.2298157,
+            "std": 0.1647878,
+            "peak": 0.3895888
+          },
+          "velocity": {
+            "mean": 0.0104503,
+            "rms": 0.9628863,
+            "std": 0.9628296,
+            "peak": 2.8277086
+          },
+          "powered": {
+            "mean": 0.183696,
+            "rms": 1.0949439,
+            "std": 1.0794248,
+            "peak": 2.8277086
+          },
+          "error": {
+            "mean": 0.315916,
+            "rms": 1.1025311,
+            "std": 1.056301,
+            "peak": 2.8987765
+          },
+          "slew": {
+            "mean": -0.0000187,
+            "rms": 0.0069967,
+            "std": 0.0069967,
+            "peak": 0.1624227
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1915904,
+            "rms": 0.3199094,
+            "std": 0.2561936,
+            "peak": 0.8511857
+          },
+          "velocity": {
+            "mean": -0.0002221,
+            "rms": 0.6127789,
+            "std": 0.6127788,
+            "peak": 1.5089799
+          },
+          "powered": {
+            "mean": -0.001886,
+            "rms": 0.6951653,
+            "std": 0.6951628,
+            "peak": 1.5089799
+          },
+          "error": {
+            "mean": -0.3661228,
+            "rms": 0.9150503,
+            "std": 0.8386127,
+            "peak": 1.969267
+          },
+          "slew": {
+            "mean": 0.0000326,
+            "rms": 0.0064041,
+            "std": 0.006404,
+            "peak": 0.1094532
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0071806,
+            "rms": 0.0954991,
+            "std": 0.0952288,
+            "peak": 0.7581546
+          },
+          "velocity": {
+            "mean": 0.0164669,
+            "rms": 0.7367689,
+            "std": 0.7365848,
+            "peak": 2.5486214
+          },
+          "powered": {
+            "mean": 0.0312123,
+            "rms": 0.825452,
+            "std": 0.8248617,
+            "peak": 2.5486214
+          },
+          "error": {
+            "mean": 0.0294387,
+            "rms": 0.8146189,
+            "std": 0.8140868,
+            "peak": 2.7149624
+          },
+          "slew": {
+            "mean": -0.000005,
+            "rms": 0.0189011,
+            "std": 0.0189011,
+            "peak": 0.3846698
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1574311,
+            "rms": 0.2316152,
+            "std": 0.1698854,
+            "peak": 0.7161459
+          },
+          "velocity": {
+            "mean": 0.0127531,
+            "rms": 0.979788,
+            "std": 0.979705,
+            "peak": 2.9193612
+          },
+          "powered": {
+            "mean": 0.1850459,
+            "rms": 1.1171892,
+            "std": 1.1017575,
+            "peak": 2.8928923
+          },
+          "error": {
+            "mean": 0.3128494,
+            "rms": 1.1059935,
+            "std": 1.0608237,
+            "peak": 2.9544576
+          },
+          "slew": {
+            "mean": -0.0000299,
+            "rms": 0.0435125,
+            "std": 0.0435125,
+            "peak": 0.8311468
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1789529,
+            "rms": 0.2914719,
+            "std": 0.2300689,
+            "peak": 0.7286833
+          },
+          "velocity": {
+            "mean": 0.0012267,
+            "rms": 0.6062915,
+            "std": 0.6062903,
+            "peak": 1.5244335
+          },
+          "powered": {
+            "mean": 0.0929521,
+            "rms": 0.6984735,
+            "std": 0.6922609,
+            "peak": 1.5244335
+          },
+          "error": {
+            "mean": 0.3429463,
+            "rms": 0.8295492,
+            "std": 0.7553408,
+            "peak": 1.6927983
+          },
+          "slew": {
+            "mean": -0.0000261,
+            "rms": 0.0098485,
+            "std": 0.0098485,
+            "peak": 0.1767295
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0068235,
+            "rms": 0.0883092,
+            "std": 0.0880452,
+            "peak": 0.8975954
+          },
+          "velocity": {
+            "mean": -0.0212228,
+            "rms": 0.639276,
+            "std": 0.6389236,
+            "peak": 2.2077659
+          },
+          "powered": {
+            "mean": 0.0119363,
+            "rms": 0.7013384,
+            "std": 0.7012368,
+            "peak": 2.2077659
+          },
+          "error": {
+            "mean": -0.0072343,
+            "rms": 0.6927757,
+            "std": 0.6927379,
+            "peak": 2.3820544
+          },
+          "slew": {
+            "mean": -0.0000431,
+            "rms": 0.0108846,
+            "std": 0.0108846,
+            "peak": 0.5460893
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 13,
+          "longestMs": 13,
+          "torque": {
+            "mean": 0.1725097,
+            "rms": 0.2501914,
+            "std": 0.1812074,
+            "peak": 1.0274206
+          },
+          "velocity": {
+            "mean": 0.0034608,
+            "rms": 0.9206071,
+            "std": 0.9206006,
+            "peak": 3.938326
+          },
+          "powered": {
+            "mean": 0.1643834,
+            "rms": 1.0452679,
+            "std": 1.0322612,
+            "peak": 2.9130024
+          },
+          "error": {
+            "mean": 0.332774,
+            "rms": 1.0906544,
+            "std": 1.0386474,
+            "peak": 3.6654491
+          },
+          "slew": {
+            "mean": -0.0000215,
+            "rms": 0.0239358,
+            "std": 0.0239358,
+            "peak": 1.0338719
+          }
+        }
+      ],
+      "worstOver": "RRK",
+      "worstRms": "RLR",
+      "worstKneeOver": "RRK",
+      "worstKneeRms": "RRK",
+      "support": {
+        "tp": 15767,
+        "fp": 683,
+        "tn": 10394,
+        "fn": 356,
+        "precision": 0.9584802,
+        "recall": 0.9779197,
+        "f1": 0.9681024
+      }
+    },
+    {
+      "name": "mixed",
+      "scene": 2,
+      "seed": 427,
+      "elapsed": 7550,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 0,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 17704,
+      "stanceCount": 51,
+      "stanceMs": {
+        "mean": 326.8627451,
+        "rms": 365.5625801,
+        "std": 163.6971162,
+        "peak": 706
+      },
+      "slip": {
+        "mean": 5.8468029,
+        "rms": 19.4373059,
+        "std": 18.5370913,
+        "peak": 405.6356153
+      },
+      "path": {
+        "mean": 1.5406428,
+        "rms": 1.7923911,
+        "std": 0.9160162,
+        "peak": 4.2252224
+      },
+      "drift": {
+        "mean": 2.9979738,
+        "rms": 3.5674042,
+        "std": 1.9335268,
+        "peak": 7.5560806
+      },
+      "tilt": {
+        "mean": 0.3456356,
+        "rms": 0.4014562,
+        "std": 0.2042135,
+        "peak": 1.1098481
+      },
+      "pitchRollRate": {
+        "mean": 0.0842715,
+        "rms": 0.1388374,
+        "std": 0.1103365,
+        "peak": 0.7270287
+      },
+      "rate": {
+        "mean": 0.3008592,
+        "rms": 0.3591608,
+        "std": 0.1961637,
+        "peak": 0.829032
+      },
+      "gyroDelta": {
+        "mean": 0.005457,
+        "rms": 0.0101677,
+        "std": 0.0085793,
+        "peak": 0.0839828
+      },
+      "forward": {
+        "mean": 23.8757443,
+        "rms": 60.4278536,
+        "std": 55.5110289,
+        "peak": 150.3662494
+      },
+      "lateral": {
+        "mean": 5.4904715,
+        "rms": 48.1337517,
+        "std": 47.8195857,
+        "peak": 122.4364524
+      },
+      "yaw": {
+        "mean": -2.8394333,
+        "rms": 18.9784123,
+        "std": 18.7648009,
+        "peak": 40.4151365
+      },
+      "vertical": {
+        "mean": -0.0633937,
+        "rms": 8.3235709,
+        "std": 8.3233295,
+        "peak": 59.4252165
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            1,
+            0
+          ],
+          "ms": 1800,
+          "all": {
+            "forward": {
+              "mean": 60.4246373,
+              "rms": 72.5354501,
+              "std": 40.1279792,
+              "peak": 150.3662494
+            },
+            "lateral": {
+              "mean": 38.2606088,
+              "rms": 47.0057051,
+              "std": 27.3068148,
+              "peak": 102.1483611
+            },
+            "yaw": {
+              "mean": -0.2831931,
+              "rms": 1.7659581,
+              "std": 1.7431035,
+              "peak": 7.5307734
+            },
+            "vertical": {
+              "mean": 0.2759413,
+              "rms": 5.63266,
+              "std": 5.6258968,
+              "peak": 14.65961
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 87.2903965,
+              "rms": 90.3609223,
+              "std": 23.3555764,
+              "peak": 150.3662494
+            },
+            "lateral": {
+              "mean": 56.280493,
+              "rms": 58.7551177,
+              "std": 16.8721655,
+              "peak": 102.1483611
+            },
+            "yaw": {
+              "mean": -0.4247567,
+              "rms": 2.0221534,
+              "std": 1.9770398,
+              "peak": 7.5307734
+            },
+            "vertical": {
+              "mean": -0.0836531,
+              "rms": 6.5101944,
+              "std": 6.5096569,
+              "peak": 14.65961
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            -1,
+            -1
+          ],
+          "ms": 1900,
+          "all": {
+            "forward": {
+              "mean": 69.8739961,
+              "rms": 72.8944287,
+              "std": 20.7658953,
+              "peak": 124.6633456
+            },
+            "lateral": {
+              "mean": -18.7862391,
+              "rms": 48.8167302,
+              "std": 45.05719,
+              "peak": 118.8009657
+            },
+            "yaw": {
+              "mean": -15.8107848,
+              "rms": 18.3187281,
+              "std": 9.2517502,
+              "peak": 34.3859455
+            },
+            "vertical": {
+              "mean": 0.5091666,
+              "rms": 9.3780992,
+              "std": 9.3642668,
+              "peak": 49.3527899
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 61.967936,
+              "rms": 64.5895673,
+              "std": 18.2150245,
+              "peak": 120.7398325
+            },
+            "lateral": {
+              "mean": -45.9297452,
+              "rms": 51.2083353,
+              "std": 22.6440304,
+              "peak": 118.8009657
+            },
+            "yaw": {
+              "mean": -21.413916,
+              "rms": 21.8559463,
+              "std": 4.3733955,
+              "peak": 34.3859455
+            },
+            "vertical": {
+              "mean": 0.766563,
+              "rms": 10.5042692,
+              "std": 10.4762613,
+              "peak": 49.3527899
+            }
+          }
+        },
+        {
+          "cmd": [
+            0,
+            1,
+            1
+          ],
+          "ms": 1750,
+          "all": {
+            "forward": {
+              "mean": 17.8481867,
+              "rms": 31.7349413,
+              "std": 26.2402121,
+              "peak": 105.5315855
+            },
+            "lateral": {
+              "mean": 28.2178203,
+              "rms": 49.5731469,
+              "std": 40.7584532,
+              "peak": 95.4969249
+            },
+            "yaw": {
+              "mean": 15.707719,
+              "rms": 25.2102021,
+              "std": 19.7185662,
+              "peak": 40.4151365
+            },
+            "vertical": {
+              "mean": -1.1335087,
+              "rms": 7.2632142,
+              "std": 7.1742204,
+              "peak": 22.5937211
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 1.9790786,
+              "rms": 12.1831712,
+              "std": 12.0213522,
+              "peak": 43.3769964
+            },
+            "lateral": {
+              "mean": 56.2755503,
+              "rms": 58.0851138,
+              "std": 14.3855094,
+              "peak": 95.4969249
+            },
+            "yaw": {
+              "mean": 29.3002863,
+              "rms": 29.5555008,
+              "std": 3.8756736,
+              "peak": 40.4151365
+            },
+            "vertical": {
+              "mean": -1.1168459,
+              "rms": 7.0421675,
+              "std": 6.9530409,
+              "peak": 22.5937211
+            }
+          }
+        },
+        {
+          "cmd": [
+            -1,
+            -1,
+            -1
+          ],
+          "ms": 2100,
+          "all": {
+            "forward": {
+              "mean": -44.0463795,
+              "rms": 54.5118628,
+              "std": 32.1163453,
+              "peak": 138.6739669
+            },
+            "lateral": {
+              "mean": -19.5730321,
+              "rms": 47.2412976,
+              "std": 42.9957744,
+              "peak": 122.4364524
+            },
+            "yaw": {
+              "mean": -8.7504718,
+              "rms": 21.4246464,
+              "std": 19.5561938,
+              "peak": 32.1856669
+            },
+            "vertical": {
+              "mean": 0.0194794,
+              "rms": 9.9174422,
+              "std": 9.9174231,
+              "peak": 59.4252165
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": -57.5983609,
+              "rms": 64.3306129,
+              "std": 28.6505947,
+              "peak": 138.6739669
+            },
+            "lateral": {
+              "mean": -43.1648781,
+              "rms": 51.0777757,
+              "std": 27.3081026,
+              "peak": 122.4364524
+            },
+            "yaw": {
+              "mean": -21.0868188,
+              "rms": 21.3200664,
+              "std": 3.1450439,
+              "peak": 30.5821883
+            },
+            "vertical": {
+              "mean": -0.0005668,
+              "rms": 10.8120295,
+              "std": 10.8120295,
+              "peak": 59.4252165
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1979966,
+            "rms": 0.3183284,
+            "std": 0.2492595,
+            "peak": 0.7232712
+          },
+          "velocity": {
+            "mean": -0.0137176,
+            "rms": 0.7221423,
+            "std": 0.722012,
+            "peak": 1.9023603
+          },
+          "powered": {
+            "mean": -0.1010267,
+            "rms": 0.8085279,
+            "std": 0.8021913,
+            "peak": 1.9023603
+          },
+          "error": {
+            "mean": -0.391245,
+            "rms": 0.9860988,
+            "std": 0.9051619,
+            "peak": 2.0798211
+          },
+          "slew": {
+            "mean": -0.0000153,
+            "rms": 0.0067451,
+            "std": 0.0067451,
+            "peak": 0.1558138
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0020568,
+            "rms": 0.0911182,
+            "std": 0.091095,
+            "peak": 0.6831576
+          },
+          "velocity": {
+            "mean": 0.013099,
+            "rms": 0.8378773,
+            "std": 0.8377749,
+            "peak": 2.6219011
+          },
+          "powered": {
+            "mean": 0.0103374,
+            "rms": 0.9566088,
+            "std": 0.9565529,
+            "peak": 2.6219011
+          },
+          "error": {
+            "mean": 0.0164368,
+            "rms": 0.8961949,
+            "std": 0.8960442,
+            "peak": 2.6347815
+          },
+          "slew": {
+            "mean": -0.0000011,
+            "rms": 0.007372,
+            "std": 0.007372,
+            "peak": 0.2846787
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1602962,
+            "rms": 0.2371327,
+            "std": 0.1747486,
+            "peak": 0.4607622
+          },
+          "velocity": {
+            "mean": -0.0186491,
+            "rms": 1.2579046,
+            "std": 1.2577664,
+            "peak": 3.9388892
+          },
+          "powered": {
+            "mean": 0.212933,
+            "rms": 1.4327667,
+            "std": 1.4168557,
+            "peak": 3.9388892
+          },
+          "error": {
+            "mean": 0.2883346,
+            "rms": 1.3992463,
+            "std": 1.3692163,
+            "peak": 4.0293023
+          },
+          "slew": {
+            "mean": 0.0000311,
+            "rms": 0.0084225,
+            "std": 0.0084225,
+            "peak": 0.1281376
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1647511,
+            "rms": 0.2785699,
+            "std": 0.2246292,
+            "peak": 0.9325422
+          },
+          "velocity": {
+            "mean": 0.0164091,
+            "rms": 0.7359227,
+            "std": 0.7357397,
+            "peak": 1.9316278
+          },
+          "powered": {
+            "mean": 0.1108666,
+            "rms": 0.8632077,
+            "std": 0.8560585,
+            "peak": 1.9316278
+          },
+          "error": {
+            "mean": 0.330321,
+            "rms": 0.9391164,
+            "std": 0.8791062,
+            "peak": 2.0087239
+          },
+          "slew": {
+            "mean": -0.0000178,
+            "rms": 0.007255,
+            "std": 0.0072549,
+            "peak": 0.1294848
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.0056896,
+            "rms": 0.089959,
+            "std": 0.0897789,
+            "peak": 0.4444922
+          },
+          "velocity": {
+            "mean": -0.0061354,
+            "rms": 0.6632103,
+            "std": 0.663182,
+            "peak": 2.169355
+          },
+          "powered": {
+            "mean": -0.0049741,
+            "rms": 0.7622511,
+            "std": 0.7622349,
+            "peak": 2.169355
+          },
+          "error": {
+            "mean": -0.0167252,
+            "rms": 0.7084139,
+            "std": 0.7082164,
+            "peak": 2.1765831
+          },
+          "slew": {
+            "mean": -0.0000055,
+            "rms": 0.0065648,
+            "std": 0.0065648,
+            "peak": 0.1526711
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1591368,
+            "rms": 0.2395156,
+            "std": 0.1790062,
+            "peak": 0.5375746
+          },
+          "velocity": {
+            "mean": -0.0186081,
+            "rms": 1.1813871,
+            "std": 1.1812405,
+            "peak": 3.7075501
+          },
+          "powered": {
+            "mean": 0.2084311,
+            "rms": 1.322864,
+            "std": 1.3063406,
+            "peak": 3.7075501
+          },
+          "error": {
+            "mean": 0.2861594,
+            "rms": 1.3238826,
+            "std": 1.2925857,
+            "peak": 3.8121933
+          },
+          "slew": {
+            "mean": -0.0000214,
+            "rms": 0.0087789,
+            "std": 0.0087789,
+            "peak": 0.2580798
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1823142,
+            "rms": 0.3067708,
+            "std": 0.2467182,
+            "peak": 0.6484763
+          },
+          "velocity": {
+            "mean": -0.0027896,
+            "rms": 0.2616319,
+            "std": 0.261617,
+            "peak": 1.0618776
+          },
+          "powered": {
+            "mean": 0.0042926,
+            "rms": 0.3235946,
+            "std": 0.3235662,
+            "peak": 1.0618776
+          },
+          "error": {
+            "mean": -0.3508584,
+            "rms": 0.7016044,
+            "std": 0.6075748,
+            "peak": 1.4702734
+          },
+          "slew": {
+            "mean": 0.0000555,
+            "rms": 0.005077,
+            "std": 0.0050767,
+            "peak": 0.0469254
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.018912,
+            "rms": 0.0803906,
+            "std": 0.0781344,
+            "peak": 0.3564157
+          },
+          "velocity": {
+            "mean": -0.0000942,
+            "rms": 0.8063792,
+            "std": 0.8063792,
+            "peak": 2.7357968
+          },
+          "powered": {
+            "mean": 0.0391655,
+            "rms": 0.8879966,
+            "std": 0.8871325,
+            "peak": 2.7357968
+          },
+          "error": {
+            "mean": 0.0360292,
+            "rms": 0.8493267,
+            "std": 0.8485621,
+            "peak": 2.7562232
+          },
+          "slew": {
+            "mean": -0.0000087,
+            "rms": 0.0043745,
+            "std": 0.0043745,
+            "peak": 0.0958919
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1634823,
+            "rms": 0.2352152,
+            "std": 0.1691146,
+            "peak": 0.4757222
+          },
+          "velocity": {
+            "mean": -0.0040213,
+            "rms": 0.6788333,
+            "std": 0.6788214,
+            "peak": 2.5341107
+          },
+          "powered": {
+            "mean": 0.0847587,
+            "rms": 0.802181,
+            "std": 0.7976907,
+            "peak": 2.5341107
+          },
+          "error": {
+            "mean": 0.3083882,
+            "rms": 0.8306114,
+            "std": 0.7712405,
+            "peak": 2.6030538
+          },
+          "slew": {
+            "mean": -0.0000244,
+            "rms": 0.0058068,
+            "std": 0.0058068,
+            "peak": 0.1308547
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1789697,
+            "rms": 0.2818956,
+            "std": 0.2177957,
+            "peak": 0.5386097
+          },
+          "velocity": {
+            "mean": 0.002069,
+            "rms": 0.2543597,
+            "std": 0.2543513,
+            "peak": 1.0673913
+          },
+          "powered": {
+            "mean": 0.0100296,
+            "rms": 0.1693455,
+            "std": 0.1690483,
+            "peak": 1.0529586
+          },
+          "error": {
+            "mean": 0.3437828,
+            "rms": 0.5531792,
+            "std": 0.4333828,
+            "peak": 1.1008119
+          },
+          "slew": {
+            "mean": -0.0000242,
+            "rms": 0.0059711,
+            "std": 0.005971,
+            "peak": 0.1273142
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0018413,
+            "rms": 0.0982711,
+            "std": 0.0982539,
+            "peak": 0.8317285
+          },
+          "velocity": {
+            "mean": 0.0094086,
+            "rms": 0.6135525,
+            "std": 0.6134804,
+            "peak": 2.0678278
+          },
+          "powered": {
+            "mean": -0.0158601,
+            "rms": 0.7359644,
+            "std": 0.7357934,
+            "peak": 2.0678278
+          },
+          "error": {
+            "mean": 0.0125012,
+            "rms": 0.6559167,
+            "std": 0.6557975,
+            "peak": 2.2153137
+          },
+          "slew": {
+            "mean": -0.0000153,
+            "rms": 0.010339,
+            "std": 0.010339,
+            "peak": 0.4029906
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1691,
+            "rms": 0.2517244,
+            "std": 0.1864681,
+            "peak": 0.9197752
+          },
+          "velocity": {
+            "mean": 0.0061824,
+            "rms": 0.6905335,
+            "std": 0.6905058,
+            "peak": 2.978349
+          },
+          "powered": {
+            "mean": 0.0280729,
+            "rms": 0.7657569,
+            "std": 0.7652421,
+            "peak": 2.567762
+          },
+          "error": {
+            "mean": 0.3288609,
+            "rms": 0.9213033,
+            "std": 0.8606104,
+            "peak": 3.0895157
+          },
+          "slew": {
+            "mean": 0.0000332,
+            "rms": 0.0192796,
+            "std": 0.0192795,
+            "peak": 0.7590085
+          }
+        }
+      ],
+      "worstOver": "FLR",
+      "worstRms": "FLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "RRK",
+      "support": {
+        "tp": 17315,
+        "fp": 895,
+        "tn": 11601,
+        "fn": 389,
+        "precision": 0.9508512,
+        "recall": 0.9780276,
+        "f1": 0.9642479
+      }
+    },
+    {
+      "name": "ripples",
+      "scene": 0,
+      "seed": 427,
+      "elapsed": 7500,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 175,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 18467,
+      "stanceCount": 73,
+      "stanceMs": {
+        "mean": 232.4109589,
+        "rms": 266.348366,
+        "std": 130.1022607,
+        "peak": 430
+      },
+      "slip": {
+        "mean": 26.214688,
+        "rms": 71.1032705,
+        "std": 66.0943659,
+        "peak": 714.1963862
+      },
+      "path": {
+        "mean": 3.2496482,
+        "rms": 4.0469387,
+        "std": 2.4119494,
+        "peak": 11.7784793
+      },
+      "drift": {
+        "mean": 3.4795965,
+        "rms": 4.2265575,
+        "std": 2.3992075,
+        "peak": 11.2442833
+      },
+      "tilt": {
+        "mean": 0.704822,
+        "rms": 0.9544264,
+        "std": 0.6435494,
+        "peak": 3.1349825
+      },
+      "pitchRollRate": {
+        "mean": 0.2058183,
+        "rms": 0.274294,
+        "std": 0.1813174,
+        "peak": 0.9690389
+      },
+      "rate": {
+        "mean": 0.2610262,
+        "rms": 0.3289666,
+        "std": 0.2002109,
+        "peak": 0.9728615
+      },
+      "gyroDelta": {
+        "mean": 0.0164391,
+        "rms": 0.0253732,
+        "std": 0.0193276,
+        "peak": 0.1221129
+      },
+      "forward": {
+        "mean": 101.7133129,
+        "rms": 117.3948036,
+        "std": 58.6169078,
+        "peak": 238.2488524
+      },
+      "lateral": {
+        "mean": 0.1703612,
+        "rms": 30.9599819,
+        "std": 30.9595132,
+        "peak": 112.6312856
+      },
+      "yaw": {
+        "mean": 2.5053677,
+        "rms": 10.393468,
+        "std": 10.0869871,
+        "peak": 38.8881672
+      },
+      "vertical": {
+        "mean": -0.2283778,
+        "rms": 21.1009943,
+        "std": 21.0997583,
+        "peak": 95.7430868
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 5800,
+          "all": {
+            "forward": {
+              "mean": 111.8290708,
+              "rms": 125.992665,
+              "std": 58.0380096,
+              "peak": 238.2488524
+            },
+            "lateral": {
+              "mean": 0.5285373,
+              "rms": 28.5149684,
+              "std": 28.5100696,
+              "peak": 112.6312856
+            },
+            "yaw": {
+              "mean": 0.1645352,
+              "rms": 7.9916606,
+              "std": 7.9899667,
+              "peak": 38.8881672
+            },
+            "vertical": {
+              "mean": -0.0043055,
+              "rms": 20.0226929,
+              "std": 20.0226924,
+              "peak": 94.454455
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 122.7914856,
+              "rms": 133.4594501,
+              "std": 52.2845664,
+              "peak": 238.2488524
+            },
+            "lateral": {
+              "mean": 0.8945646,
+              "rms": 30.0565688,
+              "std": 30.0432535,
+              "peak": 112.6312856
+            },
+            "yaw": {
+              "mean": 0.2599539,
+              "rms": 8.1495163,
+              "std": 8.1453692,
+              "peak": 38.8881672
+            },
+            "vertical": {
+              "mean": -0.5614291,
+              "rms": 20.5798503,
+              "std": 20.5721909,
+              "peak": 94.454455
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            1
+          ],
+          "ms": 1700,
+          "all": {
+            "forward": {
+              "mean": 67.2007273,
+              "rms": 81.4987185,
+              "std": 46.1096884,
+              "peak": 165.3359467
+            },
+            "lateral": {
+              "mean": -1.0516515,
+              "rms": 38.1398644,
+              "std": 38.1253628,
+              "peak": 103.344741
+            },
+            "yaw": {
+              "mean": 10.4917372,
+              "rms": 16.0835103,
+              "std": 12.190273,
+              "peak": 37.032193
+            },
+            "vertical": {
+              "mean": -0.9928598,
+              "rms": 24.4242159,
+              "std": 24.4040274,
+              "peak": 95.7430868
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 60.8998728,
+              "rms": 69.7098786,
+              "std": 33.9215663,
+              "peak": 147.0588207
+            },
+            "lateral": {
+              "mean": -3.2484591,
+              "rms": 36.5435297,
+              "std": 36.3988609,
+              "peak": 103.344741
+            },
+            "yaw": {
+              "mean": 14.5723188,
+              "rms": 17.7413333,
+              "std": 10.1194087,
+              "peak": 35.6342043
+            },
+            "vertical": {
+              "mean": -4.8814509,
+              "rms": 22.4325856,
+              "std": 21.8950298,
+              "peak": 95.7430868
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1393015,
+            "rms": 0.2674261,
+            "std": 0.2282801,
+            "peak": 0.7662207
+          },
+          "velocity": {
+            "mean": 0.0049166,
+            "rms": 0.2034485,
+            "std": 0.2033891,
+            "peak": 0.8903712
+          },
+          "powered": {
+            "mean": -0.0222098,
+            "rms": 0.2361843,
+            "std": 0.2351378,
+            "peak": 0.8903712
+          },
+          "error": {
+            "mean": -0.2613512,
+            "rms": 0.5728299,
+            "std": 0.5097349,
+            "peak": 1.7914282
+          },
+          "slew": {
+            "mean": 0.0000269,
+            "rms": 0.0107733,
+            "std": 0.0107733,
+            "peak": 0.1917104
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 47,
+          "longestMs": 19,
+          "torque": {
+            "mean": 0.0271402,
+            "rms": 0.257949,
+            "std": 0.2565172,
+            "peak": 1.4791999
+          },
+          "velocity": {
+            "mean": -0.0004584,
+            "rms": 1.0678365,
+            "std": 1.0678364,
+            "peak": 3.8831661
+          },
+          "powered": {
+            "mean": -0.1128786,
+            "rms": 1.1642708,
+            "std": 1.158786,
+            "peak": 3.8831661
+          },
+          "error": {
+            "mean": 0.0513963,
+            "rms": 1.2603063,
+            "std": 1.2592579,
+            "peak": 4.5031618
+          },
+          "slew": {
+            "mean": 0.0000034,
+            "rms": 0.0264554,
+            "std": 0.0264554,
+            "peak": 0.5999413
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1745133,
+            "rms": 0.2806212,
+            "std": 0.2197575,
+            "peak": 0.6427958
+          },
+          "velocity": {
+            "mean": -0.0080866,
+            "rms": 0.8375349,
+            "std": 0.8374959,
+            "peak": 2.5880599
+          },
+          "powered": {
+            "mean": 0.0068443,
+            "rms": 0.8963632,
+            "std": 0.896337,
+            "peak": 2.5880599
+          },
+          "error": {
+            "mean": 0.3255736,
+            "rms": 1.0645173,
+            "std": 1.0135082,
+            "peak": 2.6899044
+          },
+          "slew": {
+            "mean": -0.000017,
+            "rms": 0.024944,
+            "std": 0.024944,
+            "peak": 0.5662194
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1209658,
+            "rms": 0.2483216,
+            "std": 0.2168661,
+            "peak": 0.6840848
+          },
+          "velocity": {
+            "mean": -0.0025334,
+            "rms": 0.1936004,
+            "std": 0.1935838,
+            "peak": 0.7056869
+          },
+          "powered": {
+            "mean": -0.0050243,
+            "rms": 0.1645806,
+            "std": 0.1645039,
+            "peak": 0.6950948
+          },
+          "error": {
+            "mean": 0.2286084,
+            "rms": 0.4839739,
+            "std": 0.4265782,
+            "peak": 1.3660257
+          },
+          "slew": {
+            "mean": 0.000003,
+            "rms": 0.0105387,
+            "std": 0.0105387,
+            "peak": 0.0985474
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 66,
+          "longestMs": 34,
+          "torque": {
+            "mean": 0.0206533,
+            "rms": 0.2421124,
+            "std": 0.2412299,
+            "peak": 1.431458
+          },
+          "velocity": {
+            "mean": 0.0010735,
+            "rms": 1.0723877,
+            "std": 1.0723872,
+            "peak": 2.8860885
+          },
+          "powered": {
+            "mean": -0.1157282,
+            "rms": 1.1695775,
+            "std": 1.1638379,
+            "peak": 2.8860885
+          },
+          "error": {
+            "mean": 0.0404701,
+            "rms": 1.2060608,
+            "std": 1.2053816,
+            "peak": 4.0433473
+          },
+          "slew": {
+            "mean": 0.0000244,
+            "rms": 0.0227449,
+            "std": 0.0227448,
+            "peak": 0.5440735
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1755336,
+            "rms": 0.2890341,
+            "std": 0.2296272,
+            "peak": 0.6954599
+          },
+          "velocity": {
+            "mean": 0.0088516,
+            "rms": 0.9068435,
+            "std": 0.9068003,
+            "peak": 2.8910856
+          },
+          "powered": {
+            "mean": -0.0195175,
+            "rms": 0.9341352,
+            "std": 0.9339313,
+            "peak": 2.8910856
+          },
+          "error": {
+            "mean": 0.3436971,
+            "rms": 1.1685115,
+            "std": 1.116822,
+            "peak": 3.0062253
+          },
+          "slew": {
+            "mean": 0.00003,
+            "rms": 0.0352963,
+            "std": 0.0352963,
+            "peak": 0.601513
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1704642,
+            "rms": 0.2752851,
+            "std": 0.216157,
+            "peak": 0.6685272
+          },
+          "velocity": {
+            "mean": 0.0018606,
+            "rms": 0.1732816,
+            "std": 0.1732716,
+            "peak": 0.7700129
+          },
+          "powered": {
+            "mean": -0.0276276,
+            "rms": 0.1785466,
+            "std": 0.1763962,
+            "peak": 0.7700129
+          },
+          "error": {
+            "mean": -0.323786,
+            "rms": 0.5513303,
+            "std": 0.4462374,
+            "peak": 1.4588712
+          },
+          "slew": {
+            "mean": 5e-7,
+            "rms": 0.0117061,
+            "std": 0.0117061,
+            "peak": 0.1907063
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 16,
+          "longestMs": 4,
+          "torque": {
+            "mean": 0.0038838,
+            "rms": 0.2239415,
+            "std": 0.2239079,
+            "peak": 1.1469092
+          },
+          "velocity": {
+            "mean": -0.0058985,
+            "rms": 1.0738371,
+            "std": 1.0738209,
+            "peak": 3.3718493
+          },
+          "powered": {
+            "mean": -0.1703914,
+            "rms": 1.2031651,
+            "std": 1.1910386,
+            "peak": 3.3718493
+          },
+          "error": {
+            "mean": 0.0017848,
+            "rms": 1.254473,
+            "std": 1.2544717,
+            "peak": 3.6595133
+          },
+          "slew": {
+            "mean": 0.0000126,
+            "rms": 0.0321935,
+            "std": 0.0321935,
+            "peak": 0.4533889
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 5,
+          "longestMs": 5,
+          "torque": {
+            "mean": 0.1636201,
+            "rms": 0.2842524,
+            "std": 0.2324389,
+            "peak": 0.9840333
+          },
+          "velocity": {
+            "mean": 0.0130305,
+            "rms": 0.7928823,
+            "std": 0.7927752,
+            "peak": 2.413207
+          },
+          "powered": {
+            "mean": -0.036136,
+            "rms": 0.8205028,
+            "std": 0.8197067,
+            "peak": 2.413207
+          },
+          "error": {
+            "mean": 0.3249347,
+            "rms": 1.0384588,
+            "std": 0.9863134,
+            "peak": 2.6202156
+          },
+          "slew": {
+            "mean": 0.0000231,
+            "rms": 0.0195505,
+            "std": 0.0195505,
+            "peak": 0.4944962
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1608991,
+            "rms": 0.2716249,
+            "std": 0.2188414,
+            "peak": 0.6819293
+          },
+          "velocity": {
+            "mean": -0.0049777,
+            "rms": 0.1794484,
+            "std": 0.1793794,
+            "peak": 0.7908673
+          },
+          "powered": {
+            "mean": 0.0142475,
+            "rms": 0.2165837,
+            "std": 0.2161146,
+            "peak": 0.7908673
+          },
+          "error": {
+            "mean": 0.3025413,
+            "rms": 0.5854274,
+            "std": 0.5011926,
+            "peak": 1.5940169
+          },
+          "slew": {
+            "mean": -0.0000341,
+            "rms": 0.0084731,
+            "std": 0.008473,
+            "peak": 0.1284747
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 34,
+          "longestMs": 13,
+          "torque": {
+            "mean": 0.0096892,
+            "rms": 0.2482629,
+            "std": 0.2480738,
+            "peak": 1.1999986
+          },
+          "velocity": {
+            "mean": -0.0165541,
+            "rms": 1.1968796,
+            "std": 1.1967651,
+            "peak": 3.7146661
+          },
+          "powered": {
+            "mean": -0.1472523,
+            "rms": 1.2739093,
+            "std": 1.2653702,
+            "peak": 3.7146661
+          },
+          "error": {
+            "mean": 0.002697,
+            "rms": 1.4105503,
+            "std": 1.4105478,
+            "peak": 4.2295335
+          },
+          "slew": {
+            "mean": 0.0000075,
+            "rms": 0.0333491,
+            "std": 0.0333491,
+            "peak": 0.443167
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 9,
+          "longestMs": 9,
+          "torque": {
+            "mean": 0.1725852,
+            "rms": 0.2957605,
+            "std": 0.2401845,
+            "peak": 0.9913558
+          },
+          "velocity": {
+            "mean": 0.0054965,
+            "rms": 0.7972485,
+            "std": 0.7972296,
+            "peak": 2.409737
+          },
+          "powered": {
+            "mean": -0.0024485,
+            "rms": 0.8742832,
+            "std": 0.8742798,
+            "peak": 2.409737
+          },
+          "error": {
+            "mean": 0.3348622,
+            "rms": 1.0318317,
+            "std": 0.9759836,
+            "peak": 2.4937571
+          },
+          "slew": {
+            "mean": -0.0000093,
+            "rms": 0.0176267,
+            "std": 0.0176267,
+            "peak": 0.3726859
+          }
+        }
+      ],
+      "worstOver": "FRH",
+      "worstRms": "RRK",
+      "worstKneeOver": "RRK",
+      "worstKneeRms": "RRK",
+      "support": {
+        "tp": 17468,
+        "fp": 1572,
+        "tn": 9961,
+        "fn": 999,
+        "precision": 0.917437,
+        "recall": 0.9459035,
+        "f1": 0.9314528
+      }
+    },
+    {
+      "name": "bank",
+      "scene": 1,
+      "seed": 427,
+      "elapsed": 6900,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 412,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 18277,
+      "stanceCount": 70,
+      "stanceMs": {
+        "mean": 246.9571429,
+        "rms": 306.4941155,
+        "std": 181.5235865,
+        "peak": 712
+      },
+      "slip": {
+        "mean": 29.4128919,
+        "rms": 70.6467703,
+        "std": 64.2327638,
+        "peak": 702.7341018
+      },
+      "path": {
+        "mean": 4.7639098,
+        "rms": 5.1365226,
+        "std": 1.9206841,
+        "peak": 12.632951
+      },
+      "drift": {
+        "mean": 4.1055481,
+        "rms": 4.3478148,
+        "std": 1.4310725,
+        "peak": 9.3804462
+      },
+      "tilt": {
+        "mean": 10.5493576,
+        "rms": 10.5855009,
+        "std": 0.8740039,
+        "peak": 12.6328593
+      },
+      "pitchRollRate": {
+        "mean": 0.2921897,
+        "rms": 0.3666225,
+        "std": 0.2214436,
+        "peak": 1.0844314
+      },
+      "rate": {
+        "mean": 0.3387232,
+        "rms": 0.4068605,
+        "std": 0.2253932,
+        "peak": 1.0988859
+      },
+      "gyroDelta": {
+        "mean": 0.0152696,
+        "rms": 0.0208079,
+        "std": 0.0141354,
+        "peak": 0.0866649
+      },
+      "forward": {
+        "mean": 52.4287681,
+        "rms": 82.6173134,
+        "std": 63.8501742,
+        "peak": 217.174616
+      },
+      "lateral": {
+        "mean": 22.595462,
+        "rms": 52.4875023,
+        "std": 47.3749194,
+        "peak": 147.5749708
+      },
+      "yaw": {
+        "mean": -0.8859108,
+        "rms": 10.3996111,
+        "std": 10.3618084,
+        "peak": 39.2647477
+      },
+      "vertical": {
+        "mean": -5.2085216,
+        "rms": 15.0633225,
+        "std": 14.134178,
+        "peak": 68.9202567
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 3400,
+          "all": {
+            "forward": {
+              "mean": 75.8952161,
+              "rms": 96.7764715,
+              "std": 60.046662,
+              "peak": 217.174616
+            },
+            "lateral": {
+              "mean": 11.6054431,
+              "rms": 39.3121335,
+              "std": 37.5600523,
+              "peak": 78.3442112
+            },
+            "yaw": {
+              "mean": 1.274623,
+              "rms": 6.1794904,
+              "std": 6.0466055,
+              "peak": 17.8570133
+            },
+            "vertical": {
+              "mean": -2.7469341,
+              "rms": 8.6508394,
+              "std": 8.2031321,
+              "peak": 30.0487667
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 93.689658,
+              "rms": 108.417836,
+              "std": 54.5589143,
+              "peak": 217.174616
+            },
+            "lateral": {
+              "mean": 12.9292873,
+              "rms": 41.3377597,
+              "std": 39.2637734,
+              "peak": 76.9699354
+            },
+            "yaw": {
+              "mean": 1.5863688,
+              "rms": 6.730631,
+              "std": 6.5410112,
+              "peak": 17.8570133
+            },
+            "vertical": {
+              "mean": -3.3528698,
+              "rms": 9.4506257,
+              "std": 8.8358695,
+              "peak": 30.0487667
+            }
+          }
+        },
+        {
+          "cmd": [
+            0,
+            1,
+            0
+          ],
+          "ms": 1800,
+          "all": {
+            "forward": {
+              "mean": 37.0155037,
+              "rms": 72.1263505,
+              "std": 61.9036583,
+              "peak": 176.7397187
+            },
+            "lateral": {
+              "mean": 37.7553665,
+              "rms": 64.6045954,
+              "std": 52.4240979,
+              "peak": 147.5749708
+            },
+            "yaw": {
+              "mean": 0.0232413,
+              "rms": 11.3525855,
+              "std": 11.3525617,
+              "peak": 34.6407788
+            },
+            "vertical": {
+              "mean": -8.8368577,
+              "rms": 19.1751188,
+              "std": 17.0174948,
+              "peak": 68.9202567
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 4.9370569,
+              "rms": 49.7888065,
+              "std": 49.5434226,
+              "peak": 107.0324569
+            },
+            "lateral": {
+              "mean": 51.047405,
+              "rms": 74.7249492,
+              "std": 54.5708757,
+              "peak": 147.5749708
+            },
+            "yaw": {
+              "mean": -0.0340129,
+              "rms": 13.3591917,
+              "std": 13.3591484,
+              "peak": 34.6407788
+            },
+            "vertical": {
+              "mean": -11.8167499,
+              "rms": 22.7998273,
+              "std": 19.4986294,
+              "peak": 68.9202567
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            -1
+          ],
+          "ms": 1700,
+          "all": {
+            "forward": {
+              "mean": 21.8157992,
+              "rms": 58.8591141,
+              "std": 54.6668658,
+              "peak": 129.8547502
+            },
+            "lateral": {
+              "mean": 28.5238364,
+              "rms": 60.5941449,
+              "std": 53.4606506,
+              "peak": 139.1340198
+            },
+            "yaw": {
+              "mean": -6.1696101,
+              "rms": 15.0377815,
+              "std": 13.7138901,
+              "peak": 39.2647477
+            },
+            "vertical": {
+              "mean": -6.2899289,
+              "rms": 19.5441616,
+              "std": 18.5043521,
+              "peak": 67.580609
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 36.9777588,
+              "rms": 61.0103548,
+              "std": 48.527402,
+              "peak": 129.8547502
+            },
+            "lateral": {
+              "mean": 11.6308684,
+              "rms": 44.6298124,
+              "std": 43.0876207,
+              "peak": 92.7003917
+            },
+            "yaw": {
+              "mean": -9.7946719,
+              "rms": 15.4617117,
+              "std": 11.9636504,
+              "peak": 39.2647477
+            },
+            "vertical": {
+              "mean": -3.5244173,
+              "rms": 15.2544554,
+              "std": 14.841728,
+              "peak": 47.6189867
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.05684,
+            "rms": 0.2148279,
+            "std": 0.207172,
+            "peak": 0.7390298
+          },
+          "velocity": {
+            "mean": 0.0057134,
+            "rms": 0.2874865,
+            "std": 0.2874297,
+            "peak": 1.1993234
+          },
+          "powered": {
+            "mean": 0.0332261,
+            "rms": 0.3335105,
+            "std": 0.3318513,
+            "peak": 1.1993234
+          },
+          "error": {
+            "mean": -0.1031006,
+            "rms": 0.5432904,
+            "std": 0.5334179,
+            "peak": 2.0843027
+          },
+          "slew": {
+            "mean": 0.0000241,
+            "rms": 0.0107277,
+            "std": 0.0107276,
+            "peak": 0.2034156
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 310,
+          "longestMs": 39,
+          "torque": {
+            "mean": -0.0435246,
+            "rms": 0.4206578,
+            "std": 0.4184,
+            "peak": 1.5410996
+          },
+          "velocity": {
+            "mean": 0.0117118,
+            "rms": 0.9699134,
+            "std": 0.9698427,
+            "peak": 3.932238
+          },
+          "powered": {
+            "mean": -0.1819657,
+            "rms": 1.1601381,
+            "std": 1.1457787,
+            "peak": 3.932238
+          },
+          "error": {
+            "mean": -0.0719419,
+            "rms": 1.4125744,
+            "std": 1.4107412,
+            "peak": 4.2690504
+          },
+          "slew": {
+            "mean": 0.0000162,
+            "rms": 0.0523631,
+            "std": 0.0523631,
+            "peak": 0.6410553
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1645173,
+            "rms": 0.309098,
+            "std": 0.2616785,
+            "peak": 0.7923998
+          },
+          "velocity": {
+            "mean": 0.0064017,
+            "rms": 0.9146523,
+            "std": 0.9146299,
+            "peak": 3.2296902
+          },
+          "powered": {
+            "mean": 0.0182165,
+            "rms": 1.0098768,
+            "std": 1.0097125,
+            "peak": 3.1682038
+          },
+          "error": {
+            "mean": 0.320318,
+            "rms": 1.130277,
+            "std": 1.0839384,
+            "peak": 3.0481184
+          },
+          "slew": {
+            "mean": -0.0000442,
+            "rms": 0.0261201,
+            "std": 0.0261201,
+            "peak": 0.6345241
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1854682,
+            "rms": 0.3229868,
+            "std": 0.2644277,
+            "peak": 0.7420706
+          },
+          "velocity": {
+            "mean": -0.0026951,
+            "rms": 0.2846472,
+            "std": 0.2846345,
+            "peak": 1.2164692
+          },
+          "powered": {
+            "mean": -0.0222993,
+            "rms": 0.205757,
+            "std": 0.204545,
+            "peak": 1.0537606
+          },
+          "error": {
+            "mean": 0.3516445,
+            "rms": 0.6437711,
+            "std": 0.539247,
+            "peak": 1.4705341
+          },
+          "slew": {
+            "mean": 0.0000514,
+            "rms": 0.0080916,
+            "std": 0.0080914,
+            "peak": 0.280683
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.042364,
+            "rms": 0.095872,
+            "std": 0.0860042,
+            "peak": 0.3869642
+          },
+          "velocity": {
+            "mean": -0.0031302,
+            "rms": 0.8223005,
+            "std": 0.8222946,
+            "peak": 2.7596909
+          },
+          "powered": {
+            "mean": 0.001022,
+            "rms": 0.8876286,
+            "std": 0.887628,
+            "peak": 2.7596909
+          },
+          "error": {
+            "mean": 0.0779202,
+            "rms": 0.8680935,
+            "std": 0.8645893,
+            "peak": 2.7622253
+          },
+          "slew": {
+            "mean": 0.0000104,
+            "rms": 0.0052962,
+            "std": 0.0052962,
+            "peak": 0.0821351
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1520425,
+            "rms": 0.228157,
+            "std": 0.1701138,
+            "peak": 0.4411967
+          },
+          "velocity": {
+            "mean": 0.0037392,
+            "rms": 0.9109478,
+            "std": 0.9109401,
+            "peak": 2.8447287
+          },
+          "powered": {
+            "mean": 0.013178,
+            "rms": 0.9756143,
+            "std": 0.9755253,
+            "peak": 2.8447287
+          },
+          "error": {
+            "mean": 0.2939504,
+            "rms": 1.0836813,
+            "std": 1.0430524,
+            "peak": 2.9616307
+          },
+          "slew": {
+            "mean": 0.000031,
+            "rms": 0.0075457,
+            "std": 0.0075457,
+            "peak": 0.1809871
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1169774,
+            "rms": 0.2376534,
+            "std": 0.2068705,
+            "peak": 0.6475852
+          },
+          "velocity": {
+            "mean": 0.0022368,
+            "rms": 0.2998504,
+            "std": 0.299842,
+            "peak": 1.183737
+          },
+          "powered": {
+            "mean": 0.0128416,
+            "rms": 0.343185,
+            "std": 0.3429446,
+            "peak": 1.183737
+          },
+          "error": {
+            "mean": -0.2212743,
+            "rms": 0.6263846,
+            "std": 0.5859994,
+            "peak": 1.7221821
+          },
+          "slew": {
+            "mean": -0.0000385,
+            "rms": 0.0091802,
+            "std": 0.0091801,
+            "peak": 0.1851159
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 102,
+          "longestMs": 15,
+          "torque": {
+            "mean": -0.0217278,
+            "rms": 0.2897457,
+            "std": 0.2889298,
+            "peak": 1.1201983
+          },
+          "velocity": {
+            "mean": -0.0082325,
+            "rms": 0.9102871,
+            "std": 0.9102499,
+            "peak": 3.6804717
+          },
+          "powered": {
+            "mean": -0.0719824,
+            "rms": 0.9487033,
+            "std": 0.9459685,
+            "peak": 3.6804717
+          },
+          "error": {
+            "mean": -0.0493585,
+            "rms": 1.2797471,
+            "std": 1.2787949,
+            "peak": 4.2024318
+          },
+          "slew": {
+            "mean": 0.0000221,
+            "rms": 0.0337131,
+            "std": 0.0337131,
+            "peak": 0.4008375
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1690332,
+            "rms": 0.2803975,
+            "std": 0.2237198,
+            "peak": 0.7672782
+          },
+          "velocity": {
+            "mean": 0.0054762,
+            "rms": 0.8929591,
+            "std": 0.8929423,
+            "peak": 3.8785012
+          },
+          "powered": {
+            "mean": -0.0027107,
+            "rms": 1.0459384,
+            "std": 1.0459349,
+            "peak": 3.1425043
+          },
+          "error": {
+            "mean": 0.328059,
+            "rms": 1.0601254,
+            "std": 1.0080889,
+            "peak": 4.1830873
+          },
+          "slew": {
+            "mean": 0.0000344,
+            "rms": 0.021757,
+            "std": 0.021757,
+            "peak": 0.5840996
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.148352,
+            "rms": 0.2690729,
+            "std": 0.2244814,
+            "peak": 0.6646512
+          },
+          "velocity": {
+            "mean": -0.005549,
+            "rms": 0.3165697,
+            "std": 0.3165211,
+            "peak": 1.2068004
+          },
+          "powered": {
+            "mean": 0.0084713,
+            "rms": 0.1849311,
+            "std": 0.184737,
+            "peak": 1.1358201
+          },
+          "error": {
+            "mean": 0.2780326,
+            "rms": 0.5095776,
+            "std": 0.4270448,
+            "peak": 1.1274068
+          },
+          "slew": {
+            "mean": -0.0000417,
+            "rms": 0.0064438,
+            "std": 0.0064437,
+            "peak": 0.0476856
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0369248,
+            "rms": 0.1198115,
+            "std": 0.1139796,
+            "peak": 0.4186998
+          },
+          "velocity": {
+            "mean": 0.0034751,
+            "rms": 0.8173636,
+            "std": 0.8173563,
+            "peak": 2.7134773
+          },
+          "powered": {
+            "mean": 0.0022437,
+            "rms": 0.9112545,
+            "std": 0.9112518,
+            "peak": 2.7134773
+          },
+          "error": {
+            "mean": 0.0738396,
+            "rms": 0.8774518,
+            "std": 0.8743394,
+            "peak": 2.7236362
+          },
+          "slew": {
+            "mean": 0.0000147,
+            "rms": 0.0061749,
+            "std": 0.0061749,
+            "peak": 0.0895504
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1480092,
+            "rms": 0.2255906,
+            "std": 0.170248,
+            "peak": 0.5000845
+          },
+          "velocity": {
+            "mean": 0.0020585,
+            "rms": 0.8896692,
+            "std": 0.8896669,
+            "peak": 2.8527518
+          },
+          "powered": {
+            "mean": 0.0001394,
+            "rms": 0.9193171,
+            "std": 0.9193171,
+            "peak": 2.8527518
+          },
+          "error": {
+            "mean": 0.2846424,
+            "rms": 1.0809796,
+            "std": 1.0428306,
+            "peak": 2.968019
+          },
+          "slew": {
+            "mean": -0.0000335,
+            "rms": 0.0061942,
+            "std": 0.0061941,
+            "peak": 0.1607143
+          }
+        }
+      ],
+      "worstOver": "FLH",
+      "worstRms": "FLH",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "FLK",
+      "support": {
+        "tp": 16858,
+        "fp": 1032,
+        "tn": 8291,
+        "fn": 1419,
+        "precision": 0.9423141,
+        "recall": 0.9223614,
+        "f1": 0.932231
+      }
+    },
+    {
+      "name": "hills",
+      "scene": 3,
+      "seed": 427,
+      "elapsed": 7250,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 11,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 17350,
+      "stanceCount": 51,
+      "stanceMs": {
+        "mean": 335.4901961,
+        "rms": 384.1157403,
+        "std": 187.0594299,
+        "peak": 796
+      },
+      "slip": {
+        "mean": 6.1432977,
+        "rms": 19.3967336,
+        "std": 18.3981838,
+        "peak": 373.69629
+      },
+      "path": {
+        "mean": 1.8827809,
+        "rms": 2.2909209,
+        "std": 1.3051645,
+        "peak": 5.1030271
+      },
+      "drift": {
+        "mean": 2.7100821,
+        "rms": 3.1565847,
+        "std": 1.6184813,
+        "peak": 8.3020566
+      },
+      "tilt": {
+        "mean": 0.4311431,
+        "rms": 0.6320486,
+        "std": 0.46217,
+        "peak": 2.6943516
+      },
+      "pitchRollRate": {
+        "mean": 0.112258,
+        "rms": 0.1869198,
+        "std": 0.1494562,
+        "peak": 0.8926671
+      },
+      "rate": {
+        "mean": 0.1754403,
+        "rms": 0.2419586,
+        "std": 0.1666273,
+        "peak": 0.8935005
+      },
+      "gyroDelta": {
+        "mean": 0.0057758,
+        "rms": 0.0129155,
+        "std": 0.0115521,
+        "peak": 0.1145246
+      },
+      "forward": {
+        "mean": 65.9218424,
+        "rms": 78.5647177,
+        "std": 42.7402101,
+        "peak": 225.272115
+      },
+      "lateral": {
+        "mean": -0.8331476,
+        "rms": 21.0870979,
+        "std": 21.0706327,
+        "peak": 90.1030384
+      },
+      "yaw": {
+        "mean": 1.08708,
+        "rms": 8.7740139,
+        "std": 8.7064101,
+        "peak": 29.6972108
+      },
+      "vertical": {
+        "mean": -0.4019153,
+        "rms": 12.4122467,
+        "std": 12.4057379,
+        "peak": 52.2613104
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 3600,
+          "all": {
+            "forward": {
+              "mean": 79.3351112,
+              "rms": 92.3899108,
+              "std": 47.3480279,
+              "peak": 225.272115
+            },
+            "lateral": {
+              "mean": -0.8149996,
+              "rms": 15.8291544,
+              "std": 15.8081594,
+              "peak": 90.1030384
+            },
+            "yaw": {
+              "mean": 0.1084729,
+              "rms": 4.1742361,
+              "std": 4.1728265,
+              "peak": 29.6972108
+            },
+            "vertical": {
+              "mean": -0.1301334,
+              "rms": 11.0475046,
+              "std": 11.0467382,
+              "peak": 44.01523
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 97.6062206,
+              "rms": 103.4681077,
+              "std": 34.3318367,
+              "peak": 225.272115
+            },
+            "lateral": {
+              "mean": -1.1017641,
+              "rms": 17.7877399,
+              "std": 17.7535858,
+              "peak": 90.1030384
+            },
+            "yaw": {
+              "mean": 0.1492793,
+              "rms": 4.6823,
+              "std": 4.6799198,
+              "peak": 29.6972108
+            },
+            "vertical": {
+              "mean": -0.2462118,
+              "rms": 12.1554751,
+              "std": 12.1529813,
+              "peak": 44.01523
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            1
+          ],
+          "ms": 1850,
+          "all": {
+            "forward": {
+              "mean": 62.9478716,
+              "rms": 74.7507663,
+              "std": 40.3142968,
+              "peak": 201.4021019
+            },
+            "lateral": {
+              "mean": -0.5801554,
+              "rms": 32.4936893,
+              "std": 32.4885097,
+              "peak": 85.5320795
+            },
+            "yaw": {
+              "mean": 7.4757573,
+              "rms": 12.2507067,
+              "std": 9.705301,
+              "peak": 28.7559849
+            },
+            "vertical": {
+              "mean": 0.0170142,
+              "rms": 16.6813052,
+              "std": 16.6812965,
+              "peak": 52.2613104
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 47.0351592,
+              "rms": 51.9600587,
+              "std": 22.0803419,
+              "peak": 115.6079343
+            },
+            "lateral": {
+              "mean": 1.5549772,
+              "rms": 26.2826278,
+              "std": 26.2365884,
+              "peak": 85.2433216
+            },
+            "yaw": {
+              "mean": 10.7492484,
+              "rms": 13.1799978,
+              "std": 7.6266638,
+              "peak": 25.1694258
+            },
+            "vertical": {
+              "mean": 1.6134345,
+              "rms": 14.6467904,
+              "std": 14.5576542,
+              "peak": 43.1606588
+            }
+          }
+        },
+        {
+          "cmd": [
+            1,
+            0,
+            -1
+          ],
+          "ms": 1800,
+          "all": {
+            "forward": {
+              "mean": 42.1518859,
+              "rms": 45.2375275,
+              "std": 16.4210965,
+              "peak": 91.5700287
+            },
+            "lateral": {
+              "mean": -1.1294636,
+              "rms": 14.3080969,
+              "std": 14.263448,
+              "peak": 58.141855
+            },
+            "yaw": {
+              "mean": -3.5218464,
+              "rms": 10.9988413,
+              "std": 10.4197461,
+              "peak": 16.9098843
+            },
+            "vertical": {
+              "mean": -1.3760454,
+              "rms": 9.5102447,
+              "std": 9.4101675,
+              "peak": 33.6074569
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 41.1613356,
+              "rms": 44.1398581,
+              "std": 15.9396213,
+              "peak": 84.8361235
+            },
+            "lateral": {
+              "mean": -0.1196229,
+              "rms": 15.9278769,
+              "std": 15.9274277,
+              "peak": 58.141855
+            },
+            "yaw": {
+              "mean": -11.382624,
+              "rms": 11.9687865,
+              "std": 3.6996922,
+              "peak": 16.9098843
+            },
+            "vertical": {
+              "mean": -0.8235461,
+              "rms": 9.416987,
+              "std": 9.380907,
+              "peak": 30.465137
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1878938,
+            "rms": 0.3041755,
+            "std": 0.2392042,
+            "peak": 0.6715652
+          },
+          "velocity": {
+            "mean": 0.0047971,
+            "rms": 0.1727446,
+            "std": 0.172678,
+            "peak": 0.6853803
+          },
+          "powered": {
+            "mean": -0.0013436,
+            "rms": 0.1903042,
+            "std": 0.1902995,
+            "peak": 0.6650903
+          },
+          "error": {
+            "mean": -0.3542698,
+            "rms": 0.619485,
+            "std": 0.5081876,
+            "peak": 1.5370619
+          },
+          "slew": {
+            "mean": 0.0000312,
+            "rms": 0.0055869,
+            "std": 0.0055868,
+            "peak": 0.0713943
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 11,
+          "longestMs": 11,
+          "torque": {
+            "mean": -0.0042124,
+            "rms": 0.1306014,
+            "std": 0.1305334,
+            "peak": 1.0260218
+          },
+          "velocity": {
+            "mean": 0.0100551,
+            "rms": 0.8780129,
+            "std": 0.8779553,
+            "peak": 2.9468598
+          },
+          "powered": {
+            "mean": -0.1595837,
+            "rms": 1.0689776,
+            "std": 1.0569987,
+            "peak": 2.9468598
+          },
+          "error": {
+            "mean": 0.0015569,
+            "rms": 0.912544,
+            "std": 0.9125427,
+            "peak": 3.0386572
+          },
+          "slew": {
+            "mean": 0.0000219,
+            "rms": 0.0108723,
+            "std": 0.0108722,
+            "peak": 0.3482943
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1704438,
+            "rms": 0.2509652,
+            "std": 0.1842075,
+            "peak": 0.7268579
+          },
+          "velocity": {
+            "mean": 0.0009126,
+            "rms": 0.9919857,
+            "std": 0.9919853,
+            "peak": 2.9742003
+          },
+          "powered": {
+            "mean": 0.0311378,
+            "rms": 1.1223287,
+            "std": 1.1218967,
+            "peak": 2.9742003
+          },
+          "error": {
+            "mean": 0.3263952,
+            "rms": 1.1578509,
+            "std": 1.1108937,
+            "peak": 3.1008901
+          },
+          "slew": {
+            "mean": -0.0000081,
+            "rms": 0.0167781,
+            "std": 0.0167781,
+            "peak": 0.7311159
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1327812,
+            "rms": 0.2498697,
+            "std": 0.2116696,
+            "peak": 0.5384247
+          },
+          "velocity": {
+            "mean": -0.0050296,
+            "rms": 0.1814164,
+            "std": 0.1813467,
+            "peak": 0.649934
+          },
+          "powered": {
+            "mean": -0.0429593,
+            "rms": 0.1772018,
+            "std": 0.1719156,
+            "peak": 0.6498719
+          },
+          "error": {
+            "mean": 0.2487906,
+            "rms": 0.499828,
+            "std": 0.4335104,
+            "peak": 0.9748861
+          },
+          "slew": {
+            "mean": 0.0000269,
+            "rms": 0.0052498,
+            "std": 0.0052497,
+            "peak": 0.0778573
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0121865,
+            "rms": 0.116599,
+            "std": 0.1159604,
+            "peak": 0.6944194
+          },
+          "velocity": {
+            "mean": -0.0034528,
+            "rms": 0.8834953,
+            "std": 0.8834885,
+            "peak": 2.8743612
+          },
+          "powered": {
+            "mean": -0.1322758,
+            "rms": 1.1050352,
+            "std": 1.0970897,
+            "peak": 2.8743612
+          },
+          "error": {
+            "mean": 0.0199774,
+            "rms": 0.9187759,
+            "std": 0.9185587,
+            "peak": 2.8872451
+          },
+          "slew": {
+            "mean": -0.0000059,
+            "rms": 0.0091031,
+            "std": 0.0091031,
+            "peak": 0.3408126
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1560461,
+            "rms": 0.2380757,
+            "std": 0.1798045,
+            "peak": 0.6919939
+          },
+          "velocity": {
+            "mean": 0.0021008,
+            "rms": 1.0180695,
+            "std": 1.0180673,
+            "peak": 3.1402147
+          },
+          "powered": {
+            "mean": 0.0166758,
+            "rms": 1.0971964,
+            "std": 1.0970696,
+            "peak": 3.1402147
+          },
+          "error": {
+            "mean": 0.3000322,
+            "rms": 1.1850476,
+            "std": 1.1464373,
+            "peak": 3.2618553
+          },
+          "slew": {
+            "mean": 0.0000163,
+            "rms": 0.0179064,
+            "std": 0.0179064,
+            "peak": 0.6690838
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1607647,
+            "rms": 0.2732975,
+            "std": 0.2210119,
+            "peak": 0.5125022
+          },
+          "velocity": {
+            "mean": 0.0047945,
+            "rms": 0.1745458,
+            "std": 0.1744799,
+            "peak": 0.6071147
+          },
+          "powered": {
+            "mean": 0.0307555,
+            "rms": 0.1832573,
+            "std": 0.1806581,
+            "peak": 0.5981995
+          },
+          "error": {
+            "mean": -0.3024596,
+            "rms": 0.545032,
+            "std": 0.4534072,
+            "peak": 1.1406875
+          },
+          "slew": {
+            "mean": -0.0000241,
+            "rms": 0.004847,
+            "std": 0.004847,
+            "peak": 0.0736677
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0283449,
+            "rms": 0.1137089,
+            "std": 0.1101194,
+            "peak": 0.7525404
+          },
+          "velocity": {
+            "mean": -0.0162221,
+            "rms": 0.9188153,
+            "std": 0.9186721,
+            "peak": 3.1376431
+          },
+          "powered": {
+            "mean": -0.0439547,
+            "rms": 1.045118,
+            "std": 1.0441933,
+            "peak": 3.1376431
+          },
+          "error": {
+            "mean": 0.0386438,
+            "rms": 1.0058282,
+            "std": 1.0050856,
+            "peak": 3.5656702
+          },
+          "slew": {
+            "mean": 0.0000146,
+            "rms": 0.0075193,
+            "std": 0.0075193,
+            "peak": 0.2471971
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1648787,
+            "rms": 0.2475402,
+            "std": 0.1846379,
+            "peak": 0.6555428
+          },
+          "velocity": {
+            "mean": 0.0099182,
+            "rms": 0.9734175,
+            "std": 0.973367,
+            "peak": 2.9683506
+          },
+          "powered": {
+            "mean": 0.0114352,
+            "rms": 1.0480378,
+            "std": 1.0479755,
+            "peak": 2.9683506
+          },
+          "error": {
+            "mean": 0.3243664,
+            "rms": 1.1304072,
+            "std": 1.0828697,
+            "peak": 2.9591219
+          },
+          "slew": {
+            "mean": 0.0000299,
+            "rms": 0.0068303,
+            "std": 0.0068302,
+            "peak": 0.2388947
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1851202,
+            "rms": 0.2894981,
+            "std": 0.2225751,
+            "peak": 0.5919076
+          },
+          "velocity": {
+            "mean": -0.0048497,
+            "rms": 0.1673547,
+            "std": 0.1672844,
+            "peak": 0.6041226
+          },
+          "powered": {
+            "mean": -0.0008247,
+            "rms": 0.1832896,
+            "std": 0.1832878,
+            "peak": 0.6041226
+          },
+          "error": {
+            "mean": 0.3489224,
+            "rms": 0.5979096,
+            "std": 0.48554,
+            "peak": 1.3740309
+          },
+          "slew": {
+            "mean": -0.0000339,
+            "rms": 0.0050779,
+            "std": 0.0050778,
+            "peak": 0.0615697
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0124493,
+            "rms": 0.1172864,
+            "std": 0.1166238,
+            "peak": 0.7338756
+          },
+          "velocity": {
+            "mean": -0.0072161,
+            "rms": 0.953414,
+            "std": 0.9533867,
+            "peak": 3.079817
+          },
+          "powered": {
+            "mean": -0.1439559,
+            "rms": 1.0786469,
+            "std": 1.0689976,
+            "peak": 3.079817
+          },
+          "error": {
+            "mean": 0.0168854,
+            "rms": 1.0230072,
+            "std": 1.0228679,
+            "peak": 3.603099
+          },
+          "slew": {
+            "mean": 0.0000048,
+            "rms": 0.0087717,
+            "std": 0.0087717,
+            "peak": 0.2294293
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1829424,
+            "rms": 0.2634155,
+            "std": 0.1895252,
+            "peak": 0.6699986
+          },
+          "velocity": {
+            "mean": 0.0177561,
+            "rms": 0.9661334,
+            "std": 0.9659702,
+            "peak": 2.8131238
+          },
+          "powered": {
+            "mean": 0.0399097,
+            "rms": 1.0745337,
+            "std": 1.0737923,
+            "peak": 2.8131238
+          },
+          "error": {
+            "mean": 0.36635,
+            "rms": 1.1471351,
+            "std": 1.0870633,
+            "peak": 2.9349107
+          },
+          "slew": {
+            "mean": -0.000019,
+            "rms": 0.0081333,
+            "std": 0.0081333,
+            "peak": 0.2229997
+          }
+        }
+      ],
+      "worstOver": "FLH",
+      "worstRms": "FLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "RRK",
+      "support": {
+        "tp": 17029,
+        "fp": 901,
+        "tn": 10749,
+        "fn": 321,
+        "precision": 0.949749,
+        "recall": 0.9814986,
+        "f1": 0.9653628
+      }
+    },
+    {
+      "name": "hills2",
+      "scene": 3,
+      "seed": 51193,
+      "elapsed": 5800,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 0,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 14242,
+      "stanceCount": 39,
+      "stanceMs": {
+        "mean": 329.7435897,
+        "rms": 385.341274,
+        "std": 199.3917312,
+        "peak": 795
+      },
+      "slip": {
+        "mean": 7.689384,
+        "rms": 24.8458316,
+        "std": 23.6260178,
+        "peak": 430.2079766
+      },
+      "path": {
+        "mean": 1.942149,
+        "rms": 2.4155801,
+        "std": 1.4363441,
+        "peak": 5.3518806
+      },
+      "drift": {
+        "mean": 3.2529407,
+        "rms": 3.725655,
+        "std": 1.8162825,
+        "peak": 6.6061081
+      },
+      "tilt": {
+        "mean": 0.5343879,
+        "rms": 0.7714213,
+        "std": 0.5563455,
+        "peak": 3.2907446
+      },
+      "pitchRollRate": {
+        "mean": 0.1295172,
+        "rms": 0.2097823,
+        "std": 0.165027,
+        "peak": 0.9107569
+      },
+      "rate": {
+        "mean": 0.1452571,
+        "rms": 0.232004,
+        "std": 0.1809039,
+        "peak": 0.9696763
+      },
+      "gyroDelta": {
+        "mean": 0.0063252,
+        "rms": 0.0140616,
+        "std": 0.0125587,
+        "peak": 0.1246202
+      },
+      "forward": {
+        "mean": 89.168046,
+        "rms": 101.6655624,
+        "std": 48.8359105,
+        "peak": 250.0503308
+      },
+      "lateral": {
+        "mean": -0.7481496,
+        "rms": 23.6782655,
+        "std": 23.6664431,
+        "peak": 89.680564
+      },
+      "yaw": {
+        "mean": 0.0371222,
+        "rms": 5.6126135,
+        "std": 5.6124908,
+        "peak": 29.6450008
+      },
+      "vertical": {
+        "mean": -0.5031408,
+        "rms": 12.9307217,
+        "std": 12.9209292,
+        "peak": 51.5007942
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 5800,
+          "all": {
+            "forward": {
+              "mean": 89.168046,
+              "rms": 101.6655624,
+              "std": 48.8359105,
+              "peak": 250.0503308
+            },
+            "lateral": {
+              "mean": -0.7481496,
+              "rms": 23.6782655,
+              "std": 23.6664431,
+              "peak": 89.680564
+            },
+            "yaw": {
+              "mean": 0.0371222,
+              "rms": 5.6126135,
+              "std": 5.6124908,
+              "peak": 29.6450008
+            },
+            "vertical": {
+              "mean": -0.5031408,
+              "rms": 12.9307217,
+              "std": 12.9209292,
+              "peak": 51.5007942
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 100.9320285,
+              "rms": 108.7540833,
+              "std": 40.4990895,
+              "peak": 250.0503308
+            },
+            "lateral": {
+              "mean": -0.9068466,
+              "rms": 25.373172,
+              "std": 25.3569613,
+              "peak": 89.680564
+            },
+            "yaw": {
+              "mean": 0.0465139,
+              "rms": 6.0110809,
+              "std": 6.0109009,
+              "peak": 29.6450008
+            },
+            "vertical": {
+              "mean": -0.6208859,
+              "rms": 13.7335364,
+              "std": 13.7194943,
+              "peak": 51.5007942
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1898609,
+            "rms": 0.2988639,
+            "std": 0.2308083,
+            "peak": 0.6341054
+          },
+          "velocity": {
+            "mean": 0.0011138,
+            "rms": 0.1054502,
+            "std": 0.1054443,
+            "peak": 0.6793734
+          },
+          "powered": {
+            "mean": -0.0317353,
+            "rms": 0.0891294,
+            "std": 0.0832881,
+            "peak": 0.5997143
+          },
+          "error": {
+            "mean": -0.361544,
+            "rms": 0.568087,
+            "std": 0.4381881,
+            "peak": 1.319267
+          },
+          "slew": {
+            "mean": 0.0000273,
+            "rms": 0.0062836,
+            "std": 0.0062835,
+            "peak": 0.0891326
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0030804,
+            "rms": 0.1623634,
+            "std": 0.1623342,
+            "peak": 0.8022617
+          },
+          "velocity": {
+            "mean": 0.0352171,
+            "rms": 1.0189413,
+            "std": 1.0183325,
+            "peak": 2.8884691
+          },
+          "powered": {
+            "mean": -0.1979637,
+            "rms": 1.1747651,
+            "std": 1.1579652,
+            "peak": 2.8884691
+          },
+          "error": {
+            "mean": 0.0395129,
+            "rms": 1.0468187,
+            "std": 1.0460727,
+            "peak": 2.8999472
+          },
+          "slew": {
+            "mean": -0.0000849,
+            "rms": 0.0104453,
+            "std": 0.010445,
+            "peak": 0.3386043
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1764597,
+            "rms": 0.2687163,
+            "std": 0.2026584,
+            "peak": 0.7440002
+          },
+          "velocity": {
+            "mean": -0.00311,
+            "rms": 1.0234443,
+            "std": 1.0234396,
+            "peak": 3.0473426
+          },
+          "powered": {
+            "mean": -0.0165371,
+            "rms": 1.1157291,
+            "std": 1.1156065,
+            "peak": 3.0473426
+          },
+          "error": {
+            "mean": 0.3340434,
+            "rms": 1.2237312,
+            "std": 1.1772566,
+            "peak": 3.1739815
+          },
+          "slew": {
+            "mean": -0.0000806,
+            "rms": 0.0163326,
+            "std": 0.0163324,
+            "peak": 0.7006118
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1439184,
+            "rms": 0.2631047,
+            "std": 0.2202534,
+            "peak": 0.5476818
+          },
+          "velocity": {
+            "mean": 0.0016016,
+            "rms": 0.0903298,
+            "std": 0.0903156,
+            "peak": 0.5970765
+          },
+          "powered": {
+            "mean": -0.002061,
+            "rms": 0.0809366,
+            "std": 0.0809103,
+            "peak": 0.4986731
+          },
+          "error": {
+            "mean": 0.2763933,
+            "rms": 0.5007323,
+            "std": 0.4175399,
+            "peak": 1.0075756
+          },
+          "slew": {
+            "mean": 0.0000112,
+            "rms": 0.0054815,
+            "std": 0.0054815,
+            "peak": 0.0477538
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0294674,
+            "rms": 0.1300784,
+            "std": 0.1266967,
+            "peak": 0.7412314
+          },
+          "velocity": {
+            "mean": -0.0094202,
+            "rms": 1.0206065,
+            "std": 1.020563,
+            "peak": 2.8244211
+          },
+          "powered": {
+            "mean": -0.1404933,
+            "rms": 1.2122099,
+            "std": 1.2040409,
+            "peak": 2.8244211
+          },
+          "error": {
+            "mean": 0.0472831,
+            "rms": 1.0693748,
+            "std": 1.068329,
+            "peak": 2.8355275
+          },
+          "slew": {
+            "mean": 0.0000509,
+            "rms": 0.0074529,
+            "std": 0.0074528,
+            "peak": 0.1888681
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1636463,
+            "rms": 0.2483978,
+            "std": 0.1868725,
+            "peak": 0.7059386
+          },
+          "velocity": {
+            "mean": -0.0008743,
+            "rms": 1.03826,
+            "std": 1.0382596,
+            "peak": 3.1911627
+          },
+          "powered": {
+            "mean": -0.000462,
+            "rms": 1.0901833,
+            "std": 1.0901832,
+            "peak": 3.1911627
+          },
+          "error": {
+            "mean": 0.3117065,
+            "rms": 1.2182932,
+            "std": 1.1777424,
+            "peak": 3.3141736
+          },
+          "slew": {
+            "mean": 0.0000362,
+            "rms": 0.0106427,
+            "std": 0.0106426,
+            "peak": 0.300044
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1697075,
+            "rms": 0.2838874,
+            "std": 0.2275773,
+            "peak": 0.511054
+          },
+          "velocity": {
+            "mean": -0.0029072,
+            "rms": 0.0704523,
+            "std": 0.0703923,
+            "peak": 0.3025251
+          },
+          "powered": {
+            "mean": -0.0060221,
+            "rms": 0.0731675,
+            "std": 0.0729193,
+            "peak": 0.2618157
+          },
+          "error": {
+            "mean": -0.3268937,
+            "rms": 0.5466054,
+            "std": 0.4380845,
+            "peak": 0.9677792
+          },
+          "slew": {
+            "mean": 0.0000311,
+            "rms": 0.0045486,
+            "std": 0.0045485,
+            "peak": 0.0543561
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0073557,
+            "rms": 0.129937,
+            "std": 0.1297286,
+            "peak": 0.819
+          },
+          "velocity": {
+            "mean": -0.0120349,
+            "rms": 1.0997219,
+            "std": 1.0996561,
+            "peak": 3.613063
+          },
+          "powered": {
+            "mean": -0.1324824,
+            "rms": 1.2223,
+            "std": 1.215099,
+            "peak": 3.613063
+          },
+          "error": {
+            "mean": 0.0025558,
+            "rms": 1.2042925,
+            "std": 1.2042898,
+            "peak": 4.0510379
+          },
+          "slew": {
+            "mean": 0.0000665,
+            "rms": 0.0114154,
+            "std": 0.0114152,
+            "peak": 0.2625558
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.149782,
+            "rms": 0.2326219,
+            "std": 0.177984,
+            "peak": 0.5673719
+          },
+          "velocity": {
+            "mean": 0.0036965,
+            "rms": 1.0187797,
+            "std": 1.018773,
+            "peak": 2.8494207
+          },
+          "powered": {
+            "mean": -0.0120843,
+            "rms": 1.0838012,
+            "std": 1.0837339,
+            "peak": 2.8494207
+          },
+          "error": {
+            "mean": 0.2895924,
+            "rms": 1.1490938,
+            "std": 1.1120039,
+            "peak": 2.891958
+          },
+          "slew": {
+            "mean": 0.0000544,
+            "rms": 0.0087867,
+            "std": 0.0087866,
+            "peak": 0.2738307
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1869524,
+            "rms": 0.2862249,
+            "std": 0.2167337,
+            "peak": 0.5150069
+          },
+          "velocity": {
+            "mean": -0.0000265,
+            "rms": 0.0647873,
+            "std": 0.0647873,
+            "peak": 0.3970537
+          },
+          "powered": {
+            "mean": 0.0190114,
+            "rms": 0.0622423,
+            "std": 0.0592677,
+            "peak": 0.3748732
+          },
+          "error": {
+            "mean": 0.3570275,
+            "rms": 0.5503067,
+            "std": 0.4187707,
+            "peak": 1.1018057
+          },
+          "slew": {
+            "mean": -0.0000421,
+            "rms": 0.0049104,
+            "std": 0.0049102,
+            "peak": 0.0556255
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0158392,
+            "rms": 0.1335959,
+            "std": 0.1326536,
+            "peak": 0.8351442
+          },
+          "velocity": {
+            "mean": 0.0222533,
+            "rms": 1.0612088,
+            "std": 1.0609755,
+            "peak": 3.5757192
+          },
+          "powered": {
+            "mean": -0.1438403,
+            "rms": 1.2236693,
+            "std": 1.2151858,
+            "peak": 3.5757192
+          },
+          "error": {
+            "mean": 0.0515009,
+            "rms": 1.1478065,
+            "std": 1.1466506,
+            "peak": 3.9633349
+          },
+          "slew": {
+            "mean": -0.0000326,
+            "rms": 0.010428,
+            "std": 0.0104279,
+            "peak": 0.2732987
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1908976,
+            "rms": 0.276045,
+            "std": 0.1993964,
+            "peak": 0.6953149
+          },
+          "velocity": {
+            "mean": 0.017964,
+            "rms": 0.9971374,
+            "std": 0.9969755,
+            "peak": 2.8252553
+          },
+          "powered": {
+            "mean": -0.0080505,
+            "rms": 1.0526942,
+            "std": 1.0526635,
+            "peak": 2.8252553
+          },
+          "error": {
+            "mean": 0.3817419,
+            "rms": 1.1921914,
+            "std": 1.1294218,
+            "peak": 2.9489678
+          },
+          "slew": {
+            "mean": -0.0000629,
+            "rms": 0.0070237,
+            "std": 0.0070234,
+            "peak": 0.1436153
+          }
+        }
+      ],
+      "worstOver": "FLR",
+      "worstRms": "FLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "RRK",
+      "support": {
+        "tp": 13951,
+        "fp": 589,
+        "tn": 8369,
+        "fn": 291,
+        "precision": 0.9594911,
+        "recall": 0.9795675,
+        "f1": 0.9694253
+      }
+    },
+    {
+      "name": "rails",
+      "scene": 4,
+      "seed": 427,
+      "elapsed": 7400,
+      "fail": null,
+      "clippedMs": 0,
+      "anyOverMs": 0,
+      "otherGroundMs": 0,
+      "airMs": 0,
+      "loadedFootMs": 18036,
+      "stanceCount": 46,
+      "stanceMs": {
+        "mean": 381.6304348,
+        "rms": 456.4886065,
+        "std": 250.479658,
+        "peak": 1065
+      },
+      "slip": {
+        "mean": 5.8831,
+        "rms": 16.7355065,
+        "std": 15.6673645,
+        "peak": 322.8158215
+      },
+      "path": {
+        "mean": 2.218845,
+        "rms": 2.8022721,
+        "std": 1.7115653,
+        "peak": 10.5653517
+      },
+      "drift": {
+        "mean": 3.458826,
+        "rms": 3.8605878,
+        "std": 1.7148355,
+        "peak": 10.4128085
+      },
+      "tilt": {
+        "mean": 0.5039045,
+        "rms": 0.6050864,
+        "std": 0.3349773,
+        "peak": 1.8764634
+      },
+      "pitchRollRate": {
+        "mean": 0.1206286,
+        "rms": 0.2003742,
+        "std": 0.1599954,
+        "peak": 0.8732614
+      },
+      "rate": {
+        "mean": 0.1293824,
+        "rms": 0.2163723,
+        "std": 0.1734276,
+        "peak": 0.9247987
+      },
+      "gyroDelta": {
+        "mean": 0.0049682,
+        "rms": 0.0123943,
+        "std": 0.011355,
+        "peak": 0.1221123
+      },
+      "forward": {
+        "mean": 76.701784,
+        "rms": 87.5959766,
+        "std": 42.3071087,
+        "peak": 191.7215933
+      },
+      "lateral": {
+        "mean": 0.4095247,
+        "rms": 22.9050739,
+        "std": 22.9014126,
+        "peak": 96.3704172
+      },
+      "yaw": {
+        "mean": -0.0650722,
+        "rms": 4.6379829,
+        "std": 4.6375263,
+        "peak": 25.7727123
+      },
+      "vertical": {
+        "mean": 0.2374713,
+        "rms": 10.8520155,
+        "std": 10.8494169,
+        "peak": 40.2836411
+      },
+      "phases": [
+        {
+          "cmd": [
+            1,
+            0,
+            0
+          ],
+          "ms": 7400,
+          "all": {
+            "forward": {
+              "mean": 76.701784,
+              "rms": 87.5959766,
+              "std": 42.3071087,
+              "peak": 191.7215933
+            },
+            "lateral": {
+              "mean": 0.4095247,
+              "rms": 22.9050739,
+              "std": 22.9014126,
+              "peak": 96.3704172
+            },
+            "yaw": {
+              "mean": -0.0650722,
+              "rms": 4.6379829,
+              "std": 4.6375263,
+              "peak": 25.7727123
+            },
+            "vertical": {
+              "mean": 0.2374713,
+              "rms": 10.8520155,
+              "std": 10.8494169,
+              "peak": 40.2836411
+            }
+          },
+          "steady": {
+            "forward": {
+              "mean": 85.2012979,
+              "rms": 92.4004902,
+              "std": 35.7573687,
+              "peak": 191.7215933
+            },
+            "lateral": {
+              "mean": 0.4453313,
+              "rms": 24.1620539,
+              "std": 24.1579496,
+              "peak": 96.3704172
+            },
+            "yaw": {
+              "mean": -0.0717303,
+              "rms": 4.8909615,
+              "std": 4.8904354,
+              "peak": 25.7727123
+            },
+            "vertical": {
+              "mean": 0.108116,
+              "rms": 11.3843417,
+              "std": 11.3838283,
+              "peak": 40.2836411
+            }
+          }
+        }
+      ],
+      "joint": [
+        {
+          "id": "FLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1660216,
+            "rms": 0.2881717,
+            "std": 0.2355414,
+            "peak": 0.5085415
+          },
+          "velocity": {
+            "mean": -0.0001023,
+            "rms": 0.0898556,
+            "std": 0.0898555,
+            "peak": 0.5593765
+          },
+          "powered": {
+            "mean": -0.0139281,
+            "rms": 0.0849446,
+            "std": 0.083795,
+            "peak": 0.5580345
+          },
+          "error": {
+            "mean": -0.3171756,
+            "rms": 0.5476753,
+            "std": 0.4464839,
+            "peak": 0.9806145
+          },
+          "slew": {
+            "mean": -0.000034,
+            "rms": 0.0055327,
+            "std": 0.0055326,
+            "peak": 0.0418563
+          }
+        },
+        {
+          "id": "FLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0304934,
+            "rms": 0.1238315,
+            "std": 0.1200183,
+            "peak": 0.7210016
+          },
+          "velocity": {
+            "mean": -0.0000976,
+            "rms": 1.0000679,
+            "std": 1.0000679,
+            "peak": 2.766026
+          },
+          "powered": {
+            "mean": -0.1528085,
+            "rms": 1.1784591,
+            "std": 1.16851,
+            "peak": 2.766026
+          },
+          "error": {
+            "mean": 0.0581449,
+            "rms": 1.0448687,
+            "std": 1.0432497,
+            "peak": 2.7762878
+          },
+          "slew": {
+            "mean": 4e-7,
+            "rms": 0.0058585,
+            "std": 0.0058585,
+            "peak": 0.1735867
+          }
+        },
+        {
+          "id": "FLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1734517,
+            "rms": 0.2583388,
+            "std": 0.1914509,
+            "peak": 0.7131141
+          },
+          "velocity": {
+            "mean": -0.0008909,
+            "rms": 1.1829758,
+            "std": 1.1829755,
+            "peak": 3.417336
+          },
+          "powered": {
+            "mean": -0.0022871,
+            "rms": 1.2433232,
+            "std": 1.2433211,
+            "peak": 3.417336
+          },
+          "error": {
+            "mean": 0.3304176,
+            "rms": 1.3634223,
+            "std": 1.3227791,
+            "peak": 3.5330599
+          },
+          "slew": {
+            "mean": 0.0000266,
+            "rms": 0.0063632,
+            "std": 0.0063632,
+            "peak": 0.2255718
+          }
+        },
+        {
+          "id": "FRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1694897,
+            "rms": 0.2769512,
+            "std": 0.2190324,
+            "peak": 0.487505
+          },
+          "velocity": {
+            "mean": 0.0002254,
+            "rms": 0.0878708,
+            "std": 0.0878706,
+            "peak": 0.5271581
+          },
+          "powered": {
+            "mean": 0.0187456,
+            "rms": 0.0935893,
+            "std": 0.0916927,
+            "peak": 0.4717608
+          },
+          "error": {
+            "mean": 0.3239167,
+            "rms": 0.5254426,
+            "std": 0.4137244,
+            "peak": 1.0260291
+          },
+          "slew": {
+            "mean": -0.0000323,
+            "rms": 0.0055053,
+            "std": 0.0055052,
+            "peak": 0.0390266
+          }
+        },
+        {
+          "id": "FRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0236591,
+            "rms": 0.1170246,
+            "std": 0.1146081,
+            "peak": 0.6370283
+          },
+          "velocity": {
+            "mean": 0.0278742,
+            "rms": 0.9781527,
+            "std": 0.9777555,
+            "peak": 2.7593244
+          },
+          "powered": {
+            "mean": -0.129398,
+            "rms": 1.1672404,
+            "std": 1.1600458,
+            "peak": 2.7593244
+          },
+          "error": {
+            "mean": 0.0718035,
+            "rms": 1.018626,
+            "std": 1.0160921,
+            "peak": 2.7647192
+          },
+          "slew": {
+            "mean": -0.000003,
+            "rms": 0.0060141,
+            "std": 0.0060141,
+            "peak": 0.1904096
+          }
+        },
+        {
+          "id": "FRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1844297,
+            "rms": 0.2656684,
+            "std": 0.1912207,
+            "peak": 0.6235339
+          },
+          "velocity": {
+            "mean": -0.0331377,
+            "rms": 1.129384,
+            "std": 1.1288978,
+            "peak": 3.1474616
+          },
+          "powered": {
+            "mean": -0.0359293,
+            "rms": 1.1911514,
+            "std": 1.1906094,
+            "peak": 3.1474616
+          },
+          "error": {
+            "mean": 0.3205907,
+            "rms": 1.3121129,
+            "std": 1.2723451,
+            "peak": 3.2696804
+          },
+          "slew": {
+            "mean": -0.0000323,
+            "rms": 0.0062715,
+            "std": 0.0062714,
+            "peak": 0.2681172
+          }
+        },
+        {
+          "id": "RLR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": -0.1969458,
+            "rms": 0.3012833,
+            "std": 0.228,
+            "peak": 0.5008368
+          },
+          "velocity": {
+            "mean": 0.000064,
+            "rms": 0.0489931,
+            "std": 0.048993,
+            "peak": 0.2862089
+          },
+          "powered": {
+            "mean": -0.00914,
+            "rms": 0.0552641,
+            "std": 0.0545031,
+            "peak": 0.2134553
+          },
+          "error": {
+            "mean": -0.3760775,
+            "rms": 0.5830961,
+            "std": 0.4456082,
+            "peak": 1.0643078
+          },
+          "slew": {
+            "mean": 0.0000353,
+            "rms": 0.0039041,
+            "std": 0.0039039,
+            "peak": 0.0411
+          }
+        },
+        {
+          "id": "RLH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0061273,
+            "rms": 0.0903394,
+            "std": 0.0901313,
+            "peak": 0.6782158
+          },
+          "velocity": {
+            "mean": 0.025654,
+            "rms": 1.0380393,
+            "std": 1.0377222,
+            "peak": 3.0193198
+          },
+          "powered": {
+            "mean": -0.1779649,
+            "rms": 1.2630141,
+            "std": 1.2504131,
+            "peak": 3.0193198
+          },
+          "error": {
+            "mean": 0.0362001,
+            "rms": 1.0978777,
+            "std": 1.0972807,
+            "peak": 3.5942388
+          },
+          "slew": {
+            "mean": -0.0000038,
+            "rms": 0.007116,
+            "std": 0.007116,
+            "peak": 0.2067781
+          }
+        },
+        {
+          "id": "RLK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1683516,
+            "rms": 0.2452057,
+            "std": 0.1782794,
+            "peak": 0.5403266
+          },
+          "velocity": {
+            "mean": -0.0293678,
+            "rms": 1.146303,
+            "std": 1.1459267,
+            "peak": 3.0321637
+          },
+          "powered": {
+            "mean": -0.0398546,
+            "rms": 1.2280563,
+            "std": 1.2274094,
+            "peak": 3.0321637
+          },
+          "error": {
+            "mean": 0.2934837,
+            "rms": 1.2971718,
+            "std": 1.2635355,
+            "peak": 3.1632361
+          },
+          "slew": {
+            "mean": -0.0000303,
+            "rms": 0.0057614,
+            "std": 0.0057613,
+            "peak": 0.1431257
+          }
+        },
+        {
+          "id": "RRR",
+          "kind": "roll",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.167183,
+            "rms": 0.271459,
+            "std": 0.2138687,
+            "peak": 0.4707972
+          },
+          "velocity": {
+            "mean": -0.0000661,
+            "rms": 0.0475699,
+            "std": 0.0475698,
+            "peak": 0.3145066
+          },
+          "powered": {
+            "mean": 0.0027608,
+            "rms": 0.0591223,
+            "std": 0.0590578,
+            "peak": 0.3145066
+          },
+          "error": {
+            "mean": 0.3192328,
+            "rms": 0.5235273,
+            "std": 0.4149353,
+            "peak": 0.9219387
+          },
+          "slew": {
+            "mean": 0.0000329,
+            "rms": 0.0037804,
+            "std": 0.0037803,
+            "peak": 0.0406529
+          }
+        },
+        {
+          "id": "RRH",
+          "kind": "hip",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.0088396,
+            "rms": 0.0873629,
+            "std": 0.0869145,
+            "peak": 0.6004442
+          },
+          "velocity": {
+            "mean": -0.0023785,
+            "rms": 1.0876084,
+            "std": 1.0876058,
+            "peak": 3.0173178
+          },
+          "powered": {
+            "mean": -0.2062409,
+            "rms": 1.3141089,
+            "std": 1.297824,
+            "peak": 3.0173178
+          },
+          "error": {
+            "mean": 0.014611,
+            "rms": 1.1423244,
+            "std": 1.142231,
+            "peak": 3.2960417
+          },
+          "slew": {
+            "mean": -0.0000038,
+            "rms": 0.0068154,
+            "std": 0.0068154,
+            "peak": 0.1899195
+          }
+        },
+        {
+          "id": "RRK",
+          "kind": "knee",
+          "overMs": 0,
+          "longestMs": 0,
+          "torque": {
+            "mean": 0.1599017,
+            "rms": 0.237398,
+            "std": 0.1754687,
+            "peak": 0.497228
+          },
+          "velocity": {
+            "mean": 0.0037675,
+            "rms": 1.1474739,
+            "std": 1.1474677,
+            "peak": 3.0080902
+          },
+          "powered": {
+            "mean": 0.0116391,
+            "rms": 1.3471802,
+            "std": 1.34713,
+            "peak": 3.0080902
+          },
+          "error": {
+            "mean": 0.3089875,
+            "rms": 1.2839762,
+            "std": 1.246243,
+            "peak": 3.1098665
+          },
+          "slew": {
+            "mean": 0.0000215,
+            "rms": 0.0061951,
+            "std": 0.0061951,
+            "peak": 0.1387029
+          }
+        }
+      ],
+      "worstOver": "FLR",
+      "worstRms": "RLR",
+      "worstKneeOver": "FLK",
+      "worstKneeRms": "FRK",
+      "support": {
+        "tp": 17830,
+        "fp": 590,
+        "tn": 10974,
+        "fn": 206,
+        "precision": 0.9679696,
+        "recall": 0.9885784,
+        "f1": 0.9781655
+      }
+    }
+  ]
+}

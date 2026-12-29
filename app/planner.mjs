@@ -131,13 +131,23 @@ export class Planner {
   if(this.quick){
    if((hypot(old[1],old[2])>.001||hypot(d[1],d[2])>.001)&&hypot(...old)>.0001&&hypot(...d)>.0001)ramp=.30;
    if(h<.001){
+    // Additional reach is available on level ground. Fade the lateral
+    // speed gain out while turning to protect the outside hip servo.
+    const cruise=200+4*max(0,x)*(1-abs(y));
+    // Limit the first loaded step from rest before widening the arc.
+    const forward=max(0,x)*(1-abs(y))*smooth(maxTravel(old)/24);
+    const strafe=72+12*(1-abs(t));
     if(abs(t)>.00001){
-     const turn=t*(.87-(.87-.58)*min(1,hypot(x,y*.65)));
-     d=[x*200*(1-abs(t)*(1-96/200))*T,y*72*T,turn*T];
-     const cap=(200-abs(t)*14-abs(y)*35)*T;
+     const turn=t*(.87-(.87-.58)*min(1,hypot(x,y*.65))+.05*forward);
+     d=[x*(cruise*(1-abs(t))+96*abs(t))*T,y*strafe*T,turn*T];
+     const cap=(cruise*(1-abs(t))+(186+12*forward)*abs(t)-abs(y)*35)*T;
      const scale=min(1,cap/max(.001,maxTravel(d)));
      d=d.map(a=>a*scale);
-    }
+    }else if(abs(y)>.00001){
+     d[1]*=strafe/this.limits[1];
+     const scale=min(1,this.reach*(1-.29*steer)/max(.001,maxTravel(d)));
+     d=d.map(a=>a*scale);
+    }else if(x>0)d[0]=x*cruise*T;
     if(abs(t)>.00001||abs(old[2])>.00001)ramp=1.19;
    }
    d[0]=max(d[0],-140*T);
@@ -239,7 +249,9 @@ export class Planner {
     width=.88+(width-.88)*mix;
     shape+=mix*(1.20-shape);
     const yf=smooth(abs(plan[j+1][2]-plan[j-1][2])/(T*.8));
-    width+=yf*(.90-width);shape+=yf*(1.22-shape);
+    // Allow slightly more load-transfer time when turning into a forward stride.
+    const travel=c*(plan[j+1][0]-plan[j-1][0])+s*(plan[j+1][1]-plan[j-1][1]);
+    width+=yf*(.90-.01*smooth(travel/32)-width);shape+=yf*(1.22-shape);
    }
    const amount=smooth(maxDist/8);
    for(let i=0;i<N;i++){
@@ -250,7 +262,7 @@ export class Planner {
     if(mix>0){
      const fold=min(t/.60,(1-t)/.40);
      const wave=sin(.5*Math.PI*fold);
-     arc=(1-mix)*arc+mix*9.5*wave*wave;
+     arc=(1-mix)*arc+mix*8.5*wave*wave;
     }
     const w=smooth((.5-abs(ds))/(.5-width/2))*amount*.25*(which?1:-1);
     weights[i][0]+=w;weights[i][1]-=w;weights[i][2]-=w;weights[i][3]+=w;

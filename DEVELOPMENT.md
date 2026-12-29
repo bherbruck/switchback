@@ -1,3 +1,7 @@
+# Four-leg training with servo variation
+
+See [training-servo](training-servo/) to repeat the search, compare both controllers on matched routes and inspect the hardware assumptions. From the app directory, run `node motors-test.mjs` to check torque accounting, profile switches, resets and cancellation. The standard model remains the default. Use **M** or the **#motors** link for the sensitivity model.
+
 # Uneven-ground recovery
 
 See the [recovery guide](training-recovery/) for trajectory optimization, online previews and paired drop tests. From the app directory run `node terrain-recovery-test.mjs` to check every stock inversion fixture and interrupt the search, shift and retry. The original flat recovery and optional hoop experiment still use their separate controllers.

@@ -31,10 +31,27 @@
 <canvas id="scene" width="1520" height="1000"></canvas>
 <div class="hud top">
  <div class="mode"><i id="led"></i><b id="mode">Manual</b><span class="sep"></span><span id="time">00:00.0</span></div>
+ <button id="servoSwitch" data-act="motors" role="switch" aria-checked="false" aria-label="Servo variation" aria-controls="servoProfile" title="Toggle simulated servo variation and restart the course (M)"><i aria-hidden="true"></i><span>Servo<span class="servoLong"> variation</span><span class="servoShort">s</span></span></button>
  <span class="space"></span>
  <label class="select"><i data-i="orbit"></i><select id="camera" aria-label="Camera"><option value="0">Orbit</option><option value="1">Follow</option><option value="2">Top</option></select><i data-i="chevron-down"></i></label>
  <button data-act="home" title="Restore camera (Home)" aria-label="Restore camera"><i data-i="crosshair"></i></button>
 </div>
+<details id="servoProfile" hidden>
+ <summary title="Simulated supply under load and highest 1 s RMS torque across 12 servos. Open for profile settings."><span>Sim</span><b id="supply"></b><b id="rms"></b><i data-i="chevron-down"></i></summary>
+ <div class="servoCard">
+  <div class="servoHead"><strong>Simulation <span id="sampleId"></span></strong><button data-act="resample" title="Sample a new servo set and restart this course"><i data-i="shuffle"></i>New set</button></div>
+  <dl>
+   <div><dt>Rest voltage</dt><dd id="supplyRest"></dd></div>
+   <div><dt title="Mean backlash">Mean play</dt><dd id="meanPlay"></dd></div>
+   <div><dt title="Update period">Period</dt><dd id="period"></dd></div>
+   <div><dt>Latency</dt><dd id="latency"></dd></div>
+   <div><dt>Peak torque</dt><dd id="torque"></dd></div>
+   <div><dt>Rated torque</dt><dd>0.98 N·m</dd></div>
+  </dl>
+  <p>Supply under load and highest 1 s RMS torque. Heating is unmeasured.</p>
+  <p>A new set restarts the course. Hops and recovery can fail.</p>
+ </div>
+</details>
 <div id="notice" role="status"></div>
 <div class="hud bottom">
  <div id="drive"></div>
@@ -94,16 +111,18 @@
 </div>
 <figure><img loading="lazy" src="drilled.png" alt="Front-left motor bracket with a rounded cable opening"><figcaption>Earlier J1 hip bracket · 5052-H32 aluminum</figcaption></figure></section>
 <section class="split" id="training"><div><small>03 &nbsp; / &nbsp; TRAINING</small><h2>How it finds its feet.</h2>
-<p>The footstep planner sets the stride. A trained balance policy adjusts the stance. On Random hills and Step rails, the new two-leg controller adapts each step using body motion and the relative height of the two rear feet. Try Biped run, then take over with the drive keys. Press N for a new layout.</p><p>When you ask for a hop, the browser tests possible launch timings in a second simulation. The live robot keeps its momentum throughout the transition.</p>
-<p>Press <kbd>I</kbd> to drop the stock robot onto its lid on this course. Let it settle, then press <kbd>X</kbd>. On uneven ground the controller previews several swings in MuJoCo and chooses a trained roll. It can try a second time from where it lands. Press X again to cancel. Press <kbd>K</kbd> to compare the experimental roll hoops. Recovery is simulation only. The model allows 1.6 N·m peak torque per servo. In a separate set of 60 randomized drops across five courses, 51 ended upright after driving. Collision shapes overlapped by up to 14.63 mm in that set. Traction, heating and landing loads still need physical tests.</p>
-<p>Switchback completed all 24 randomized flat-ground tests, rising onto two legs and landing on all fours. MuJoCo detected ground contact only at the feet. On the revised feet, the previous controller completed 0 of 32 hill courses and 2 of 32 random rail courses. The new controller finished the 13.5-second upright walk and landing on 30 hills and 31 rail courses. Simulated contact outside the rear feet occurred in 19 successful rail runs.</p>
-<a href="https://github.com/bherbruck/switchback/tree/main/training-terrain">Explore the training code ↗</a></div>
-<div class="results"><h3>Four-leg steering</h3><p>30 mm feet on flat ground in MuJoCo</p>
-<dl><dt>Pivot left</dt><dd>48.8°/s</dd><dt>Pivot right</dt><dd>49.5°/s</dd><dt>Walking turn</dt><dd>31.6–32.2°/s</dd><dt>Speed in turn</dt><dd>91.2 mm/s</dd></dl></div></section>
+<p>We trained the four-leg balance controller in MuJoCo with different amounts of gear play, command delay and voltage drop. Both the old and new controllers stayed upright in 72 varied-motor runs. The new one turns 10% faster while walking and strafes 17% faster. Average peak tilt increased from 3.48° to 3.60°.</p>
+<p>Press <kbd>M</kbd> to simulate a set of servos. Open the voltage readout to try another set. The slalom demo uses simulated position and heading to steer through the gates. Manual driving leaves steering to you.</p>
+<p>Press <kbd>U</kbd> to hop up. Switchback previews launch timings in a second simulation while the live robot keeps moving. On hills and rails, the two-leg controller adjusts each step using body motion and the relative height of the rear feet.</p>
+<p>Press <kbd>I</kbd> to drop the robot onto its lid. Let it settle, then press <kbd>X</kbd> to try a trained roll. Press X again to cancel or <kbd>K</kbd> to compare experimental roll hoops. Earlier tests with standard servos ended upright after 51 of 60 drops. With varied motors, all six stock recovery attempts and all six hop, walk and land tests failed. Traction, heating and landing loads still need physical tests.</p>
+<a href="https://github.com/bherbruck/switchback/tree/main/training-servo">Explore the training code ↗</a></div>
+<div class="results"><h3>Four-leg driving</h3><p>Flat ground with simulated servo variation</p>
+<dl><dt>Forward</dt><dd>189 mm/s</dd><dt>Strafe</dt><dd>83 mm/s</dd><dt>Turn left walking</dt><dd>34.5°/s</dd><dt>Turn right walking</dt><dd>35.2°/s</dd></dl></div></section>
 <footer><b>Switchback</b><a href="https://github.com/bherbruck/switchback">GitHub ↗</a><a href="https://github.com/bherbruck/switchback/tree/main/hardware">Fabrication files</a><a href="BOM.csv" download>Parts list ↓</a><a href="#driveLab">Back to drive ↑</a></footer></article>
 <dialog id="shortcuts">
 <h2>Driving controls<span class="space"></span><button id="close" aria-label="Close"><i data-i="x"></i></button></h2>
 <p>On Random hills or Step rails, choose Biped run for an automatic hop, walk and landing. Press N for a new layout or click the course again to restore the original. On any course, press U or the bottom gamepad button to hop up or land. Keep steering through the change. Release movement keys to balance in place. P pauses. R resets to the stock robot.</p><p>J kicks sideways. After a fall, press X or tap Self-right. To cancel, tap Stop or press Esc, Space or X. Press I to drop the stock chassis upside down on this terrain. Use K to start an inverted drop with experimental hoops, then press X. The Hoops button restarts your current course with the other chassis.</p>
+<p>M toggles simulated servo variation and restarts the course. Open the voltage readout to see the current profile or try a new set. Hops and recovery can fail with different servo timing, supply voltage and backlash.</p>
 <button id="invert" class="go">Invert stock chassis <kbd>I</kbd></button>
 <div id="bindings"></div>
 <p>Drag the scene to orbit. Scroll or pinch to zoom. A gamepad’s left stick moves the robot and the right stick turns it.</p>
